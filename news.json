@@ -1,6 +1,87 @@
 {
- "updatedAt": "2026-11-28T17:59:48+00:00",
+ "updatedAt": "2026-11-28T23:36:54+00:00",
  "items": [
+  {
+   "title": "How much worse can it possibly get for Man Utd?",
+   "summary": "Mauricio Pochettino is new to this. It's not his fault. But one might argue there is a reason Joshua Zirkzee had not started a Premier League game since early May until Saturday. He is not very good.",
+   "url": "https://www.skysports.com/football/news/11661/13617797/manchester-united-get-worse-by-the-week-is-this-rock-bottom-or-can-new-levels-of-low-be-found-in-the-perils-of-the-premier-league-relegation-scrap",
+   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-mauricio-pochettino_7418895.jpg?20261128171021",
+   "source": "Sky Sports",
+   "published": "2026-11-28T22:30:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Bellingham sent off as Alaves beat Real Madrid, Kimmich dismissed in Bayern draw",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-real-madrid-jude_7419263.jpg?20261128215549",
+   "source": "Sky Sports",
+   "published": "2026-11-28T21:59:00+00:00",
+   "epl": false
+  },
+  {
+   "title": "Aston Villa latest: Villa heading in right direction, says Emery",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826",
+   "source": "Sky Sports",
+   "published": "2026-11-28T20:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Ipswich latest: 'Best mentality in the PL' - O'Neil hails players after Villa comeback",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-ipswich-news-rumours_7331921.jpg?20260826153921",
+   "source": "Sky Sports",
+   "published": "2026-11-28T20:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Ipswich come from behind TWICE to share points with Villa",
+   "summary": "FREE TO WATCH: Highlights from the Premier League match between Ipswich Town and Aston Villa.",
+   "url": "https://www.skysports.com/watch/video/13617794/ipswich-town-2-2-aston-villa-premier-league-highlights",
+   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-football-premier-league_7419159.jpg?20261128193715",
+   "source": "Sky Sports",
+   "published": "2026-11-28T19:35:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Ipswich twice fight back in exciting draw with Villa",
+   "summary": "Ipswich came from behind twice to pick up a 2-2 draw with Aston Villa, who extended their run of unbeaten Premier League games to eight.",
+   "url": "https://www.skysports.com/football/ipswich-town-vs-aston-villa/report/559559",
+   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-leif-davis-premier-league_7419110.jpg?20261128185024",
+   "source": "Sky Sports",
+   "published": "2026-11-28T19:30:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "West Ham latest: Injured Bowen to have scan on Sunday, reveals Parker",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13210475/west-ham-latest-news",
+   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-efl-championship_7395604.jpg?20261103095817",
+   "source": "Sky Sports",
+   "published": "2026-11-28T19:15:00+00:00",
+   "epl": false
+  },
+  {
+   "title": "Pochettino admits Man Utd job is tougher than he expected",
+   "summary": "Manchester United boss Mauricio Pochettino has admitted the job he faces at Old Trafford is \"tougher than expected\" after a humiliating 4-0 defeat to Brentford left his side facing another difficult week.",
+   "url": "https://www.skysports.com/football/news/11661/13617771/mauricio-pochettino-admits-manchester-united-job-tougher-than-expected-after-second-successive-4-0-premier-league-thrashing",
+   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-mauricio-pochettino_7418833.jpg?20261128165120",
+   "source": "Sky Sports",
+   "published": "2026-11-28T19:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Coventry latest: Lampard defends switch to back three in Leeds defeat",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13541482/coventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-coventry-club-blog_7326694.jpg?20260820165142",
+   "source": "Sky Sports",
+   "published": "2026-11-28T18:00:00+00:00",
+   "epl": true
+  },
   {
    "title": "Man Utd latest: Pochettino says club must 'accept reality' over relegation",
    "summary": "",
@@ -11,16 +92,25 @@
    "epl": true
   },
   {
+   "title": "Brentford latest: Andrews hails Wilson in Thiago absence after Old Trafford double",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13279280/brentford-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-brentford-club-blog_7326692.jpg?20260820165049",
+   "source": "Sky Sports",
+   "published": "2026-11-28T17:30:00+00:00",
+   "epl": true
+  },
+  {
    "title": "Leeds latest: Farke's incredible record one year on from back three switch",
    "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "url": "https://www.skysports.com/football/live-blog/11661/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "image": "https://e0.365dm.com/26/08/1920x1080/skysports-leeds-club-blog_7326700.jpg?20260820165402",
    "source": "Sky Sports",
    "published": "2026-11-28T17:30:00+00:00",
-   "epl": false
+   "epl": true
   },
   {
-   "title": "Naderi scores 99th-minute winner in dramatic Rangers victory over Falkirk",
+   "title": "90+9! Naderi scores late winner as Rangers move top",
    "summary": "Ryan Naderi's last-gasp penalty gave Rangers their 10th straight Premiership win as they stormed to the top of the table.",
    "url": "https://www.skysports.com/football/rangers-vs-falkirk/report/558421",
    "image": "https://e2.365dm.com/26/11/1920x1080/skysports-scottish-premiership_7418878.jpg?20261128170723",
@@ -29,13 +119,13 @@
    "epl": false
   },
   {
-   "title": "Coventry latest: Is away form going to prove costly after Elland Road defeat?",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13541482/coventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-coventry-club-blog_7326694.jpg?20260820165142",
+   "title": "'Not fit to wear the shirt!' - Poch leads Man Utd players in lap of angry Old Trafford",
+   "summary": "Mauricio Pochettino led his players in a lap of an Old Trafford as fans sang: 'You're not fit to wear the shirt' after Brentford's 4-0 win over Manchester United in the Premier League.",
+   "url": "https://www.skysports.com/watch/video/13617679/mauricio-pochettino-leads-man-utd-players-in-lap-of-old-trafford-after-4-0-brentford-defeat-not-fit-to-wear-the-shirt",
+   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-man-utd-ft-old-trafford_7418936.jpg?20261128172720",
    "source": "Sky Sports",
-   "published": "2026-11-28T17:20:00+00:00",
-   "epl": false
+   "published": "2026-11-28T17:14:00+00:00",
+   "epl": true
   },
   {
    "title": "Brentford thump Man Utd for FOUR to condemn Poch to Old Trafford debut defeat",
@@ -83,15 +173,6 @@
    "epl": false
   },
   {
-   "title": "Burnley claim second win of season at free-falling Millwall",
-   "summary": "Jaydon Banel's deflected shot gave Burnley just their second victory of the season in the Sky Bet Championship as they won 1-0 at Millwall, whose own campaign is lurching from bad to worse.",
-   "url": "https://www.skysports.com/football/millwall-vs-burnley/report/560706",
-   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-burnley-milwall_7418877.jpg?20261128170716",
-   "source": "Sky Sports",
-   "published": "2026-11-28T16:45:00+00:00",
-   "epl": false
-  },
-  {
    "title": "John Arne Riise opens up on leaving Liverpool at 27 years old",
    "summary": "The Norwegian left-back left Anfield in 2008",
    "url": "https://www.fourfourtwo.com/person/player/id-let-myself-slip-in-the-last-year-i-was-too-comfy-i-didnt-work-as-hard-as-i-know-i-could-have-done-so-i-blame-myself-john-arne-riise-on-leaving-liverpool-at-27-years-old",
@@ -107,24 +188,6 @@
    "image": "https://e0.365dm.com/26/11/1920x1080/skysports-paul-merson-man-utd_7418741.jpg?20261128154348",
    "source": "Sky Sports",
    "published": "2026-11-28T15:37:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Joao Gomes nets spectacular strike for Villa at Ipswich LIVE!",
-   "summary": "",
-   "url": "https://www.skysports.com/football/ipswich-town-vs-aston-villa/live/559559",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-ipswich_7419011.jpg?20261128175425",
-   "source": "Sky Sports",
-   "published": "2026-11-28T15:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Ipswich hit back in frantic start vs Aston Villa LIVE!",
-   "summary": "",
-   "url": "https://www.skysports.com/football/ipswich-town-vs-aston-villa/live/559559",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-ipswich_7419011.jpg?20261128175425",
-   "source": "Sky Sports",
-   "published": "2026-11-28T15:00:00+00:00",
    "epl": true
   },
   {
@@ -146,30 +209,12 @@
    "epl": true
   },
   {
-   "title": "Your views and Poch reaction as Man Utd hit new low LIVE!",
-   "summary": "",
-   "url": "https://www.skysports.com/football/manchester-united-vs-brentford/live/559561",
-   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-bruno-fernandes-man-utd_7418835.jpg?20261128165326",
-   "source": "Sky Sports",
-   "published": "2026-11-28T13:00:00+00:00",
-   "epl": true
-  },
-  {
    "title": "Vito Mannone on the different sides of 'strange' Arsene Wenger",
    "summary": "The Italian stopper signed for Arsenal as a teenager in 2005",
    "url": "https://www.fourfourtwo.com/person/player/arsene-wenger-is-cold-and-direct-but-taught-me-how-to-become-a-man-and-even-gave-me-an-apartment-he-was-strange-but-a-gentleman-vito-mannone-on-working-with-the-legendary-arsenal-boss",
    "image": "https://cdn.mos.cms.futurecdn.net/2ajoyUKSHwDifjjG8TajYZ-1920-80.jpg",
    "source": "FourFourTwo",
    "published": "2026-11-28T13:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Transfer Centre LIVE! Alexandersson verbally agrees to join Swansea",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-freyr-alexandersson_7415559.jpg?20261124183015",
-   "source": "Sky Sports",
-   "published": "2026-11-28T12:47:00+00:00",
    "epl": true
   },
   {
@@ -236,15 +281,6 @@
    "epl": false
   },
   {
-   "title": "Everton latest: Moyes still waiting for transfer news",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259",
-   "source": "Sky Sports",
-   "published": "2026-11-28T08:25:00+00:00",
-   "epl": true
-  },
-  {
    "title": "‘Wrexham are our rivals, so that’s not the club I want to talk about, but Bournemouth, Brentford and Brighton have been unbelievable success stories – it shows things can happen’ Brad Friedel tells FFT about his ambitions after Shrewsbury Town takeover",
    "summary": "Legendary US goalkeeper is taking inspiration from some high-flying clubs as he takes on sporting director role in League Two",
    "url": "https://www.fourfourtwo.com/person/wrexham-are-our-rivals-so-thats-not-the-club-i-want-to-talk-about-but-bournemouth-brentford-and-brighton-have-been-unbelievable-success-stories-it-shows-things-can-happen-brad-friedel-tells-fft-about-his-ambitions-after-shrewsbury-town-takeover",
@@ -281,37 +317,10 @@
    "epl": true
   },
   {
-   "title": "Vardy left out of Burnley squad with question marks over future",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-   "image": "https://e1.365dm.com/26/10/1920x1080/skysports-jamie-vardy-burnley_7376674.jpg?20261014111846",
-   "source": "Sky Sports",
-   "published": "2026-11-27T23:18:00+00:00",
-   "epl": false
-  },
-  {
    "title": "Papers: Man Utd in running for Paz, but Champions League key",
    "summary": "The top stories and transfer rumours from Saturday's newspapers...",
    "url": "https://www.skysports.com/football/news/11661/13617280/manchester-united-transfer-news-red-devils-still-in-running-for-comos-nico-paz-paper-talk",
    "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
-   "source": "Sky Sports",
-   "published": "2026-11-27T23:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Chelsea latest: Alonso urges fans to 'support everyone' after Fofana boos",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "image": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829",
-   "source": "Sky Sports",
-   "published": "2026-11-27T23:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Forest latest: We are sticking with Glasner, says Gibbs-White",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-nottingham-forest_7331923.jpg?20260826154014",
    "source": "Sky Sports",
    "published": "2026-11-27T23:00:00+00:00",
    "epl": true
@@ -326,28 +335,10 @@
    "epl": true
   },
   {
-   "title": "West Ham latest: Bowen limps off injured for Hammers",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13210475/west-ham-latest-news",
-   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-efl-championship_7395604.jpg?20261103095817",
-   "source": "Sky Sports",
-   "published": "2026-11-27T19:02:00+00:00",
-   "epl": false
-  },
-  {
    "title": "Man City latest: 'We must go through these bumps to be a better team,' says Maresca",
    "summary": "",
    "url": "https://www.skysports.com/football/live-blog/11661/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "image": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453",
-   "source": "Sky Sports",
-   "published": "2026-11-27T18:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Aston Villa latest: Club open to terminating Garnacho loan",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826",
    "source": "Sky Sports",
    "published": "2026-11-27T18:00:00+00:00",
    "epl": true
@@ -524,7 +515,7 @@
    "epl": false
   },
   {
-   "title": "PL Predictions: How will your club fare this weekend?",
+   "title": "PL Predictions: How will your club fare on Sunday?",
    "summary": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League .",
    "url": "https://www.skysports.com/football/news/11661/13616076/premier-league-predictions-jones-knows-best-bets-nottingham-forest-vs-chelsea-arsenal-vs-manchester-city-and-more",
    "image": "https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg?20261024123906",
@@ -720,6 +711,15 @@
    "source": "FourFourTwo",
    "published": "2026-11-25T10:54:44+00:00",
    "epl": true
+  },
+  {
+   "title": "FourFourTwo tries trip-snacking: why 24 hours is all you need for a Real Madrid game",
+   "summary": "When Hotels.com asked FourFourTwo if we'd like to see a Real Madrid game, we happily accepted - especially when we realised how much we'd pack into the trip",
+   "url": "https://www.fourfourtwo.com/team/fourfourtwo-tries-trip-snacking-why-24-hours-is-all-you-need-for-a-real-madrid-game",
+   "image": "https://cdn.mos.cms.futurecdn.net/NcK9YpitmTZa7e6yUB2MX9-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-11-25T09:13:51+00:00",
+   "epl": false
   }
  ]
 }

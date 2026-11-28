@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-28T17:59:47+00:00",
- "cardsUpdatedAt": "2026-11-28T01:47:35+00:00",
+ "updatedAt": "2026-11-28T23:36:53+00:00",
+ "cardsUpdatedAt": "2026-11-28T23:36:53+00:00",
  "season": "2026",
  "teams": [
   {
@@ -116,22 +116,6 @@
    "rc": 0
   },
   {
-   "name": "Aston Villa FC",
-   "shortName": "Aston Villa",
-   "tla": "AVL",
-   "crest": "https://crests.football-data.org/58.png",
-   "p": 12,
-   "w": 4,
-   "d": 5,
-   "l": 3,
-   "gf": 15,
-   "ga": 17,
-   "gd": -2,
-   "pts": 17,
-   "yc": 22,
-   "rc": 1
-  },
-  {
    "name": "Chelsea FC",
    "shortName": "Chelsea",
    "tla": "CHE",
@@ -144,7 +128,7 @@
    "ga": 23,
    "gd": -1,
    "pts": 16,
-   "yc": 21,
+   "yc": 24,
    "rc": 1
   },
   {
@@ -177,6 +161,22 @@
    "gd": 1,
    "pts": 15,
    "yc": 20,
+   "rc": 1
+  },
+  {
+   "name": "Aston Villa FC",
+   "shortName": "Aston Villa",
+   "tla": "AVL",
+   "crest": "https://crests.football-data.org/58.png",
+   "p": 12,
+   "w": 3,
+   "d": 6,
+   "l": 3,
+   "gf": 16,
+   "ga": 19,
+   "gd": -3,
+   "pts": 15,
+   "yc": 22,
    "rc": 1
   },
   {
@@ -224,8 +224,24 @@
    "ga": 17,
    "gd": -5,
    "pts": 12,
-   "yc": 27,
+   "yc": 29,
    "rc": 0
+  },
+  {
+   "name": "Ipswich Town FC",
+   "shortName": "Ipswich Town",
+   "tla": "IPS",
+   "crest": "https://crests.football-data.org/349.png",
+   "p": 12,
+   "w": 3,
+   "d": 3,
+   "l": 6,
+   "gf": 17,
+   "ga": 24,
+   "gd": -7,
+   "pts": 12,
+   "yc": 19,
+   "rc": 1
   },
   {
    "name": "Coventry City FC",
@@ -257,22 +273,6 @@
    "gd": -2,
    "pts": 11,
    "yc": 22,
-   "rc": 1
-  },
-  {
-   "name": "Ipswich Town FC",
-   "shortName": "Ipswich Town",
-   "tla": "IPS",
-   "crest": "https://crests.football-data.org/349.png",
-   "p": 12,
-   "w": 3,
-   "d": 2,
-   "l": 7,
-   "gf": 15,
-   "ga": 23,
-   "gd": -8,
-   "pts": 11,
-   "yc": 19,
    "rc": 1
   },
   {
