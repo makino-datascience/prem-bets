@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-29T15:47:18+00:00",
- "cardsUpdatedAt": "2026-11-28T23:36:53+00:00",
+ "updatedAt": "2026-11-29T22:32:26+00:00",
+ "cardsUpdatedAt": "2026-11-29T22:32:26+00:00",
  "season": "2026",
  "teams": [
   {
@@ -8,16 +8,32 @@
    "shortName": "Arsenal",
    "tla": "ARS",
    "crest": "https://crests.football-data.org/57.png",
-   "p": 11,
+   "p": 12,
    "w": 9,
-   "d": 1,
+   "d": 2,
    "l": 1,
-   "gf": 17,
-   "ga": 7,
+   "gf": 19,
+   "ga": 9,
    "gd": 10,
-   "pts": 28,
+   "pts": 29,
    "yc": 17,
    "rc": 0
+  },
+  {
+   "name": "Manchester City FC",
+   "shortName": "Man City",
+   "tla": "MCI",
+   "crest": "https://crests.football-data.org/65.png",
+   "p": 12,
+   "w": 7,
+   "d": 2,
+   "l": 3,
+   "gf": 24,
+   "ga": 16,
+   "gd": 8,
+   "pts": 23,
+   "yc": 14,
+   "rc": 1
   },
   {
    "name": "Brighton & Hove Albion FC",
@@ -34,22 +50,6 @@
    "pts": 22,
    "yc": 26,
    "rc": 2
-  },
-  {
-   "name": "Manchester City FC",
-   "shortName": "Man City",
-   "tla": "MCI",
-   "crest": "https://crests.football-data.org/65.png",
-   "p": 11,
-   "w": 7,
-   "d": 1,
-   "l": 3,
-   "gf": 22,
-   "ga": 14,
-   "gd": 8,
-   "pts": 22,
-   "yc": 14,
-   "rc": 1
   },
   {
    "name": "Liverpool FC",
@@ -96,7 +96,7 @@
    "ga": 11,
    "gd": 13,
    "pts": 20,
-   "yc": 22,
+   "yc": 23,
    "rc": 3
   },
   {
@@ -112,7 +112,7 @@
    "ga": 9,
    "gd": 8,
    "pts": 20,
-   "yc": 22,
+   "yc": 23,
    "rc": 0
   },
   {
@@ -140,9 +140,9 @@
    "w": 4,
    "d": 5,
    "l": 3,
-   "gf": 15,
-   "ga": 11,
-   "gd": 4,
+   "gf": 16,
+   "ga": 13,
+   "gd": 3,
    "pts": 17,
    "yc": 31,
    "rc": 0
@@ -208,7 +208,7 @@
    "ga": 19,
    "gd": -3,
    "pts": 15,
-   "yc": 22,
+   "yc": 27,
    "rc": 1
   },
   {
@@ -240,7 +240,7 @@
    "ga": 24,
    "gd": -7,
    "pts": 12,
-   "yc": 19,
+   "yc": 21,
    "rc": 1
   },
   {
@@ -256,7 +256,7 @@
    "ga": 24,
    "gd": -11,
    "pts": 12,
-   "yc": 12,
+   "yc": 13,
    "rc": 1
   },
   {
@@ -304,7 +304,7 @@
    "ga": 27,
    "gd": -13,
    "pts": 8,
-   "yc": 21,
+   "yc": 24,
    "rc": 2
   },
   {
@@ -316,9 +316,9 @@
    "w": 2,
    "d": 1,
    "l": 9,
-   "gf": 12,
-   "ga": 29,
-   "gd": -17,
+   "gf": 14,
+   "ga": 30,
+   "gd": -16,
    "pts": 7,
    "yc": 17,
    "rc": 2

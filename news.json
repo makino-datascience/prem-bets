@@ -1,35 +1,260 @@
 {
- "updatedAt": "2026-11-29T15:47:19+00:00",
+ "updatedAt": "2026-11-29T22:32:27+00:00",
  "items": [
   {
-   "title": "Raya starts but Rice out for Arsenal against Man City LIVE!",
+   "title": "Liverpool latest: Carra on 'major full-back issues' and poor forwards in derby",
    "summary": "",
-   "url": "https://www.skysports.com/football/arsenal-vs-manchester-city/live/559554",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-now-tv-premier-league_7417664.jpg?20261127091930",
-   "source": "Sky Sports",
-   "published": "2026-11-29T14:40:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "'Don't ruin my day!' - Ferdinand chats F1 then goes in on Man Utd woes!",
-   "summary": "Rio Ferdinand discusses Kimi Antonelli's sensational season in F1 and shares his throughts on Man Utd woes.",
-   "url": "https://www.skysports.com/watch/video/13617961/qatar-gp-rio-ferdinand-chats-f1-then-goes-in-on-man-utd-woes",
-   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-rio-ferdinand-f1_7419549.jpg?20261129143032",
-   "source": "Sky Sports",
-   "published": "2026-11-29T14:24:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Liverpool latest: Iraola bemoans 'sloppy' performance in Merseyside derby",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "url": "https://www.skysports.com/football/live-blog/11661/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421",
    "source": "Sky Sports",
-   "published": "2026-11-29T14:19:00+00:00",
+   "published": "2026-11-29T22:15:00+00:00",
    "epl": true
   },
   {
-   "title": "Liverpool held by Everton in lively derby as Szoboszlai scores stunner",
+   "title": "Ref Watch: Send your questions in for Dermot after Arsenal-Man City drama!",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions",
+   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-leny-yoro-alexander-isak_7413691.jpg?20261122165102",
+   "source": "Sky Sports",
+   "published": "2026-11-29T21:50:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Man Utd latest: Club needs better defenders, says Nev",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
+   "source": "Sky Sports",
+   "published": "2026-11-29T21:40:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Transfer Centre LIVE! Wright wants Arsenal to make signing of significance in January",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-antonio-nusa-nusa_7409043.jpg?20261117200316",
+   "source": "Sky Sports",
+   "published": "2026-11-29T20:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Celtic 'not good enough' as O'Neill left fuming by penalty call in Hearts defeat",
+   "summary": "\"Bottom line is they weren't good enough.\"",
+   "url": "https://www.skysports.com/football/news/11095/13618137/martin-oneill-fuming-by-penalty-decision-in-celtics-3-1-loss-vs-hearts-but-neil-lennon-insists-hoops-not-good-enough",
+   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-martin-oneill-celtic_7419950.jpg?20261129181944",
+   "source": "Sky Sports",
+   "published": "2026-11-29T19:45:00+00:00",
+   "epl": false
+  },
+  {
+   "title": "Everton latest: We showed our 'DNA' in Liverpool draw, says Moyes",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259",
+   "source": "Sky Sports",
+   "published": "2026-11-29T19:31:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Arsenal latest: The ball hit my hip - Timber on his equaliser",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959",
+   "source": "Sky Sports",
+   "published": "2026-11-29T19:15:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Man City latest: Club to demand 'full explanation' over refereeing calls in Arsenal draw",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453",
+   "source": "Sky Sports",
+   "published": "2026-11-29T19:15:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Liverpool remain in transition as Maddison's magic helping Spurs revival",
+   "summary": "",
+   "url": "https://www.skysports.com/football/news/11661/13618057/liverpool-remain-in-transition-as-magic-james-maddison-keeps-spurs-moving-upwards-premier-league-hits-and-misses",
+   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-premier-league-hits-and-misses_7419893.jpg?20261129175935",
+   "source": "Sky Sports",
+   "published": "2026-11-29T19:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Arsenal rescue draw vs Man City in controversy-packed game",
+   "summary": "FREE TO WATCH: Highlights from the Premier League match between Arsenal and Manchester City.",
+   "url": "https://www.skysports.com/watch/video/13618142/arsenal-2-2-man-city-premier-league-highlights",
+   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-football-premier-league_7419971.jpg?20261129183222",
+   "source": "Sky Sports",
+   "published": "2026-11-29T18:53:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Should Man City have been awarded a penalty?",
+   "summary": "Man City were denied a penalty as VAR deemed that Viktor Gyokeres had his arms in a natural position after Josko Gvardiol's stoppage time shot was blocked by the Arsenal striker.",
+   "url": "https://www.skysports.com/watch/video/13618123/pen-appeal-j-gvardiol-arsenal-2-2-manchester-city",
+   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-football-premier-league_7419979.jpg?20261129183936",
+   "source": "Sky Sports",
+   "published": "2026-11-29T18:35:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "'Shocker', 'Disgrace', 'Unbelievable' - Pundits analyse VAR penalty controversy",
+   "summary": "Manchester City were denied by a \"shocking\" stoppage-time VAR decision over handball in their 2-2 draw with Arsenal .",
+   "url": "https://www.skysports.com/football/news/11661/13618120/man-city-denied-by-shocking-var-decision-over-handball-in-thrilling-draw-at-arsenal",
+   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-viktor-gyokeres-arsenal_7420002.jpg?20261129184633",
+   "source": "Sky Sports",
+   "published": "2026-11-29T18:29:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Man City denied late penalty by VAR in stormy draw with Arsenal",
+   "summary": "Manchester City were controversially denied a stoppage-time penalty in an incident-packed 2-2 draw with Premier League leaders Arsenal at the Emirates Stadium.",
+   "url": "https://www.skysports.com/football/arsenal-vs-manchester-city/report/559554",
+   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-jurrien-timber-arsenal_7419949.jpg?20261129181943",
+   "source": "Sky Sports",
+   "published": "2026-11-29T18:15:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Newcastle latest: Jaissle dismisses Hurzeler's time-wasting accusation",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg?20261001114104",
+   "source": "Sky Sports",
+   "published": "2026-11-29T18:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Brighton latest: 'It doesn't look good' - Hurzeler on injured duo",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-brighton-club-blog_7326693.jpg?20260820165121",
+   "source": "Sky Sports",
+   "published": "2026-11-29T17:54:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Spurs latest: Maddison admits corner goal in Sunderland win was 'fluky'",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-tottenham-club-blog_7326708.jpg?20260820165557",
+   "source": "Sky Sports",
+   "published": "2026-11-29T17:30:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Bournemouth latest: No trophies for 11 wins as Rose praises Tavernier",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13279286/bournemouth-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-bournemouth-club_7326690.jpg?20260820165020",
+   "source": "Sky Sports",
+   "published": "2026-11-29T17:20:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Sunderland latest: 'Doesn't look minor,' says Le Bris on Le Fee injury",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-sunderland-club-blog_7326707.jpg?20260820165538",
+   "source": "Sky Sports",
+   "published": "2026-11-29T17:13:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "McPake hits stunner as Hearts stop Celtic from reclaiming top spot",
+   "summary": "Celtic were unable to reclaim top spot in the Scottish Premiership as they were blown away by Hearts at Tynecastle Park.",
+   "url": "https://www.skysports.com/football/hearts-vs-celtic/report/558419",
+   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-josh-mcpake-premier-league_7419765.jpg?20261129164144",
+   "source": "Sky Sports",
+   "published": "2026-11-29T16:50:00+00:00",
+   "epl": false
+  },
+  {
+   "title": "Fulham latest: 'I don't think he will play this year' - Bobb to undergo scan for injury",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-fulham-news-rumours_7331920.jpg?20260826153855",
+   "source": "Sky Sports",
+   "published": "2026-11-29T16:40:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Bournemouth defeat Fulham to claim eleventh win in a row despite late red",
+   "summary": "FREE TO WATCH: Highlights from Fulham’s match against Bournemouth in the Premier League.",
+   "url": "https://www.skysports.com/watch/video/13618046/fulham-1-2-bournemouth-premier-league-highlights",
+   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-fulham-bournemouth_7419678.jpg?20261129155910",
+   "source": "Sky Sports",
+   "published": "2026-11-29T16:31:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Hull hold on for all three points at Palace",
+   "summary": "FREE TO WATCH: Highlights from the Premier League match between Crystal Palace and Hull City.",
+   "url": "https://www.skysports.com/watch/video/13618041/crystal-palace-2-3-hull-premier-league-highlights",
+   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-football-premier-league_7419739.jpg?20261129162417",
+   "source": "Sky Sports",
+   "published": "2026-11-29T16:26:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Important win for Newcastle as Brighton's unbeaten home record ends",
+   "summary": "FREE TO WATCH: Highlights from the Premier League match between Brighton and Newcastle United.",
+   "url": "https://www.skysports.com/watch/video/13618031/brighton-0-1-newcastle-premier-league-highlights",
+   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-football-premier-league_7419724.jpg?20261129161836",
+   "source": "Sky Sports",
+   "published": "2026-11-29T16:14:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Maddison double gives Spurs win over 10-man Sunderland",
+   "summary": "FREE TO WATCH: Highlights from Sunderland’s match against highlights in the Premier League.",
+   "url": "https://www.skysports.com/watch/video/13618024/sunderland-0-2-spurs-premier-league-highlights",
+   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-sunderland-spurs_7419679.jpg?20261129155947",
+   "source": "Sky Sports",
+   "published": "2026-11-29T16:09:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Maddison scores direct from a corner as Spurs win at 10-man Sunderland",
+   "summary": "James Maddison's double, including a goal directly from a corner, gave Tottenham a 2-0 win at 10-man Sunderland to leave the Black Cats in the relegation zone.",
+   "url": "https://www.skysports.com/football/sunderland-vs-tottenham-hotspur/report/559563",
+   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-james-maddison-spurs_7419570.jpg?20261129144609",
+   "source": "Sky Sports",
+   "published": "2026-11-29T16:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Brighton beaten again as Newcastle secure big win for Jaissle",
+   "summary": "High-flying Brighton suffered a second successive Premier League defeat as Harvey Barnes’ early penalty earned Newcastle a 1-0 success at the Amex Stadium.",
+   "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-newcastle-united/report/559555",
+   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-harvey-barnes-premier-league_7419547.jpg?20261129142810",
+   "source": "Sky Sports",
+   "published": "2026-11-29T16:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Ruthless Bournemouth make it 11 in a row with Fulham victory",
+   "summary": "Bournemouth's incredible winning run extended to 11 games in all competitions as Marco Rose's inspired substitutions led them to a 2-1 win over Fulham.",
+   "url": "https://www.skysports.com/football/fulham-vs-bournemouth/report/559558",
+   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-justin-kluivert-bournemouth_7419640.jpg?20261129153525",
+   "source": "Sky Sports",
+   "published": "2026-11-29T16:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Vivianne Miedema on how Euro 2022 changed English football forever",
+   "summary": "The Netherlands international arrived in English football in 2017",
+   "url": "https://www.fourfourtwo.com/person/player/england-winning-the-euros-has-really-developed-womens-football-the-change-has-been-massive-in-the-last-10-years-vivianne-miedema-on-how-euro-2022-changed-english-football-forever",
+   "image": "https://cdn.mos.cms.futurecdn.net/Lf4yeJx8FpQXaddbf2Fxdb-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-11-29T16:00:00+00:00",
+   "epl": false
+  },
+  {
+   "title": "Liverpool held by Everton in lively derby",
    "summary": "Liverpool had their recent winning momentum halted by rivals Everton in a lively 1-1 draw at the Hill Dickinson Stadium.",
    "url": "https://www.skysports.com/football/everton-vs-liverpool/report/559557",
    "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-everton_7419433.jpg?20261129121426",
@@ -47,33 +272,6 @@
    "epl": true
   },
   {
-   "title": "Swansea thrash Cardiff in South Wales derby",
-   "summary": "Swansea claimed the South Wales derby bragging rights with a 3-0 win over Cardiff to return to the Championship play-off places.",
-   "url": "https://www.skysports.com/football/swansea-city-vs-cardiff-city/report/560710",
-   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-efl-championship_7419445.jpg?20261129122306",
-   "source": "Sky Sports",
-   "published": "2026-11-29T13:50:00+00:00",
-   "epl": false
-  },
-  {
-   "title": "Newcastle latest: Steur misses Brighton game with illness",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "image": "https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg?20261001114104",
-   "source": "Sky Sports",
-   "published": "2026-11-29T13:43:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Celtic denied penalty vs Hearts after long VAR check LIVE on Sky!",
-   "summary": "",
-   "url": "https://www.skysports.com/football/hearts-vs-celtic/live/558419",
-   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-hearts-celtic-altena_7419631.jpg?20261129153116",
-   "source": "Sky Sports",
-   "published": "2026-11-29T13:35:00+00:00",
-   "epl": false
-  },
-  {
    "title": "Watch Arsenal vs Manchester City: FREE streams and TV info",
    "summary": "Here's how to watch Arsenal vs Manchester City for free online from anywhere in the world, as the Premier League champions face their title rivals.",
    "url": "https://www.fourfourtwo.com/competition/watch-arsenal-vs-manchester-city-premier-league-2026-27-free",
@@ -83,66 +281,12 @@
    "epl": true
   },
   {
-   "title": "Park out of England's World-Cup play-off against Ukraine",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
-   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-jess-park-england_7419465.jpg?20261129131757",
-   "source": "Sky Sports",
-   "published": "2026-11-29T13:18:00+00:00",
-   "epl": false
-  },
-  {
-   "title": "Fulham latest: Bobb to undergo scan on groin injury",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-fulham-news-rumours_7331920.jpg?20260826153855",
-   "source": "Sky Sports",
-   "published": "2026-11-29T13:15:00+00:00",
-   "epl": true
-  },
-  {
    "title": "Stan Collymore on the impressive longevity of Sir Alex Ferguson",
    "summary": "The former Nottingham Forest and Liverpool forward has reflected on Fergie’s ‘stunning’ achievements at Old Trafford",
    "url": "https://www.fourfourtwo.com/person/player/my-career-was-only-14-years-sir-alex-ferguson-was-there-for-27-its-sad-for-manchester-united-that-theyve-frittered-away-what-they-inherited-when-he-retired-stan-collymore-on-fergies-longevity",
    "image": "https://cdn.mos.cms.futurecdn.net/B3F6sb7vx2GvvbtR95EeF3-1920-80.jpg",
    "source": "FourFourTwo",
    "published": "2026-11-29T13:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Subs Scott and Kluivert combine to restore Cherries lead at Fulham LIVE!",
-   "summary": "",
-   "url": "https://www.skysports.com/football/fulham-vs-bournemouth/live/559558",
-   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-justin-kluivert-bournemouth_7419640.jpg?20261129153525",
-   "source": "Sky Sports",
-   "published": "2026-11-29T12:35:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Hull double lead at rock-bottom Crystal Palace LIVE!",
-   "summary": "",
-   "url": "https://www.skysports.com/football/crystal-palace-vs-hull-city/live/559556",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-sorba-thomas_7419645.jpg?20261129153934",
-   "source": "Sky Sports",
-   "published": "2026-11-29T12:30:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Maddison scores directly from corner to double Spurs' lead at 10-man Sunderland LIVE!",
-   "summary": "",
-   "url": "https://www.skysports.com/football/sunderland-vs-tottenham-hotspur/live/559563",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-sunderland_7419654.jpg?20261129154301",
-   "source": "Sky Sports",
-   "published": "2026-11-29T12:25:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Brighton hit the post in search of equaliser vs Newcastle LIVE!",
-   "summary": "",
-   "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-newcastle-united/live/559555",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-brighton_7419658.jpg?20261129154546",
-   "source": "Sky Sports",
-   "published": "2026-11-29T12:15:00+00:00",
    "epl": true
   },
   {
@@ -236,103 +380,13 @@
    "epl": false
   },
   {
-   "title": "Real Madrid suffer shock defeat as Bellingham is sent off",
-   "summary": "Highlights of the La Liga match between Real Madrid and Alaves.",
-   "url": "https://www.skysports.com/watch/video/13617849/real-madrid-1-2-alaves-la-liga-highlights",
-   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-football-laliga-real-madrid_7419288.jpg?20261128224756",
-   "source": "Sky Sports",
-   "published": "2026-11-28T22:44:00+00:00",
-   "epl": false
-  },
-  {
-   "title": "How much worse can it possibly get for Man Utd?",
-   "summary": "Mauricio Pochettino is new to this. It's not his fault. But one might argue there is a reason Joshua Zirkzee had not started a Premier League game since early May until Saturday. He is not very good.",
-   "url": "https://www.skysports.com/football/news/11661/13617797/manchester-united-get-worse-by-the-week-is-this-rock-bottom-or-can-new-levels-of-low-be-found-in-the-perils-of-the-premier-league-relegation-scrap",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-mauricio-pochettino_7418895.jpg?20261128171021",
-   "source": "Sky Sports",
-   "published": "2026-11-28T22:30:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Bellingham sent off as Alaves beat Real Madrid, Kimmich dismissed in Bayern draw",
+   "title": "Raphinha hat-trick as Barcelona thrash Deportivo",
    "summary": "",
    "url": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-jude-bellingham-real_7419317.jpg?20261129071719",
+   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-barcelona-raphinha_7420195.jpg?20261129221423",
    "source": "Sky Sports",
    "published": "2026-11-28T21:59:00+00:00",
    "epl": false
-  },
-  {
-   "title": "Aston Villa latest: Villa heading in right direction, says Emery",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826",
-   "source": "Sky Sports",
-   "published": "2026-11-28T20:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Ipswich twice fight back in exciting draw with Villa",
-   "summary": "Ipswich came from behind twice to pick up a 2-2 draw with Aston Villa, who extended their run of unbeaten Premier League games to eight.",
-   "url": "https://www.skysports.com/football/ipswich-town-vs-aston-villa/report/559559",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-leif-davis-premier-league_7419110.jpg?20261128185024",
-   "source": "Sky Sports",
-   "published": "2026-11-28T19:30:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Pochettino admits Man Utd job is tougher than he expected",
-   "summary": "Manchester United boss Mauricio Pochettino has admitted the job he faces at Old Trafford is \"tougher than expected\" after a humiliating 4-0 defeat to Brentford left his side facing another difficult week.",
-   "url": "https://www.skysports.com/football/news/11661/13617771/mauricio-pochettino-admits-manchester-united-job-tougher-than-expected-after-second-successive-4-0-premier-league-thrashing",
-   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-mauricio-pochettino_7418833.jpg?20261128165120",
-   "source": "Sky Sports",
-   "published": "2026-11-28T19:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Man Utd latest: Poch says club must 'accept reality' over relegation fight",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
-   "source": "Sky Sports",
-   "published": "2026-11-28T17:30:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Brentford latest: Andrews hails Wilson in Thiago absence after Old Trafford double",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13279280/brentford-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-brentford-club-blog_7326692.jpg?20260820165049",
-   "source": "Sky Sports",
-   "published": "2026-11-28T17:30:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Brentford thump Man Utd for FOUR to condemn Poch to Old Trafford debut defeat",
-   "summary": "FREE TO WATCH: Highlights from Manchester United’s match against Brentford in the Premier League.",
-   "url": "https://www.skysports.com/watch/video/13617677/manchester-united-0-4-brentford-premier-league-highlights",
-   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-man-utd-brentford_7418872.jpg?20261128170609",
-   "source": "Sky Sports",
-   "published": "2026-11-28T17:13:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Poch suffers nightmare Old Trafford debut as brilliant Brentford pile on misery",
-   "summary": "Manchester United sank to another frightening low in Mauricio Pochettino's first home game in charge, thrashed 4-0 by Champions League-chasing Brentford at Old Trafford.",
-   "url": "https://www.skysports.com/football/manchester-united-vs-brentford/report/559561",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7418844.jpg?20261128165831",
-   "source": "Sky Sports",
-   "published": "2026-11-28T17:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Leeds climb into top six with dominant Coventry win",
-   "summary": "Leeds' European push continued in a dominant 3-0 victory over Coventry.",
-   "url": "https://www.skysports.com/football/leeds-united-vs-coventry-city/report/559560",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-sean-longstaff_7418837.jpg?20261128165524",
-   "source": "Sky Sports",
-   "published": "2026-11-28T16:50:00+00:00",
-   "epl": true
   },
   {
    "title": "John Arne Riise opens up on leaving Liverpool at 27 years old",
@@ -533,24 +587,6 @@
    "epl": true
   },
   {
-   "title": "The English Lamine Yamal? Why Williams-Barnett is getting Spurs fans excited",
-   "summary": "To earn comparisons to Lamine Yamal after just three Premier League appearances might seem a little far-fetched, but Roberto De Zerbi showed no hesitation.",
-   "url": "https://www.skysports.com/football/news/11661/13616313/why-sky-is-the-limit-for-luca-williams-barnett-as-roberto-de-zerbi-makes-lamine-yamal-comparisons",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-spurs_7416025.jpg?20261125101151",
-   "source": "Sky Sports",
-   "published": "2026-11-27T10:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Brighton's perfect blend: The duo key to Seagulls' rise",
-   "summary": "It was a painful Sunday afternoon at Hull, but by the time Brighton pair Luka Vuskovic and Pascal Gross arrived at the beachside restaurant on Tuesday, you got the impression they didn't need too much of the bracing…",
-   "url": "https://www.skysports.com/football/news/11661/13616787/pascal-gross-and-luka-vuskovic-helping-drive-fabian-hurzelers-brighton-and-their-stunning-premier-league-start",
-   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-pascal-gross-luka-vuskovic_7417035.jpg?20261126124345",
-   "source": "Sky Sports",
-   "published": "2026-11-27T10:00:00+00:00",
-   "epl": true
-  },
-  {
    "title": "I played a game in Martin Odegaard's virtual boots – it's even more difficult than you might think",
    "summary": "FourFourTwo tried out Be Your Best's state-of-the-art VR scanning technology - it was an illuminating experience into the mind of a top-level footballer",
    "url": "https://www.fourfourtwo.com/products-kit/i-played-a-game-in-martin-odegaards-virtual-boots-its-even-more-difficult-than-you-might-think",
@@ -575,15 +611,6 @@
    "image": "https://cdn.mos.cms.futurecdn.net/826A6BjN523255zJunLLEV-1920-80.jpg",
    "source": "FourFourTwo",
    "published": "2026-11-27T09:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Hull should be in League One, says xG - so how do they keep winning?",
-   "summary": "Hull aren't doing much wrong as a newly promoted club so far. A great start to the campaign has them middle of the Premier League table, clear of the relegation zone and unbeaten at home all season.",
-   "url": "https://www.skysports.com/football/news/11661/13616834/hull-city-should-be-in-league-one-this-season-according-to-expected-goals-so-how-do-the-tigers-keep-winning-in-the-premier-league",
-   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-hull-city_7417132.jpg?20261126143332",
-   "source": "Sky Sports",
-   "published": "2026-11-27T08:00:00+00:00",
    "epl": true
   },
   {
@@ -692,24 +719,6 @@
    "image": "https://cdn.mos.cms.futurecdn.net/JuLAmqvmZmBKvVN8dGH7t9-1920-80.jpg",
    "source": "FourFourTwo",
    "published": "2026-11-26T09:56:01+00:00",
-   "epl": true
-  },
-  {
-   "title": "The Big Liverpool Crossword",
-   "summary": "Can you solve this Liverpool puzzle?",
-   "url": "https://www.fourfourtwo.com/quiz/the-big-liverpool-crossword",
-   "image": "https://cdn.mos.cms.futurecdn.net/szk6jP9XaWKqMRcfeJ9QfU-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-11-26T09:19:21+00:00",
-   "epl": true
-  },
-  {
-   "title": "Why do teams mark man-to-man? Watch Affengruber's masterclass against Haaland",
-   "summary": "The sight of Matthijs de Ligt, arms outstretched in disbelief at the lack of cover as Alexander Isak raced away from him, immediately felt symbolic. The Dutchman is only 27 years old but this looked like a zonal…",
-   "url": "https://www.skysports.com/football/news/11661/13616072/david-affengruber-masterclass-against-erling-haaland-showed-why-man-to-man-marking-is-popular-in-premier-league",
-   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-premier-league-fulham_7416216.jpg?20261125133643",
-   "source": "Sky Sports",
-   "published": "2026-11-25T16:00:00+00:00",
    "epl": true
   }
  ]
