@@ -1,94 +1,391 @@
 {
- "updatedAt": "2026-12-02T02:02:46+00:00",
+ "updatedAt": "2026-12-03T00:54:00+00:00",
  "items": [
   {
-   "title": "Papers: Garnacho offered Aston Villa exit by LaLiga club",
-   "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
-   "url": "https://www.skysports.com/football/news/11661/13618823/aston-villa-transfer-news-alejandro-garnacho-offered-way-out-of-villa-park-by-spanish-side-getafe-paper-talk",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
+   "title": "Arsenal latest: Arteta 'p***** off' at late Brentford equaliser",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959",
    "source": "Sky Sports",
-   "published": "2026-12-01T23:00:00+00:00",
+   "published": "2026-12-02T23:20:00+00:00",
    "epl": true
   },
   {
-   "title": "Ipswich latest: Coventry loss not good enough, says O'Neil",
+   "title": "Forest latest: Club to lodge complaint with ProRef after draw at Hull",
    "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-ipswich-news-rumours_7331921.jpg?20260826153921",
+   "url": "https://www.skysports.com/football/live-blog/11661/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-nottingham-forest_7331923.jpg?20260826154014",
    "source": "Sky Sports",
-   "published": "2026-12-01T22:37:00+00:00",
-   "epl": false
-  },
-  {
-   "title": "Coventry latest: 'Thomas-Asante appreciation night' declares Lampard",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13541482/coventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-coventry-club-blog_7326694.jpg?20260820165142",
-   "source": "Sky Sports",
-   "published": "2026-12-01T22:30:00+00:00",
-   "epl": false
-  },
-  {
-   "title": "Coventry move six points clear of drop zone with win over Ipswich",
-   "summary": "Coventry moved six points clear of the Premier League relegation zone as Brandon Thomas-Asante's double gave them a 2-0 win over fellow newly promoted side Ipswich.",
-   "url": "https://www.skysports.com/football/coventry-city-vs-ipswich-town/report/559568",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-coventry-ipswich_7421855.jpg?20261201224818",
-   "source": "Sky Sports",
-   "published": "2026-12-01T22:00:00+00:00",
+   "published": "2026-12-02T23:17:00+00:00",
    "epl": true
   },
   {
-   "title": "Ireland win but Wales and Scotland beaten in World Cup qualifying play-offs",
-   "summary": "Wales were beaten 2-1 by Norway in the first leg of their Women's World Cup qualifying round two play-off first leg at the Cardiff City Stadium.",
-   "url": "https://www.skysports.com/football/news/11095/13618908/womens-world-cup-qualifying-play-offs-wales-and-scotland-beaten-but-republic-of-ireland-win-in-poland",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-norway-womens-world-cup_7421994.jpg?20261201234119",
+   "title": "Could late win over Palace be turning point for Chelsea and Alonso?",
+   "summary": "Usually so reserved on the touchline, not even Xabi Alonso could keep his cool when Estevao scored Chelsea's winner to complete a stunning stoppage-time turnaround against Crystal Palace.",
+   "url": "https://www.skysports.com/football/news/11661/13619340/chelsea-2-1-crystal-palace-could-dramatic-late-victory-be-turning-point-for-xabi-alonso-at-stamford-bridge",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-chelsea-estevao_7422954.jpg?20261202225443",
    "source": "Sky Sports",
-   "published": "2026-12-01T22:00:00+00:00",
+   "published": "2026-12-02T23:04:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Aston Villa latest: Madjo 'speechless' after winner against Everton",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826",
+   "source": "Sky Sports",
+   "published": "2026-12-02T23:02:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Carragher: Poch doesn't know Man Utd squad and it's costing them",
+   "summary": "Jamie Carragher says Mauricio Pochettino \"doesn't know the squad\" after his team selection came under fire during Manchester United's 2-1 defeat at Newcastle, extending their winless run to 11 games.",
+   "url": "https://www.skysports.com/football/news/11661/13619386/man-utd-jamie-carragher-says-mauricio-pochettino-doesnt-know-his-squad-as-relegation-fears-grow-following-newcastle-loss",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-pochettino-manchester-united_7422990.jpg?20261202233252",
+   "source": "Sky Sports",
+   "published": "2026-12-02T22:50:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Man Utd lose again as Barnes scores twice to seal Newcastle win",
+   "summary": "Highlights from the Premier League match between Manchester United and Newcastle.",
+   "url": "https://www.skysports.com/watch/video/13619377/newcastle-2-1-manchester-united-premier-league-highlights",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-harvey-barnes-newcastle_7422863.jpg?20261202221736",
+   "source": "Sky Sports",
+   "published": "2026-12-02T22:41:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Barcola bags 95th-minute winner for Liverpool to sink Sunderland",
+   "summary": "Bradley Barcola’s first Premier League goal proved to be a 95th-minute winner for Liverpool as they edged to a 2-1 victory over a stubborn Sunderland side at Anfield.",
+   "url": "https://www.skysports.com/football/liverpool-vs-sunderland/report/559570",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-bradley-barcola-premier-league_7422760.jpg?20261202213211",
+   "source": "Sky Sports",
+   "published": "2026-12-02T22:39:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Leeds latest: Farke feels attack was lacking in 'deserved' loss at Man City",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-leeds-club-blog_7326700.jpg?20260820165402",
+   "source": "Sky Sports",
+   "published": "2026-12-02T22:35:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Man City end winless run as Haaland scores another landmark goal",
+   "summary": "Manchester City won for the first time in the Premier League since mid-October as goals from Enzo Fernandez and Erling Haaland secured a comfortable 2-0 victory over Leeds.",
+   "url": "https://www.skysports.com/football/manchester-city-vs-leeds-united/report/559571",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-erling-haaland-man-city_7422648.jpg?20261202202234",
+   "source": "Sky Sports",
+   "published": "2026-12-02T22:30:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Madjo magic gives Villa comeback win over Everton",
+   "summary": "Premier League highlights from the match between Aston Villa and Everton.",
+   "url": "https://www.skysports.com/watch/video/13619361/aston-villa-2-1-everton-premier-league-highlights",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-aston-villa-everton_7422869.jpg?20261202222149",
+   "source": "Sky Sports",
+   "published": "2026-12-02T22:27:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Ouattara scores late Brentford leveller to deny Arsenal win",
+   "summary": "Highlights from the Premier League match between Brentford and Arsenal.",
+   "url": "https://www.skysports.com/watch/video/13619358/brentford-1-1-arsenal-premier-league-highlights",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-brentford-arsenal_7422855.jpg?20261202221403",
+   "source": "Sky Sports",
+   "published": "2026-12-02T22:26:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "'Horror show' defending costs Man Utd at Newcastle",
+   "summary": "\"Horror show\" defending from Manchester United cost them in a 2-1 defeat at Newcastle, as their miserable wait for a Premier League win stretched to 11 games.",
+   "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-united/report/559572",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-harvey-barnes-newcastle-united_7422715.jpg?20261202210711",
+   "source": "Sky Sports",
+   "published": "2026-12-02T22:22:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Magical Madjo goal ends Villa's winless run with win over Everton",
+   "summary": "A moment of magic from 17-year-old Brian Madjo ended Aston Villa's seven-match winless run, beating Everton 2-1 in the Premier League on Wednesday.",
+   "url": "https://www.skysports.com/football/aston-villa-vs-everton/report/559564",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-brian-madjo-aston-villa_7422854.jpg?20261202221315",
+   "source": "Sky Sports",
+   "published": "2026-12-02T22:15:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Man City latest: Haaland eyeing Aguero's all-time record after moving second",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453",
+   "source": "Sky Sports",
+   "published": "2026-12-02T22:02:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Barcola's late winner gives Liverpool victory over Sunderland",
+   "summary": "Premier League highlights from the match between Liverpool and Sunderland.",
+   "url": "https://www.skysports.com/watch/video/13619329/liverpool-2-1-sunderland-premier-league-highlights",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-liverpool-sunderland_7422770.jpg?20261202213843",
+   "source": "Sky Sports",
+   "published": "2026-12-02T21:57:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Chelsea stage stunning stoppage-time comeback to beat Crystal Palace",
+   "summary": "Chelsea scored in the 94th and 97th minutes to claim a stunning comeback win over Crystal Palace at Stamford Bridge.",
+   "url": "https://www.skysports.com/football/chelsea-vs-crystal-palace/report/559567",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-estevao-chelsea-crystal-palace_7422752.jpg?20261202212941",
+   "source": "Sky Sports",
+   "published": "2026-12-02T21:56:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Colwill and Estevao inspire remarkable Chelsea comeback to beat Palace",
+   "summary": "Highlights from the Premier League match between Chelsea and Crystal Palace.",
+   "url": "https://www.skysports.com/watch/video/13619316/chelsea-2-1-crystal-palace-premier-league-highlights",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-chelsea-palace_7422796.jpg?20261202214708",
+   "source": "Sky Sports",
+   "published": "2026-12-02T21:50:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Hull keep unbeaten home record intact with Forest draw",
+   "summary": "Hull continued their unbeaten start at home after Oli McBurnie's penalty helped them claim a hard-fought point in a 1-1 draw with Nottingham Forest.",
+   "url": "https://www.skysports.com/football/hull-city-vs-nottingham-forest/report/559569",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-oli-mcburnie-hull-city_7422704.jpg?20261202205136",
+   "source": "Sky Sports",
+   "published": "2026-12-02T21:46:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Bournemouth's winning run ended by Brighton draw",
+   "summary": "Bournemouth's 11-game winning run came to an end as they drew 0-0 with Brighton in the Premier League.",
+   "url": "https://www.skysports.com/football/bournemouth-vs-brighton-and-hove-albion/report/559565",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-brighton_7422693.jpg?20261202204604",
+   "source": "Sky Sports",
+   "published": "2026-12-02T21:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Man Utd latest: 'Completely unfair' - Poch hits back at new-manager bounce question",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
+   "source": "Sky Sports",
+   "published": "2026-12-02T19:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Watch Aston Villa vs Everton: Live streams and TV channels",
+   "summary": "Here's how to watch Aston Villa vs Everton online from anywhere in the world, in the latest chapter of a storied Premier League fixture.",
+   "url": "https://www.fourfourtwo.com/competition/watch-aston-villa-vs-everton-premier-league-2026-27",
+   "image": "https://cdn.mos.cms.futurecdn.net/iBuEYcCqWXMVBVxqUUZxae-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-02T17:45:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Watch Bournemouth vs Brighton: Live streams and TV channels",
+   "summary": "Here's how to watch Bournemouth vs Brighton online from anywhere in the world as the Cherries target a 12th successive win.",
+   "url": "https://www.fourfourtwo.com/competition/watch-bournemouth-vs-brighton-premier-league-2026-27",
+   "image": "https://cdn.mos.cms.futurecdn.net/rRNXbHUVbptU6ivhKGQ6jm-1920-80.png",
+   "source": "FourFourTwo",
+   "published": "2026-12-02T17:30:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Watch Newcastle United vs Manchester United: Live streams and TV channels",
+   "summary": "Here's how to watch Newcastle United vs Manchester United online from anywhere in the world for free with live streams, TV channels, kick-off time and predictions included.",
+   "url": "https://www.fourfourtwo.com/competition/watch-newcastle-united-vs-manchester-united-free-premier-league-2026-27",
+   "image": "https://cdn.mos.cms.futurecdn.net/s4HGPGBtPpt3yPnj7Cq9NQ-1920-80.png",
+   "source": "FourFourTwo",
+   "published": "2026-12-02T17:15:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Watch Brentford vs Arsenal: Live streams and TV channels",
+   "summary": "Here's how to watch Brentford vs Arsenal online from anywhere in the world as the Gunners seek a first win in three.",
+   "url": "https://www.fourfourtwo.com/competition/watch-brentford-vs-arsenal-premier-league-2026-27",
+   "image": "https://cdn.mos.cms.futurecdn.net/xM27SeM8kp75WWKQjCiwVZ-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-02T17:15:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Watch Hull City vs Nottingham Forest: Live streams and TV channels",
+   "summary": "Here's how to watch Hull City vs Nottingham Forest online from anywhere in the world as the Tigers target a third consecutive Premier League win.",
+   "url": "https://www.fourfourtwo.com/competition/watch-hull-city-vs-nottingham-forest-premier-league-2026-27",
+   "image": "https://cdn.mos.cms.futurecdn.net/DE3ADGxxpq8dm9YqSgf7Vc-1920-80.png",
+   "source": "FourFourTwo",
+   "published": "2026-12-02T17:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Watch Chelsea vs Crystal Palace: Live streams and TV details",
+   "summary": "Here's how to watch Chelsea vs Crystal Palace online from anywhere in the world as two London clubs meet at Stamford Bridge in the Premier League.",
+   "url": "https://www.fourfourtwo.com/competition/watch-chelsea-vs-crystal-palace-premier-league-2026-27",
+   "image": "https://cdn.mos.cms.futurecdn.net/rF4byJGPm86mj26m2QNcga-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-02T17:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Whatever happened to the Jack Grealish Aston Villa once knew?",
+   "summary": "The Everton man returns to Villa Park with a major point to prove",
+   "url": "https://www.fourfourtwo.com/person/coaches-managers/whatever-happened-to-the-jack-grealish-aston-villa-once-knew",
+   "image": "https://cdn.mos.cms.futurecdn.net/bKMNmG7Ms7Kp9aP4kPDUL4-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-02T17:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "How to watch Manchester City vs Leeds United: Live streams",
+   "summary": "Here's how to watch Manchester City vs Leeds United online from anywhere in the world as Daniel Farke's side visit the Etihad Stadium in the Premier League.",
+   "url": "https://www.fourfourtwo.com/competition/watch-manchester-city-vs-leeds-united-premier-league-2026-27",
+   "image": "https://cdn.mos.cms.futurecdn.net/r6niQP8rSY8ZrqUvGbZPj9-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-02T16:30:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Watch Liverpool vs Sunderland for FREE: Live streams",
+   "summary": "Here's how to watch Liverpool vs Sunderland for free online from anywhere, as Andoni Iraola's side welcome the Black Cats to Anfield in the Premier League.",
+   "url": "https://www.fourfourtwo.com/competition/watch-liverpool-vs-sunderland-premier-league-2026-27-free",
+   "image": "https://cdn.mos.cms.futurecdn.net/gZYbZyJ2ymbfk5aduMnsEC-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-02T16:25:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "How to watch Barcelona vs Atletico Madrid for FREE: Live stream HUGE La Liga clash online from anywhere",
+   "summary": "Here's how to watch Barcelona vs Atletico Madrid for free online from anywhere in the world with TV channels, predictions and kick-off time for the La Liga game.",
+   "url": "https://www.fourfourtwo.com/competition/watch-barcelona-vs-atletico-madrid-la-liga-2026-27-free",
+   "image": "https://cdn.mos.cms.futurecdn.net/TjSWnPefSgAHdXZzBkCKSV-1920-80.png",
+   "source": "FourFourTwo",
+   "published": "2026-12-02T16:00:00+00:00",
    "epl": false
   },
   {
-   "title": "Newcastle latest: Jaissle provides fitness update on trio",
+   "title": "Jorginho tests positive for doping and faces HUGE ban: report",
+   "summary": "Former Arsenal and Chelsea man Jorginho could be about to face a major suspension after testing positive for banned substances",
+   "url": "https://www.fourfourtwo.com/person/player/jorginho-tests-positive-for-doping-and-faces-huge-ban-report",
+   "image": "https://cdn.mos.cms.futurecdn.net/MHbFvQjLf6bS2e3Bn7ZBuY-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-02T14:53:50+00:00",
+   "epl": true
+  },
+  {
+   "title": "Manchester United agree deal with transfer chief, hours after Jason Wilcox sacking: report",
+   "summary": "Manchester United have moved to stabilise the boardroom, after the Jason Wilcox bombshell",
+   "url": "https://www.fourfourtwo.com/transfer/manchester-united-agree-deal-with-transfer-chief-hours-after-jason-wilcox-sacking-report",
+   "image": "https://cdn.mos.cms.futurecdn.net/hY2bqjJ48DbmAcpz2YLvrC-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-02T14:09:05+00:00",
+   "epl": true
+  },
+  {
+   "title": "Arsenal in 'formal talks' for Nico Paz, with deal accelerating: report",
+   "summary": "Arsenal are looking to bring in superstar Nico Paz to aid their assault for silverware this season",
+   "url": "https://www.fourfourtwo.com/transfer/arsenal-in-formal-talks-for-nico-paz-with-deal-accelerating-report",
+   "image": "https://cdn.mos.cms.futurecdn.net/8KqgGmfb5SvPxz2DkUJQB8-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-02T13:23:32+00:00",
+   "epl": true
+  },
+  {
+   "title": "Manchester United director performs surprise Old Trafford U-turn after sacking: report",
+   "summary": "Twenty-four hours on from director of football Jason Wilcox's sacking by the Old Trafford hierarchy, another high-ranking Manchester United figure has extended his stay with the club",
+   "url": "https://www.fourfourtwo.com/transfer/manchester-united-director-performs-surprise-old-trafford-u-turn-after-sacking-report",
+   "image": "https://cdn.mos.cms.futurecdn.net/XV5nPr6zcAc6qS9tHgQe3n-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-02T12:45:06+00:00",
+   "epl": true
+  },
+  {
+   "title": "Manchester United report: Three coaches have 'voiced criticism to varying degrees' over young star's work ethic, with January move shaping up",
+   "summary": "Manchester United have huge problems at Old Trafford and beyond, as they fight a relegation battle",
+   "url": "https://www.fourfourtwo.com/transfer/manchester-united-report-three-coaches-have-voiced-criticism-to-varying-degrees-over-young-stars-work-ethic-with-january-move-shaping-up",
+   "image": "https://cdn.mos.cms.futurecdn.net/mD4GacihyVg7ubwZZA3dyc-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-02T10:59:20+00:00",
+   "epl": true
+  },
+  {
+   "title": "Squeezing another level from Julio Enciso could be what keeps Ipswich Town in the Premier League",
+   "summary": "Ipswich were beaten at Coventry City but their creative wildcard still has room to grow",
+   "url": "https://www.fourfourtwo.com/person/player/squeezing-another-level-from-julio-enciso-could-be-what-keeps-ipswich-town-in-the-premier-league",
+   "image": "https://cdn.mos.cms.futurecdn.net/qvw4CWm2EZnBQFUhKHKcPi-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-02T10:35:03+00:00",
+   "epl": true
+  },
+  {
+   "title": "Manchester United receive striker lifeline: report",
+   "summary": "Manchester United could do a lot worse than solving their striker crisis with Aston Villa outcast Tammy Abraham",
+   "url": "https://www.fourfourtwo.com/transfer/manchester-united-could-do-a-lot-worse-than-signing-aston-villa-outcast-in-january-transfer-quick-fix",
+   "image": "https://cdn.mos.cms.futurecdn.net/X7zJVaAAWvGMb7iyVUEnbe-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-02T10:22:47+00:00",
+   "epl": true
+  },
+  {
+   "title": "Newcastle latest: Jaissle looking forward to 'special' derby day after Man Utd win",
    "summary": "",
    "url": "https://www.skysports.com/football/live-blog/11661/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "image": "https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg?20261001114104",
    "source": "Sky Sports",
-   "published": "2026-12-01T20:25:00+00:00",
+   "published": "2026-12-02T09:00:00+00:00",
    "epl": true
   },
   {
-   "title": "Hull City latest: Jakirovic takes pressure off in-form McBurnie",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-hull-city-club-blog_7326699.jpg?20260820165339",
-   "source": "Sky Sports",
-   "published": "2026-12-01T19:40:00+00:00",
+   "title": "“They believed my legs had gone”: Schwarzer on leaving Southgate’s Boro",
+   "summary": "Mark Schwarzer still had miles left in the tank, as he went on to prove at Fulham -but there were those at Middlesbrough who felt his race was run",
+   "url": "https://www.fourfourtwo.com/person/player/the-minute-i-knew-that-was-the-situation-at-middlesbrough-i-needed-to-find-another-club-mark-schwarzer-on-leaving-gareth-southgates-boro",
+   "image": "https://cdn.mos.cms.futurecdn.net/dpNHbFFp2c3GyTacayK72G-1920-80.png",
+   "source": "FourFourTwo",
+   "published": "2026-12-02T09:00:00+00:00",
    "epl": true
   },
   {
-   "title": "Brentford latest: Wilson ruled out of Arsenal game",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13279280/brentford-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-brentford-club-blog_7326692.jpg?20260820165049",
-   "source": "Sky Sports",
-   "published": "2026-12-01T19:30:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "England take control of World Cup destiny with dominant Ukraine win",
-   "summary": "England took control of their Women's World Cup qualifying campaign by beating Ukraine 4-0 in the first leg of their second-round play-off tie.",
-   "url": "https://www.skysports.com/football/ukraine-women-vs-england-women/report/578866",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-georgia-stanway-england_7421688.jpg?20261201185320",
-   "source": "Sky Sports",
-   "published": "2026-12-01T19:00:00+00:00",
+   "title": "The Big Harry Kane Quiz",
+   "summary": "Can you answer these 20 questions about the best footballer in the world?",
+   "url": "https://www.fourfourtwo.com/quiz/the-big-harry-kane-quiz",
+   "image": "https://cdn.mos.cms.futurecdn.net/W9XvTsiZEwLtDPisRyRyLK-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-02T08:00:00+00:00",
    "epl": false
   },
   {
-   "title": "Konsa relishing Saliba competition as Arteta faces 'headache'",
-   "summary": "Ezri Konsa has welcomed the healthy competition William Saliba will bring as he returns from injury - and says Mikel Arteta has a \"headache\" in terms of Arsenal centre-backs.",
-   "url": "https://www.skysports.com/football/news/11661/13618826/ezri-konsa-arsenal-defender-discusses-competition-with-the-returning-william-saliba-and-importance-of-mikel-arteta",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-konsa-saliba_7421625.jpg?20261201173155",
+   "title": "Written-off Chelsea star could be the only thing keeping Xabi Alonso in a job at Stamford Bridge",
+   "summary": "Joao Pedro’s injury has derailed Chelsea’s season but Emmanuel Emegha is the striker to get the Blues back on track",
+   "url": "https://www.fourfourtwo.com/person/player/written-off-chelsea-star-could-be-what-ultimately-keeps-xabi-alonso-in-a-job-at-stamford-bridge",
+   "image": "https://cdn.mos.cms.futurecdn.net/Zg4K5g962GJchCtMx4zLeH-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-02T07:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Quickfire Quiz 258: Can you answer 10 questions in 90 seconds?",
+   "summary": "Tackle these 10 football trivia questions about Iker Casillas, appearance records, brothers and more!",
+   "url": "https://www.fourfourtwo.com/quiz/quickfire-quiz-258",
+   "image": "https://cdn.mos.cms.futurecdn.net/kyXb7SAVpCuxfkcJsb8hHf-1920-80.png",
+   "source": "FourFourTwo",
+   "published": "2026-12-02T06:00:00+00:00",
+   "epl": false
+  },
+  {
+   "title": "Man Utd's defence fails again as sloppy Arsenal give title rivals hope",
+   "summary": "",
+   "url": "https://www.skysports.com/football/news/11661/13618982/premier-league-hits-and-misses",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-hits-and-misses_7422917.jpg?20261202223952",
    "source": "Sky Sports",
-   "published": "2026-12-01T17:11:00+00:00",
+   "published": "2026-12-01T22:39:00+00:00",
    "epl": true
   },
   {
@@ -98,15 +395,6 @@
    "image": "https://cdn.mos.cms.futurecdn.net/QfjrEDW4jiYb2SNa4zUVCb-1920-80.jpg",
    "source": "FourFourTwo",
    "published": "2026-12-01T17:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "What does Wilcox's exit mean for Man Utd and Pochettino?",
-   "summary": "Manchester United director of football Jason Wilcox has left the club less than three weeks after the sacking of head coach Michael Carrick.",
-   "url": "https://www.skysports.com/football/news/11661/13618720/jason-wilcox-leaves-man-utd-director-of-football-sacked-but-what-now-for-mauricio-pochettino-key-questions-answered",
-   "image": "https://e0.365dm.com/26/10/1920x1080/skysports-jason-wilcox_7376908.jpg?20261014154108",
-   "source": "Sky Sports",
-   "published": "2026-12-01T16:32:00+00:00",
    "epl": true
   },
   {
@@ -128,39 +416,12 @@
    "epl": true
   },
   {
-   "title": "Arsenal latest: VAR still owes us decisions, says Arteta after Man City drama",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959",
-   "source": "Sky Sports",
-   "published": "2026-12-01T14:55:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "PL Predictions: How will your team fare this midweek?",
-   "summary": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League .",
-   "url": "https://www.skysports.com/football/news/11661/13618637/premier-league-predictions-jones-knows-best-bets-newcastle-vs-manchester-united-liverpool-vs-sunderland-and-more",
-   "image": "https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg?20261024123906",
-   "source": "Sky Sports",
-   "published": "2026-12-01T14:00:00+00:00",
-   "epl": true
-  },
-  {
    "title": "Manchester United confirm major boardroom exit: report",
    "summary": "Manchester United have parted ways with director of football Jason Wilcox",
    "url": "https://www.fourfourtwo.com/team/manchester-united-confirm-major-boardroom-exit-report",
    "image": "https://cdn.mos.cms.futurecdn.net/8vo3gdThGBLFd3Ngkn9KnZ-1920-80.jpg",
    "source": "FourFourTwo",
    "published": "2026-12-01T12:25:27+00:00",
-   "epl": true
-  },
-  {
-   "title": "Wilcox sacked after Man Utd internal review",
-   "summary": "Jason Wilcox has been sacked as Manchester United's director of football following the internal review the club held in early November.",
-   "url": "https://www.skysports.com/football/news/11661/13618716/jason-wilcox-leaves-manchester-united-director-of-football-role-with-the-club-in-the-premier-league-relegation-zone",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-jason-wilcox-man-utd_7421549.png?20261201161420",
-   "source": "Sky Sports",
-   "published": "2026-12-01T12:10:00+00:00",
    "epl": true
   },
   {
@@ -173,15 +434,6 @@
    "epl": true
   },
   {
-   "title": "How to watch every midweek PL game on Sky Sports this week",
-   "summary": "December starts with a full midweek round of Premier League fixtures – and you can watch every match on Sky Sports.",
-   "url": "https://www.skysports.com/football/news/11661/13618689/premier-league-watch-every-game-of-midweek-matchweek-13-fixtures-on-sky-sports-and-stream-with-no-contract-on-now",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-city_7421293.jpg?20261201115559",
-   "source": "Sky Sports",
-   "published": "2026-12-01T12:00:00+00:00",
-   "epl": true
-  },
-  {
    "title": "How to watch Ukraine vs England for FREE: Live stream details for Lionesses' World Cup play-off 1st leg",
    "summary": "Here's how to watch Ukraine vs England Women in World Cup qualifying for free online from anywhere as they face off in Murcia, Spain",
    "url": "https://www.fourfourtwo.com/competition/watch-ukraine-vs-england-lionesses-world-cup-play-off-1st-leg",
@@ -191,30 +443,12 @@
    "epl": false
   },
   {
-   "title": "PL talking points: Liverpool need consistency, can it get worse for Man Utd?",
-   "summary": "With a full round of Premier League fixtures coming up and all 10 games live on Sky Sports, here's the lowdown on why you should pick up the remote and tune in this midweek...",
-   "url": "https://www.skysports.com/football/news/11661/13618415/premier-league-talking-points-can-man-utd-get-worse-after-back-to-back-4-0-defeats-under-mauricio-pochettino",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-talking-points_7421275.jpg?20261201113611",
-   "source": "Sky Sports",
-   "published": "2026-12-01T11:45:00+00:00",
-   "epl": true
-  },
-  {
    "title": "Hull City are horrible – their mastery of the dark arts should be applauded by the rest of the Premier League",
    "summary": "There is nothing pretty about Hull City, and Sergej Jakirovic wouldn’t have it any other way - because it's working",
    "url": "https://www.fourfourtwo.com/team/hull-city-are-horrible-their-mastery-of-the-dark-arts-should-be-applauded-by-the-rest-of-the-premier-league",
    "image": "https://cdn.mos.cms.futurecdn.net/EojzDmbzqpX2PHbUS3cGc4-1920-80.jpg",
    "source": "FourFourTwo",
    "published": "2026-12-01T11:30:23+00:00",
-   "epl": true
-  },
-  {
-   "title": "Man City latest: Maresca gives update on Cherki situation",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453",
-   "source": "Sky Sports",
-   "published": "2026-12-01T10:15:00+00:00",
    "epl": true
   },
   {
@@ -254,15 +488,6 @@
    "epl": true
   },
   {
-   "title": "The damning numbers behind Man Utd crisis",
-   "summary": "One win. Eight points. 19th place. And a growing list of numbers that make uncomfortable reading.",
-   "url": "https://www.skysports.com/football/news/11661/13618344/are-manchester-united-the-worst-team-in-england-relegation-stats-775m-squad-and-damning-numbers-behind-crisis",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-united_7421071.jpg?20261201084534",
-   "source": "Sky Sports",
-   "published": "2026-12-01T08:00:00+00:00",
-   "epl": true
-  },
-  {
    "title": "Crystal Palace face brutal January transfer situation and it has nothing to do with Jean-Philippe Mateta or Ismaila Sarr",
    "summary": "Forget Jean-Philippe Mateta and Ismaila Sarr, Crystal Palace’s real January transfer nightmare is losing Yeremy Pino",
    "url": "https://www.fourfourtwo.com/transfer/crystal-palace-face-brutal-january-transfer-situation-and-it-has-nothing-to-do-with-jean-philippe-mateta-or-ismaila-sarr",
@@ -290,39 +515,12 @@
    "epl": false
   },
   {
-   "title": "Man City yet to receive apology after complaints over five incidents in Arsenal draw",
-   "summary": "Manchester City have complained about five separate incidents from their 2-2 draw at Arsenal in a formal letter written to Pro Ref on Monday, Sky Sports News understands.",
-   "url": "https://www.skysports.com/football/news/11661/13618539/man-city-complain-to-pro-ref-about-five-separate-incidents-in-controversial-arsenal-draw",
-   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-manchester-city-maresca_7420848.jpg?20261130190038",
-   "source": "Sky Sports",
-   "published": "2026-11-30T18:51:00+00:00",
-   "epl": true
-  },
-  {
    "title": "Buy, Hold or Sell: FPL expert reveals GW13 transfers cheat sheet as Liverpool stars feature heavily",
    "summary": "FourFourTwo's dedicated FPL columnist, and one of the top players in the world, BigManBakar gives his buy, sell or hold verdicts ahead of GW13",
    "url": "https://www.fourfourtwo.com/competition/buy-hold-or-sell-fpl-expert-reveals-gw13-transfers-cheat-sheet-as-liverpool-stars-feature-heavily",
    "image": "https://cdn.mos.cms.futurecdn.net/B6q9v2ThuHzNKpE9SMyhGg-1920-80.jpg",
    "source": "FourFourTwo",
    "published": "2026-11-30T16:45:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Man Utd are in a relegation battle but can they adjust to that reality?",
-   "summary": "Manchester United are not too good to go down. But they are playing the football of a team who believe they are. That could be a problem if they are unable to adjust their approach because the other teams down the…",
-   "url": "https://www.skysports.com/football/news/11661/13618326/man-utd-are-in-a-relegation-battle-under-mauricio-pochettino-but-are-not-playing-like-a-team-who-realise-it-time-to-adapt",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-lisandro-martinez_7420453.jpg?20261130114230",
-   "source": "Sky Sports",
-   "published": "2026-11-30T15:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Man Utd latest: Wilcox speaks after departure confirmed",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
-   "source": "Sky Sports",
-   "published": "2026-11-30T14:00:00+00:00",
    "epl": true
   },
   {
@@ -380,6 +578,15 @@
    "epl": true
   },
   {
+   "title": "Arsenal held to fourth straight draw as Brentford strike late",
+   "summary": "Arsenal were held to their fourth successive draw as Dango Ouattara's late equaliser for Brentford salvaged a 1-1 draw for the Bees - and cut the Gunners' lead at the top of the Premier League table to four points.",
+   "url": "https://www.skysports.com/football/brentford-vs-arsenal/report/559566",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-dango-ouattara_7422842.jpg?20261202220901",
+   "source": "Sky Sports",
+   "published": "2026-11-30T11:00:00+00:00",
+   "epl": true
+  },
+  {
    "title": "Dalglish: “My dad was a Rangers fan but thought Celtic was the best place for me\"",
    "summary": "The Old Firm divide is fierce but Sir Kenny Dalglish is grateful to have put that aside and made the right choice at the beginning of his stellar career",
    "url": "https://www.fourfourtwo.com/person/player/my-dad-was-a-rangers-fan-but-he-said-to-me-celtics-the-best-team-you-could-go-to-sir-kenny-dalglish-on-the-advice-that-changed-his-life",
@@ -387,15 +594,6 @@
    "source": "FourFourTwo",
    "published": "2026-11-30T10:54:58+00:00",
    "epl": false
-  },
-  {
-   "title": "Ref Watch: Man City denied 'obvious' penalty for Gyokeres handball",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-viktor-gyokeres-arsenal_7420439.jpg?20261130112157",
-   "source": "Sky Sports",
-   "published": "2026-11-30T10:40:00+00:00",
-   "epl": true
   },
   {
    "title": "HENRY WINTER: The Premier League have to step in amid Manchester City refereeing conspiracies",
@@ -423,15 +621,6 @@
    "source": "FourFourTwo",
    "published": "2026-11-30T06:00:00+00:00",
    "epl": false
-  },
-  {
-   "title": "Liverpool latest: Iraola reveals plans to change pre-match routine",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421",
-   "source": "Sky Sports",
-   "published": "2026-11-29T22:15:00+00:00",
-   "epl": true
   },
   {
    "title": "Vivianne Miedema on how Euro 2022 changed English football forever",
@@ -477,186 +666,6 @@
    "source": "FourFourTwo",
    "published": "2026-11-29T11:20:00+00:00",
    "epl": true
-  },
-  {
-   "title": "Watch Sunderland vs Tottenham Hotspur: Live streams",
-   "summary": "Here's how to watch Sunderland vs Tottenham Hotspur online from anywhere in the world as the Black Cats host Roberto De Zerbi's side in the Premier League.",
-   "url": "https://www.fourfourtwo.com/competition/watch-sunderland-vs-tottenham-hotspur-premier-league-2026-27",
-   "image": "https://cdn.mos.cms.futurecdn.net/6z96qM56qraPnirgDxzL6h-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-11-29T11:05:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Graeme Souness on the backlash he faced after signing a Catholic player for Rangers",
-   "summary": "The former Scotland forward’s 1989 move to Ibrox was one of Scottish football’s most controversial transfers",
-   "url": "https://www.fourfourtwo.com/person/player/after-i-signed-mo-johnston-the-special-branch-advised-me-dont-drive-under-any-bridges-people-might-throw-bricks-at-your-car-graeme-souness-on-the-backlash-he-faced-after-signing-a-catholic-player-for-rangers",
-   "image": "https://cdn.mos.cms.futurecdn.net/graeme-souness-mFvrkfvr2duhzbB3TMeb9N-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-11-29T11:00:00+00:00",
-   "epl": false
-  },
-  {
-   "title": "How to watch Feyenoord vs Ajax: Live stream details and TV channels for De Klassieker",
-   "summary": "Here's how to watch Feyenoord vs Ajax from anywhere in the world as De Klassieker takes centre stage in the Eredivisie.",
-   "url": "https://www.fourfourtwo.com/competition/watch-feyenoord-vs-ajax-de-klassieker-free",
-   "image": "https://cdn.mos.cms.futurecdn.net/iED3uPEzZmiY9324Uxd689-1920-80.png",
-   "source": "FourFourTwo",
-   "published": "2026-11-29T10:00:00+00:00",
-   "epl": false
-  },
-  {
-   "title": "How to watch Swansea City vs Cardiff City: Live stream details and TV channels for South Wales derby",
-   "summary": "Here's how to watch Swansea City vs Cardiff City from anywhere in the world in the first South Wales derby of the 2026/27 EFL Championship season.",
-   "url": "https://www.fourfourtwo.com/competition/watch-swansea-city-vs-cardiff-city-south-wales-derby",
-   "image": "https://cdn.mos.cms.futurecdn.net/bjrc43Si4uKeTJUS3ro5e8-1920-80.png",
-   "source": "FourFourTwo",
-   "published": "2026-11-29T09:00:00+00:00",
-   "epl": false
-  },
-  {
-   "title": "“Bobby was more than a manager to me, he was a father figure. I knew I was safe with him” Gary Lineker, Paul Gascoigne and England legends on the magic of Sir Bobby Robson",
-   "summary": "Terry Butcher and writer Neil Prentice have paid homage to Robson in new book Almost Immortal – former Three Lions stars hail the legendary boss, via stories of electric shocks, Cameroonian spies and a mummified Gazza",
-   "url": "https://www.fourfourtwo.com/person/coaches-managers/bobby-was-more-than-a-manager-to-me-he-was-a-father-figure-i-knew-i-was-safe-with-him-gary-lineker-paul-gascoigne-and-england-legends-on-the-magic-of-sir-bobby-robson",
-   "image": "https://cdn.mos.cms.futurecdn.net/sir-bobbys-england-as-told-by-the-players-DRYK4eBaHQzUf5vkkuMgNd-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-11-29T09:00:00+00:00",
-   "epl": false
-  },
-  {
-   "title": "Watch Everton vs Liverpool: FREE streams and TV channels",
-   "summary": "Here's how to watch Everton vs Liverpool for free online from anywhere in the world, in the first Merseyside Derby of the Premier League 2026/27 season.",
-   "url": "https://www.fourfourtwo.com/competition/watch-everton-vs-liverpool-premier-league-2026-27-free",
-   "image": "https://cdn.mos.cms.futurecdn.net/U6TW83j4kAScurQt7LoLTG-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-11-29T09:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Enzo Maresca's comments have done him no favours as Manchester City identity crisis nears Arsenal nadir",
-   "summary": "Manchester City boss Enzo Maresca’s comments on Pep Guardiola have come back to bite him",
-   "url": "https://www.fourfourtwo.com/team/enzo-marescas-comments-have-done-him-no-favours-as-manchester-city-identity-crisis-nears-arsenal-nadir",
-   "image": "https://cdn.mos.cms.futurecdn.net/spmFbRv3pUD7fwFY4hrXtg-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-11-29T08:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Pre-Match Poser no.55: Can you answer this elite-level football quiz question?",
-   "summary": "Let's mark the last Sunday of the month with another Pre-Match Poser",
-   "url": "https://www.fourfourtwo.com/quiz/pre-match-poser-no-55",
-   "image": "https://cdn.mos.cms.futurecdn.net/yhJURgXbNxoQ6EfwtCAZwN-1920-80.png",
-   "source": "FourFourTwo",
-   "published": "2026-11-29T07:00:00+00:00",
-   "epl": false
-  },
-  {
-   "title": "John Arne Riise opens up on leaving Liverpool at 27 years old",
-   "summary": "The Norwegian left-back left Anfield in 2008",
-   "url": "https://www.fourfourtwo.com/person/player/id-let-myself-slip-in-the-last-year-i-was-too-comfy-i-didnt-work-as-hard-as-i-know-i-could-have-done-so-i-blame-myself-john-arne-riise-on-leaving-liverpool-at-27-years-old",
-   "image": "https://cdn.mos.cms.futurecdn.net/gwmZ55vnRP5Vcfq9P4qZLf-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-11-28T16:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Watch Ipswich Town vs Aston Villa: Live streams and TV info",
-   "summary": "Here's how to watch Ipswich Town vs Aston Villa from anywhere in the world as the Premier League's Saturday action ends at Portman Road.",
-   "url": "https://www.fourfourtwo.com/competition/watch-ipswich-town-vs-aston-villa-premier-league-2026-27",
-   "image": "https://cdn.mos.cms.futurecdn.net/Bj555iFqVVLRc7v9zej7FE-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-11-28T14:30:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Vito Mannone on the different sides of 'strange' Arsene Wenger",
-   "summary": "The Italian stopper signed for Arsenal as a teenager in 2005",
-   "url": "https://www.fourfourtwo.com/person/player/arsene-wenger-is-cold-and-direct-but-taught-me-how-to-become-a-man-and-even-gave-me-an-apartment-he-was-strange-but-a-gentleman-vito-mannone-on-working-with-the-legendary-arsenal-boss",
-   "image": "https://cdn.mos.cms.futurecdn.net/2ajoyUKSHwDifjjG8TajYZ-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-11-28T13:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "How to watch Leeds United vs Coventry City: FREE streams",
-   "summary": "Here's how to watch Leeds United vs Coventry for free from anywhere in the world as the two sides face off in the Premier League.",
-   "url": "https://www.fourfourtwo.com/competition/leeds-united-vs-coventry-premier-league-2026-27-free",
-   "image": "https://cdn.mos.cms.futurecdn.net/ZCBDvGstFyFuxhBTGBgojB-1920-80.png",
-   "source": "FourFourTwo",
-   "published": "2026-11-28T12:15:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "How to watch Man Utd vs Brentford: Live stream info",
-   "summary": "Here's how to watch Man Utd vs Brentford online from anywhere in the world, as Mauricio Pochettino goes in search of his first win.",
-   "url": "https://www.fourfourtwo.com/competition/watch-man-utd-vs-brentford-premier-league-2026-27-free",
-   "image": "https://cdn.mos.cms.futurecdn.net/ZRqGZUbmJ3fhDMQEVQVCnR-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-11-28T12:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Watch Fulham vs Bournemouth: Live streams and TV channels",
-   "summary": "Here's how to watch Fulham vs Bournemouth online from anywhere in the world as the Premier League's form team travel to Craven Cottage.",
-   "url": "https://www.fourfourtwo.com/competition/watch-fulham-vs-bournemouth-premier-league-2026-27",
-   "image": "https://cdn.mos.cms.futurecdn.net/wUqHqmuhcUiPPk4QKuPexM-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-11-28T11:45:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Jayden Bogle on the clarity that Leeds United boss Daniel Farke has helped him achieve",
-   "summary": "The buccaneering right-back swapped Sheffield United for Leeds United in 2024",
-   "url": "https://www.fourfourtwo.com/person/player/chris-wilder-made-me-more-aggressive-but-daniel-farke-helps-you-see-the-game-from-a-calmer-point-of-view-jayden-bogle-on-how-his-leeds-united-boss-is-helping-him-evolve",
-   "image": "https://cdn.mos.cms.futurecdn.net/Yzqm35pTD5Y8DQVasXLP7f-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-11-28T11:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "You owe an apology to every player you’ve ever booed for leaving - thanks to Bayern Munich",
-   "summary": "We ask players for loyalty - but where's the loyalty from the clubs themselves?",
-   "url": "https://www.fourfourtwo.com/person/player/you-owe-an-apology-to-every-player-youve-ever-booed-for-leaving-thanks-to-bayern-munich",
-   "image": "https://cdn.mos.cms.futurecdn.net/3ZbSTEHVFFJtY82uh3kbbN-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-11-28T10:00:00+00:00",
-   "epl": false
-  },
-  {
-   "title": "From Gunnersaurus to a giant cucumber: FourFourTwo ranks the 30 greatest football mascots in the world",
-   "summary": "It's time to rate the finest Wombles, jalapeno peppers and chainsaw-wielding maniacs that football has to offer",
-   "url": "https://www.fourfourtwo.com/person/coaches-managers/from-gunnersaurus-to-a-giant-cucumber-fourfourtwo-ranks-the-30-greatest-football-mascots-in-the-world",
-   "image": "https://cdn.mos.cms.futurecdn.net/Pa7Guw4mXcCEkg6LoUXkrS-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-11-28T09:00:00+00:00",
-   "epl": false
-  },
-  {
-   "title": "Brad Friedel tells FFT about his ambitions after Shrewsbury Town takeover",
-   "summary": "Legendary US goalkeeper is taking inspiration from some high-flying clubs as he takes on sporting director role in League Two",
-   "url": "https://www.fourfourtwo.com/person/wrexham-are-our-rivals-so-thats-not-the-club-i-want-to-talk-about-but-bournemouth-brentford-and-brighton-have-been-unbelievable-success-stories-it-shows-things-can-happen-brad-friedel-tells-fft-about-his-ambitions-after-shrewsbury-town-takeover",
-   "image": "https://cdn.mos.cms.futurecdn.net/bvca4GyeUk6hZwnVgcsKMS-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-11-28T08:00:00+00:00",
-   "epl": false
-  },
-  {
-   "title": "What exactly are Xabi Alonso's Chelsea trying to be?",
-   "summary": "The Blues' lack of a clear identity is as much of a problem as poor results",
-   "url": "https://www.fourfourtwo.com/person/coaches-managers/what-exactly-are-xabi-alonsos-chelsea-trying-to-be",
-   "image": "https://cdn.mos.cms.futurecdn.net/hMZCaFM6RTHAFJcptBd7T4-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-11-28T07:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "FourFourTwo's Weekend Crossword 81: Ones, Twos and Threes",
-   "summary": "It's time for another Weekend Crossword from FourFourTwo",
-   "url": "https://www.fourfourtwo.com/quiz/fourfourtwo-weekend-crossword-81",
-   "image": "https://cdn.mos.cms.futurecdn.net/KcL66aePx5TsfikAy7vqp7-1920-80.png",
-   "source": "FourFourTwo",
-   "published": "2026-11-28T07:00:00+00:00",
-   "epl": false
   }
  ]
 }
