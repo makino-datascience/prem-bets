@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-03T00:53:58+00:00",
- "cardsUpdatedAt": "2026-12-03T00:53:58+00:00",
+ "updatedAt": "2026-12-04T01:48:58+00:00",
+ "cardsUpdatedAt": "2026-12-04T01:48:58+00:00",
  "season": "2026",
  "teams": [
   {
@@ -16,7 +16,7 @@
    "ga": 10,
    "gd": 10,
    "pts": 30,
-   "yc": 21,
+   "yc": 23,
    "rc": 0
   },
   {
@@ -48,7 +48,7 @@
    "ga": 12,
    "gd": 9,
    "pts": 25,
-   "yc": 27,
+   "yc": 28,
    "rc": 1
   },
   {
@@ -64,7 +64,7 @@
    "ga": 10,
    "gd": 16,
    "pts": 23,
-   "yc": 29,
+   "yc": 31,
    "rc": 2
   },
   {
@@ -80,7 +80,7 @@
    "ga": 15,
    "gd": 5,
    "pts": 22,
-   "yc": 31,
+   "yc": 32,
    "rc": 1
   },
   {
@@ -96,7 +96,7 @@
    "ga": 12,
    "gd": 13,
    "pts": 21,
-   "yc": 23,
+   "yc": 24,
    "rc": 3
   },
   {
@@ -116,6 +116,22 @@
    "rc": 0
   },
   {
+   "name": "Tottenham Hotspur FC",
+   "shortName": "Tottenham",
+   "tla": "TOT",
+   "crest": "https://crests.football-data.org/73.png",
+   "p": 13,
+   "w": 5,
+   "d": 4,
+   "l": 4,
+   "gf": 15,
+   "ga": 12,
+   "gd": 3,
+   "pts": 19,
+   "yc": 22,
+   "rc": 1
+  },
+  {
    "name": "Chelsea FC",
    "shortName": "Chelsea",
    "tla": "CHE",
@@ -128,7 +144,7 @@
    "ga": 24,
    "gd": 0,
    "pts": 19,
-   "yc": 24,
+   "yc": 25,
    "rc": 1
   },
   {
@@ -144,7 +160,7 @@
    "ga": 19,
    "gd": -1,
    "pts": 19,
-   "yc": 33,
+   "yc": 36,
    "rc": 1
   },
   {
@@ -160,24 +176,8 @@
    "ga": 14,
    "gd": 3,
    "pts": 18,
-   "yc": 35,
+   "yc": 38,
    "rc": 0
-  },
-  {
-   "name": "Tottenham Hotspur FC",
-   "shortName": "Tottenham",
-   "tla": "TOT",
-   "crest": "https://crests.football-data.org/73.png",
-   "p": 12,
-   "w": 5,
-   "d": 3,
-   "l": 4,
-   "gf": 14,
-   "ga": 11,
-   "gd": 3,
-   "pts": 18,
-   "yc": 22,
-   "rc": 1
   },
   {
    "name": "Aston Villa FC",
@@ -192,7 +192,7 @@
    "ga": 20,
    "gd": -2,
    "pts": 18,
-   "yc": 27,
+   "yc": 30,
    "rc": 1
   },
   {
@@ -208,7 +208,7 @@
    "ga": 17,
    "gd": -3,
    "pts": 17,
-   "yc": 21,
+   "yc": 25,
    "rc": 1
   },
   {
@@ -240,8 +240,24 @@
    "ga": 18,
    "gd": -5,
    "pts": 13,
-   "yc": 29,
+   "yc": 30,
    "rc": 0
+  },
+  {
+   "name": "Fulham FC",
+   "shortName": "Fulham",
+   "tla": "FUL",
+   "crest": "https://crests.football-data.org/63.png",
+   "p": 13,
+   "w": 2,
+   "d": 6,
+   "l": 5,
+   "gf": 13,
+   "ga": 16,
+   "gd": -3,
+   "pts": 12,
+   "yc": 24,
+   "rc": 1
   },
   {
    "name": "Ipswich Town FC",
@@ -260,22 +276,6 @@
    "rc": 1
   },
   {
-   "name": "Fulham FC",
-   "shortName": "Fulham",
-   "tla": "FUL",
-   "crest": "https://crests.football-data.org/63.png",
-   "p": 12,
-   "w": 2,
-   "d": 5,
-   "l": 5,
-   "gf": 12,
-   "ga": 15,
-   "gd": -3,
-   "pts": 11,
-   "yc": 24,
-   "rc": 1
-  },
-  {
    "name": "Sunderland AFC",
    "shortName": "Sunderland",
    "tla": "SUN",
@@ -288,7 +288,7 @@
    "ga": 21,
    "gd": -12,
    "pts": 9,
-   "yc": 22,
+   "yc": 23,
    "rc": 4
   },
   {
@@ -304,7 +304,7 @@
    "ga": 29,
    "gd": -14,
    "pts": 8,
-   "yc": 24,
+   "yc": 27,
    "rc": 2
   },
   {
@@ -320,7 +320,7 @@
    "ga": 32,
    "gd": -17,
    "pts": 7,
-   "yc": 18,
+   "yc": 22,
    "rc": 2
   }
  ]
