@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-14T08:09:05+00:00",
- "cardsUpdatedAt": "2026-12-13T18:15:54+00:00",
+ "updatedAt": "2026-12-15T05:31:05+00:00",
+ "cardsUpdatedAt": "2026-12-15T05:31:05+00:00",
  "season": "2026",
  "teams": [
   {
@@ -48,7 +48,7 @@
    "ga": 11,
    "gd": 17,
    "pts": 27,
-   "yc": 33,
+   "yc": 35,
    "rc": 2
   },
   {
@@ -82,6 +82,22 @@
    "pts": 25,
    "yc": 26,
    "rc": 3
+  },
+  {
+   "name": "Hull City AFC",
+   "shortName": "Hull City",
+   "tla": "HUL",
+   "crest": "https://crests.football-data.org/322.png",
+   "p": 15,
+   "w": 6,
+   "d": 6,
+   "l": 3,
+   "gf": 21,
+   "ga": 14,
+   "gd": 7,
+   "pts": 24,
+   "yc": 40,
+   "rc": 0
   },
   {
    "name": "Leeds United FC",
@@ -128,7 +144,7 @@
    "ga": 23,
    "gd": 4,
    "pts": 22,
-   "yc": 31,
+   "yc": 33,
    "rc": 1
   },
   {
@@ -160,37 +176,21 @@
    "ga": 21,
    "gd": 0,
    "pts": 22,
-   "yc": 33,
+   "yc": 34,
    "rc": 1
-  },
-  {
-   "name": "Hull City AFC",
-   "shortName": "Hull City",
-   "tla": "HUL",
-   "crest": "https://crests.football-data.org/322.png",
-   "p": 14,
-   "w": 5,
-   "d": 6,
-   "l": 3,
-   "gf": 19,
-   "ga": 14,
-   "gd": 5,
-   "pts": 21,
-   "yc": 40,
-   "rc": 0
   },
   {
    "name": "Tottenham Hotspur FC",
    "shortName": "Tottenham",
    "tla": "TOT",
    "crest": "https://crests.football-data.org/73.png",
-   "p": 14,
+   "p": 15,
    "w": 5,
    "d": 5,
-   "l": 4,
+   "l": 5,
    "gf": 16,
-   "ga": 13,
-   "gd": 3,
+   "ga": 15,
+   "gd": 1,
    "pts": 20,
    "yc": 25,
    "rc": 1
@@ -208,7 +208,7 @@
    "ga": 21,
    "gd": -4,
    "pts": 18,
-   "yc": 26,
+   "yc": 28,
    "rc": 1
   },
   {
@@ -224,7 +224,7 @@
    "ga": 20,
    "gd": -5,
    "pts": 15,
-   "yc": 31,
+   "yc": 34,
    "rc": 0
   },
   {
@@ -240,7 +240,7 @@
    "ga": 33,
    "gd": -17,
    "pts": 15,
-   "yc": 15,
+   "yc": 17,
    "rc": 1
   },
   {
@@ -272,7 +272,7 @@
    "ga": 23,
    "gd": -11,
    "pts": 13,
-   "yc": 26,
+   "yc": 28,
    "rc": 4
   },
   {
@@ -304,7 +304,7 @@
    "ga": 32,
    "gd": -13,
    "pts": 11,
-   "yc": 28,
+   "yc": 29,
    "rc": 2
   },
   {
@@ -320,7 +320,7 @@
    "ga": 36,
    "gd": -16,
    "pts": 11,
-   "yc": 27,
+   "yc": 29,
    "rc": 2
   }
  ]
