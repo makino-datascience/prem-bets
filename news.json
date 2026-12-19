@@ -1,23 +1,131 @@
 {
- "updatedAt": "2026-12-19T11:38:17+00:00",
+ "updatedAt": "2026-12-19T16:40:21+00:00",
  "items": [
   {
-   "title": "Birmingham vs West Ham team news LIVE!",
+   "title": "Liverpool vs Tottenham: Szoboszlai at RB, Fernandes starts LIVE!",
    "summary": "",
-   "url": "https://www.skysports.com/football/birmingham-city-vs-west-ham-united/live/560750",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-birmingham-city-west-ham_7432965.jpg?20261214123720",
+   "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/live/559600",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-liverpool-spurs-premier-league_7432939.jpg?20261214121345",
    "source": "Sky Sports",
-   "published": "2026-12-19T11:30:00+00:00",
+   "published": "2026-12-19T15:30:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Earps saves ANOTHER penalty in London City win at Villa",
+   "summary": "Former England goalkeeper Mary Earps saved her sixth penalty in four days as London City Lionesses secured a 1-0 win at Aston Villa in the WSL.",
+   "url": "https://www.skysports.com/football/aston-villa-women-vs-london-city-lionesses/report/575840",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-london-city-lionesses_7437451.jpg?20261219152814",
+   "source": "Sky Sports",
+   "published": "2026-12-19T15:30:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Bournemouth still lead Coventry LIVE!",
+   "summary": "",
+   "url": "https://www.skysports.com/football/bournemouth-vs-coventry-city/live/559595",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-antonio-silva-bournemouth_7437473.jpg?20261219155139",
+   "source": "Sky Sports",
+   "published": "2026-12-19T14:48:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Watch Liverpool vs Tottenham Hotspur: FREE streams and TV channels",
+   "summary": "Here's how to watch Liverpool vs Tottenham Hotspur for free online from anywhere, as the Reds play at home for the last time this year.",
+   "url": "https://www.fourfourtwo.com/competition/watch-liverpool-vs-tottenham-hotspur-premier-league-2026-27",
+   "image": "https://cdn.mos.cms.futurecdn.net/wsZA8vFCMTLRUAw3yURvCF-1920-80.png",
+   "source": "FourFourTwo",
+   "published": "2026-12-19T14:30:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Barnes hits double as Newcastle run riot at 10-man Brentford after Kelleher red",
+   "summary": "Harvey Barnes’ double helped Newcastle to a 4-1 turnaround win at 10-man Brentford, who had led 1-0 before Caoimhin Kelleher’s red card.",
+   "url": "https://www.skysports.com/football/brentford-vs-newcastle-united/report/559596",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-harvey-barnes-newcastle-united_7437286.jpg?20261219134621",
+   "source": "Sky Sports",
+   "published": "2026-12-19T14:20:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Mavropanos scores again as West Ham win at Birmingham",
+   "summary": "West Ham put their recent away-day blues behind them to beat Birmingham 2-0 in the Championship at St Andrew's.",
+   "url": "https://www.skysports.com/football/birmingham-city-vs-west-ham-united/report/560750",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-konstantinos-mavropanos_7437250.jpg?20261219132849",
+   "source": "Sky Sports",
+   "published": "2026-12-19T14:00:00+00:00",
    "epl": false
   },
   {
-   "title": "Ajer starts for Brentford against unchanged Newcastle LIVE!",
-   "summary": "",
-   "url": "https://www.skysports.com/football/brentford-vs-newcastle-united/live/559596",
-   "image": "https://e1.365dm.com/26/10/1920x1080/skysports-kristoffer-ajer-brentford_7373299.jpg?20261010170106",
+   "title": "Chelsea edge past Brighton to extend WSL lead ahead of winter break",
+   "summary": "Chelsea finished 2026 with a narrow 2-1 win at Brighton in the WSL, maintaining their unbeaten run this season and their spot at the top of the table over Christmas.",
+   "url": "https://www.skysports.com/football/brighton-and-hove-albion-women-vs-chelsea-women/report/575839",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-lexi-potter-chelsea_7437325.jpg?20261219140655",
    "source": "Sky Sports",
-   "published": "2026-12-19T11:00:00+00:00",
+   "published": "2026-12-19T14:00:00+00:00",
    "epl": true
+  },
+  {
+   "title": "Haaland denied penalty but Man City still lead Hull LIVE!",
+   "summary": "",
+   "url": "https://www.skysports.com/football/manchester-city-vs-hull-city/live/559601",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-erling-haaland-manchester-city_7437507.jpg?20261219161021",
+   "source": "Sky Sports",
+   "published": "2026-12-19T13:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Leno makes huge save to keep Leeds from opener LIVE!",
+   "summary": "",
+   "url": "https://www.skysports.com/football/leeds-united-vs-fulham/live/559599",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-antonee-robinson_7437475.jpg?20261219155333",
+   "source": "Sky Sports",
+   "published": "2026-12-19T13:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Kevin Lisbie opens up on the challenges of his first managerial role",
+   "summary": "The former Charlton and Ipswich forward took his first job in management earlier this year",
+   "url": "https://www.fourfourtwo.com/person/player/players-finish-their-day-jobs-and-come-straight-to-training-to-give-110-per-cent-managing-in-non-league-is-humbling-kevin-lisbie-on-his-first-managerial-role",
+   "image": "https://cdn.mos.cms.futurecdn.net/3to3XAtMT3g4A2piBcbREB-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-19T13:00:00+00:00",
+   "epl": false
+  },
+  {
+   "title": "Watch Leeds United vs Fulham: Free Streams and TV Details",
+   "summary": "Here's how to watch Leeds United vs Fulham for free online from anywhere, as Daniel Farke welcomes Alvaro Arbeloa to West Yorkshire.",
+   "url": "https://www.fourfourtwo.com/competition/watch-leeds-united-vs-fulham-premier-league-2026-27",
+   "image": "https://cdn.mos.cms.futurecdn.net/MwyS4rLuaJoQxcK4ZQw3o5-1920-80.png",
+   "source": "FourFourTwo",
+   "published": "2026-12-19T12:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Watch Bournemouth vs Coventry City: Live Streams and TV Details",
+   "summary": "Here's how to watch Bournemouth vs Coventry City online from anywhere, as the Cherries aim to get back to winning ways in the Premier League.",
+   "url": "https://www.fourfourtwo.com/competition/watch-bournemouth-vs-coventry-city-premier-league-2026-27",
+   "image": "https://cdn.mos.cms.futurecdn.net/AZZzcrZTSxkgt2MQYTgQHG-1920-80.png",
+   "source": "FourFourTwo",
+   "published": "2026-12-19T12:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Watch Manchester City vs Hull City: Live Streams and TV Details",
+   "summary": "Here's how to watch Manchester City vs Hull City online from anywhere with live streams, TV channels provided for this Premier League 3pm kick-off.",
+   "url": "https://www.fourfourtwo.com/competition/watch-manchester-city-vs-hull-city-premier-league-2026-27",
+   "image": "https://cdn.mos.cms.futurecdn.net/93gFxmFp7wQZZSnBctx6KN-1920-80.png",
+   "source": "FourFourTwo",
+   "published": "2026-12-19T12:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Breakthrough! Middlesbrough take the lead against Portsmouth LIVE!",
+   "summary": "",
+   "url": "https://www.skysports.com/football/middlesbrough-vs-portsmouth/live/560754",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-tommy-conway-middlesbrough_7437546.jpg?20261219163125",
+   "source": "Sky Sports",
+   "published": "2026-12-19T11:30:00+00:00",
+   "epl": false
   },
   {
    "title": "\"There is a simple pleasure in seeing a football shirt and immediately recognising the logo of the sponsor as opposed to the mark of a faceless gambling site\" Swindon Town 2010/11 – The Shirt's A Bit Special #7",
@@ -110,24 +218,6 @@
    "epl": true
   },
   {
-   "title": "West Brom beat lacklustre Sheff Utd to go third",
-   "summary": "West Brom moved level on points with Championship leaders Middlesbrough and Wolves with a 2-0 win over lacklustre Sheffield United at the Hawthorns.",
-   "url": "https://www.skysports.com/football/west-bromwich-albion-vs-sheffield-united/report/560760",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-whitwell-west-brom_7436887.png?20261218201814",
-   "source": "Sky Sports",
-   "published": "2026-12-18T22:00:00+00:00",
-   "epl": false
-  },
-  {
-   "title": "EFL latest: Rosenborg in advanced talks with Plymouth to appoint Cleverley",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-   "image": "https://e0.365dm.com/26/07/1920x1080/skysports-tom-cleverley-plymouth_7309277.jpg?20260729120547",
-   "source": "Sky Sports",
-   "published": "2026-12-18T21:39:00+00:00",
-   "epl": false
-  },
-  {
    "title": "How to watch Vancouver Whitecaps vs New England Revolution: Free Streams",
    "summary": "Here's how to watch Vancouver Whitecaps vs New England Revolution for free from anywhere in the world as west and east meet in MLS Cup 2026.",
    "url": "https://www.fourfourtwo.com/competition/watch-mls-cup-final-2026-vancouver-whitecaps-vs-new-england-revolution-free",
@@ -135,15 +225,6 @@
    "source": "FourFourTwo",
    "published": "2026-12-18T20:00:00+00:00",
    "epl": false
-  },
-  {
-   "title": "'Our owner's favourite is Mbappe!' Andrews hits back at Hull's Carvalho talk",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13279280/brentford-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-brentford-club-blog_7326692.jpg?20260820165049",
-   "source": "Sky Sports",
-   "published": "2026-12-18T18:50:00+00:00",
-   "epl": true
   },
   {
    "title": "Hull City under investigation by Independent Football Regulator",
@@ -188,15 +269,6 @@
    "image": "https://e1.365dm.com/26/12/1920x1080/skysports-football-martin-odegaard_7432122.jpg?20261213153852",
    "source": "Sky Sports",
    "published": "2026-12-18T14:18:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Arsenal latest: Man Utd too good to go down, says Arteta",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959",
-   "source": "Sky Sports",
-   "published": "2026-12-18T13:55:00+00:00",
    "epl": true
   },
   {
@@ -245,15 +317,6 @@
    "epl": true
   },
   {
-   "title": "Maresca: Appeal process will not impact players wanting to join in January",
-   "summary": "Enzo Maresca says the appeal process relating to Manchester City's Premier League charges will not impact players wanting to join in January.",
-   "url": "https://www.skysports.com/football/news/11661/13625253/man-city-transfer-news-enzo-maresca-says-appeal-over-premier-league-charges-will-not-impact-players-wanting-to-join-in-january-window",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-enzo-maresca-man-city_7436415.jpg?20261218105046",
-   "source": "Sky Sports",
-   "published": "2026-12-18T10:50:00+00:00",
-   "epl": true
-  },
-  {
    "title": "Danny Mills reveals why he refused to play against Leeds for Middlesbrough",
    "summary": "The defender's dispute over a permanent transfer threatened a promising spell on Teesside before Boro's 2004 League Cup triumph",
    "url": "https://www.fourfourtwo.com/person/i-could-be-hammering-a-nail-into-the-coffin-danny-mills-on-why-he-refused-to-face-leeds-while-on-loan-at-middlesbrough",
@@ -294,15 +357,6 @@
    "summary": "",
    "url": "https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
-   "source": "Sky Sports",
-   "published": "2026-12-18T08:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Fergie, freedom and a Flower of Evil - but can you identify Cantona's quotes?",
-   "summary": "\"I am a 'Flower of Evil' - but I am a flower of evil in a land of wonderful flowers, with thousands of colours, wonderful ones.\"",
-   "url": "https://www.skysports.com/football/news/11661/13624546/eric-cantona-documentary-man-utd-legend-on-search-for-freedom-and-how-sir-alex-fergusons-backing-helped-discover-his-best",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-eric-cantona-doc_7435320.jpg?20261217102309",
    "source": "Sky Sports",
    "published": "2026-12-18T08:00:00+00:00",
    "epl": true
@@ -398,15 +452,6 @@
    "epl": true
   },
   {
-   "title": "Man Utd make contact with Al Nassr over defender Simakan",
-   "summary": "Manchester United have made initial contact with Saudi Arabian club Al Nassr regarding centre-back Mohamed Simakan.",
-   "url": "https://www.skysports.com/football/news/11661/13624899/mohamed-simakan-manchester-united-make-contact-with-al-nassr-over-french-defender",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-simakan-man-utd_7435565.jpg?20261217134359",
-   "source": "Sky Sports",
-   "published": "2026-12-17T13:42:00+00:00",
-   "epl": true
-  },
-  {
    "title": "Should Liverpool have kept Robertson with Kerkez still struggling?",
    "summary": "Andy Robertson's return to Anfield with Tottenham Hotspur on Saturday may only reinforce the nagging feeling that Liverpool made a mistake in offloading the experienced left-back last summer.",
    "url": "https://www.skysports.com/football/news/11661/13624521/were-liverpool-too-quick-moving-andy-robertson-on-with-milos-kerkez-still-struggling-to-convince-at-anfield",
@@ -440,15 +485,6 @@
    "image": "https://cdn.mos.cms.futurecdn.net/ZRqGZUbmJ3fhDMQEVQVCnR-1920-80.jpg",
    "source": "FourFourTwo",
    "published": "2026-12-17T10:31:05+00:00",
-   "epl": true
-  },
-  {
-   "title": "Kirby: Would I celebrate against Chelsea? We've got to get past them first!",
-   "summary": "Back in October 2015, when a 22-year-old new Chelsea signing by the name Fran Kirby took to the pitch and scored twice to help secure her side a first WSL title, you had an inkling something special was beginning.",
-   "url": "https://www.skysports.com/football/news/11095/13624532/fran-kirby-brighton-women-midfielder-on-chelsea-women-career-and-seagulls-progress-ahead-of-wsl-clash",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-wsl-womens-super-league_7435193.jpg?20261217090417",
-   "source": "Sky Sports",
-   "published": "2026-12-17T10:30:00+00:00",
    "epl": true
   },
   {
@@ -542,6 +578,24 @@
    "epl": true
   },
   {
+   "title": "West Ham latest: Parker praises side's humility in Birmingham win",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13210475/west-ham-latest-news",
+   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-efl-championship_7395604.jpg?20261103095817",
+   "source": "Sky Sports",
+   "published": "2026-12-16T12:25:00+00:00",
+   "epl": false
+  },
+  {
+   "title": "Newcastle latest: Wissa hit with one-match ban for disallowed goal celebration",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-newcastle-brentford_7437416.jpg?20261219150501",
+   "source": "Sky Sports",
+   "published": "2026-12-16T12:00:00+00:00",
+   "epl": true
+  },
+  {
    "title": "When Manchester City were rubbish: How the 1998/99 season changed a football club’s destiny",
    "summary": "Manchester City may now be a slick footballing juggernaut, but three decades ago they were slumming it in the third tier - and could have sunk even lower",
    "url": "https://www.fourfourtwo.com/team/when-manchester-city-were-rubbish-how-the-1998-99-season-changed-a-football-clubs-destiny",
@@ -620,60 +674,6 @@
    "image": "https://cdn.mos.cms.futurecdn.net/JZVcjx5wCQRLdk6RXg2s6J-1920-80.jpg",
    "source": "FourFourTwo",
    "published": "2026-12-15T17:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Manchester United announce first signing of the Mauricio Pochettino era: report",
-   "summary": "Manchester United are expected to do business in January, and have signed a young forward already",
-   "url": "https://www.fourfourtwo.com/transfer/manchester-united-announce-first-signing-of-the-mauricio-pochettino-era-report",
-   "image": "https://cdn.mos.cms.futurecdn.net/J9E4DEWngtAYoW2ZmEXHoX-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-12-15T15:51:17+00:00",
-   "epl": true
-  },
-  {
-   "title": "Not ordered your football-themed Christmas gifts yet? FourFourTwo have some recommendations for what to buy family and friends this year",
-   "summary": "From the best football boots ever made to books, games, and of course socks, we've got you covered for last minute football gifting ideas...",
-   "url": "https://www.fourfourtwo.com/products-kit/not-ordered-your-football-themed-christmas-gifts-yet-fourfourtwo-have-some-recommendations-for-what-to-buy-family-and-friends-this-year",
-   "image": "https://cdn.mos.cms.futurecdn.net/wiSdk7MHibDE4toVPodhCB-1920-80.webp",
-   "source": "FourFourTwo",
-   "published": "2026-12-15T15:49:11+00:00",
-   "epl": false
-  },
-  {
-   "title": "Frank Lampard must swallow his pride and accept Leeds United are right",
-   "summary": "There is an admirable stubbornness to managers who refuse to compromise their principles, yet in the unforgiving world of the Premier League, idealism without pragmatism is usually a one-way ticket straight back to the…",
-   "url": "https://www.fourfourtwo.com/team/frank-lampard-must-swallow-his-pride-and-accept-leeds-united-are-right",
-   "image": "https://cdn.mos.cms.futurecdn.net/c8jPEN4Z9fc73bf2rwttm-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-12-15T15:30:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Harry McKirdy interview: “I’d be shocked if I ended up playing football again. It’d have to be on my own terms – the right location and a club with a lot of fans – but I don’t think I’ve done enough in football to have stuff like that”",
-   "summary": "The EFL’s ‘misunderstood maverick’ went viral this month after an eye-opening two-hour podcast episode captivated football fans. We spoke to him",
-   "url": "https://www.fourfourtwo.com/person/player/harry-mckirdy-interview-id-be-shocked-if-i-ended-up-playing-football-again-itd-have-to-be-on-my-own-terms-the-right-location-and-a-club-with-a-lot-of-fans-but-i-dont-think-ive-done-enough-in-football-to-have-stuff-like-that",
-   "image": "https://cdn.mos.cms.futurecdn.net/xTkTBhafsoGLCjQWkjDezK-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-12-15T14:56:43+00:00",
-   "epl": false
-  },
-  {
-   "title": "Elliot Anderson’s £116m quality shines through as Manchester City star tops new Premier League ‘Decision of the Week’ metric",
-   "summary": "Expected goals (xG) has long dominated football’s analytical conversation, but for all its usefulness in measuring the quality of a shot, it has always left a blind spot.",
-   "url": "https://www.fourfourtwo.com/person/player/elliot-andersons-gbp116m-quality-shines-through-as-manchester-city-star-tops-new-premier-league-decision-of-the-week-metric",
-   "image": "https://cdn.mos.cms.futurecdn.net/K4XXySbNFhnFqV9Y5eixCN-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-12-15T14:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Manchester United 'close to full takeover agreement', following David Beckham approval: report",
-   "summary": "Manchester United could be about to welcome new owners, following plenty of fan disgruntlement",
-   "url": "https://www.fourfourtwo.com/team/manchester-united-close-to-full-takeover-agreement-following-david-beckham-approval-report",
-   "image": "https://cdn.mos.cms.futurecdn.net/Rh6qedNBBEDN5NCeh89r6J-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-12-15T12:22:06+00:00",
    "epl": true
   }
  ]
