@@ -1,6 +1,51 @@
 {
- "updatedAt": "2026-12-18T20:57:36+00:00",
+ "updatedAt": "2026-12-19T00:15:24+00:00",
  "items": [
+  {
+   "title": "Papers: Man Utd expected to bank seven-figure transfer fee for JJ Gabriel",
+   "summary": "The top stories and transfer rumours from Saturday's newspapers...",
+   "url": "https://www.skysports.com/football/news/11095/13625513/man-utd-transfer-news-united-expected-to-bank-seven-figure-transfer-fee-for-jj-gabriel-from-real-madrid",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
+   "source": "Sky Sports",
+   "published": "2026-12-18T23:18:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Euro latest: Bayern bounce back to beat Bremen, Lazio hit Frosinone for six",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-luis-diaz-bayern_7436991.jpg?20261218220418",
+   "source": "Sky Sports",
+   "published": "2026-12-18T22:34:00+00:00",
+   "epl": false
+  },
+  {
+   "title": "Tottenham latest: De Zerbi says Richarlison 'decided everything'",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-tottenham-club-blog_7326708.jpg?20260820165557",
+   "source": "Sky Sports",
+   "published": "2026-12-18T22:30:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "West Brom beat lacklustre Sheff Utd to go third",
+   "summary": "West Brom moved level on points with Championship leaders Middlesbrough and Wolves with a 2-0 win over lacklustre Sheffield United at the Hawthorns.",
+   "url": "https://www.skysports.com/football/west-bromwich-albion-vs-sheffield-united/report/560760",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-whitwell-west-brom_7436887.png?20261218201814",
+   "source": "Sky Sports",
+   "published": "2026-12-18T22:00:00+00:00",
+   "epl": false
+  },
+  {
+   "title": "EFL latest: Rosenborg in advanced talks with Plymouth to appoint Cleverley",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+   "image": "https://e0.365dm.com/26/07/1920x1080/skysports-tom-cleverley-plymouth_7309277.jpg?20260729120547",
+   "source": "Sky Sports",
+   "published": "2026-12-18T21:39:00+00:00",
+   "epl": false
+  },
   {
    "title": "How to watch Vancouver Whitecaps vs New England Revolution: Free Streams",
    "summary": "Here's how to watch Vancouver Whitecaps vs New England Revolution for free from anywhere in the world as west and east meet in MLS Cup 2026.",
@@ -8,15 +53,6 @@
    "image": "https://cdn.mos.cms.futurecdn.net/sFrRUZYoSn7969qrCYCstY-1920-80.png",
    "source": "FourFourTwo",
    "published": "2026-12-18T20:00:00+00:00",
-   "epl": false
-  },
-  {
-   "title": "West Brom go close to a second vs Sheff Utd LIVE!",
-   "summary": "",
-   "url": "https://www.skysports.com/football/west-bromwich-albion-vs-sheffield-united/live/560760",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-whitwell-west-brom_7436887.png?20261218201814",
-   "source": "Sky Sports",
-   "published": "2026-12-18T19:01:00+00:00",
    "epl": false
   },
   {
@@ -44,15 +80,6 @@
    "image": "https://e2.365dm.com/26/02/1920x1080/skysports-hull-chelsea_7164540.jpg?20260213222414",
    "source": "Sky Sports",
    "published": "2026-12-18T17:27:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Arsenal Women appoint Cushing",
-   "summary": "Arsenal Women have appointed Nick Cushing as their new head coach on a deal until 2029.",
-   "url": "https://www.skysports.com/football/news/11095/13625263/arsenal-women-appoint-nick-cushing-as-head-coach-after-paying-denver-summit-release-fee",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-nick-cushing-arsenak_7434783.jpg?20261216164555",
-   "source": "Sky Sports",
-   "published": "2026-12-18T17:00:00+00:00",
    "epl": true
   },
   {
@@ -281,6 +308,15 @@
    "epl": true
   },
   {
+   "title": "USA working on deal to appoint Martinez as Pochettino successor",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
+   "image": "https://e2.365dm.com/26/02/1920x1080/skysports-martinex-roberto_7163076.jpg?20260212115427",
+   "source": "Sky Sports",
+   "published": "2026-12-17T18:58:00+00:00",
+   "epl": false
+  },
+  {
    "title": "Fernandes sums up Man Utd's shot problem as White unlocks Arsenal",
    "summary": "",
    "url": "https://www.skysports.com/football/news/11661/13624811/bruno-fernandes-sums-up-man-utds-shooting-problem-as-ben-whites-overlaps-unlock-arsenals-attack-the-radar",
@@ -360,24 +396,6 @@
    "source": "Sky Sports",
    "published": "2026-12-17T13:00:00+00:00",
    "epl": true
-  },
-  {
-   "title": "Believe the hype: Ngumoha and Williams-Barnett shining ahead of Anfield clash",
-   "summary": "Two of England's most exciting young talents will be on show when Liverpool's Rio Ngumoha and Tottenham Hotspur's Luca Williams-Barnett face off on Saturday, live on Sky.",
-   "url": "https://www.skysports.com/football/news/11661/13624379/rio-ngumoha-and-luca-williams-barnett-to-showcase-talent-of-englands-next-generation-when-liverpool-host-spurs",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-rio-ngumoha-luca-williams-barnett_7434371.jpg?20261216094143",
-   "source": "Sky Sports",
-   "published": "2026-12-17T12:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "'It still hurts' - Peck determined to lead Sheff Utd to PL after Wembley heartache",
-   "summary": "On a personal level, it was undoubtedly the crowning night of Sydie Peck's career so far.",
-   "url": "https://www.skysports.com/football/news/11095/13623727/sydie-peck-interview-it-still-hurts-sheffield-united-midfielder-determined-to-make-up-for-play-off-final-defeat",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-sydie-peck-sheffield-united_7432970.jpg?20261214123939",
-   "source": "Sky Sports",
-   "published": "2026-12-17T12:00:00+00:00",
-   "epl": false
   },
   {
    "title": "Arsenal have lined up EIGHT transfer moves, in aggressive squad upgrade: report",
