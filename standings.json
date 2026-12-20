@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-20T15:06:11+00:00",
- "cardsUpdatedAt": "2026-12-19T20:04:10+00:00",
+ "updatedAt": "2026-12-20T19:28:21+00:00",
+ "cardsUpdatedAt": "2026-12-20T19:28:21+00:00",
  "season": "2026",
  "teams": [
   {
@@ -8,14 +8,14 @@
    "shortName": "Arsenal",
    "tla": "ARS",
    "crest": "https://crests.football-data.org/57.png",
-   "p": 15,
-   "w": 10,
+   "p": 16,
+   "w": 11,
    "d": 4,
    "l": 1,
-   "gf": 25,
-   "ga": 12,
-   "gd": 13,
-   "pts": 34,
+   "gf": 28,
+   "ga": 14,
+   "gd": 14,
+   "pts": 37,
    "yc": 24,
    "rc": 0
   },
@@ -32,7 +32,7 @@
    "ga": 21,
    "gd": 11,
    "pts": 31,
-   "yc": 21,
+   "yc": 22,
    "rc": 1
   },
   {
@@ -44,9 +44,9 @@
    "w": 9,
    "d": 3,
    "l": 4,
-   "gf": 29,
+   "gf": 32,
    "ga": 11,
-   "gd": 18,
+   "gd": 21,
    "pts": 30,
    "yc": 35,
    "rc": 2
@@ -64,7 +64,7 @@
    "ga": 16,
    "gd": 7,
    "pts": 29,
-   "yc": 33,
+   "yc": 37,
    "rc": 2
   },
   {
@@ -80,7 +80,7 @@
    "ga": 12,
    "gd": 10,
    "pts": 27,
-   "yc": 26,
+   "yc": 29,
    "rc": 0
   },
   {
@@ -97,7 +97,7 @@
    "gd": 12,
    "pts": 25,
    "yc": 26,
-   "rc": 3
+   "rc": 4
   },
   {
    "name": "Newcastle United FC",
@@ -112,7 +112,7 @@
    "ga": 21,
    "gd": 4,
    "pts": 25,
-   "yc": 39,
+   "yc": 43,
    "rc": 2
   },
   {
@@ -128,7 +128,7 @@
    "ga": 16,
    "gd": 6,
    "pts": 24,
-   "yc": 44,
+   "yc": 48,
    "rc": 0
   },
   {
@@ -160,7 +160,7 @@
    "ga": 22,
    "gd": 0,
    "pts": 23,
-   "yc": 34,
+   "yc": 35,
    "rc": 1
   },
   {
@@ -192,7 +192,7 @@
    "ga": 17,
    "gd": 0,
    "pts": 20,
-   "yc": 28,
+   "yc": 31,
    "rc": 1
   },
   {
@@ -204,8 +204,8 @@
    "w": 4,
    "d": 6,
    "l": 6,
-   "gf": 16,
-   "ga": 20,
+   "gf": 17,
+   "ga": 21,
    "gd": -4,
    "pts": 18,
    "yc": 34,
@@ -220,8 +220,8 @@
    "w": 4,
    "d": 6,
    "l": 6,
-   "gf": 17,
-   "ga": 22,
+   "gf": 18,
+   "ga": 23,
    "gd": -5,
    "pts": 18,
    "yc": 28,
@@ -240,24 +240,24 @@
    "ga": 34,
    "gd": -17,
    "pts": 16,
-   "yc": 17,
+   "yc": 18,
    "rc": 1
   },
   {
-   "name": "Crystal Palace FC",
-   "shortName": "Crystal Palace",
-   "tla": "CRY",
-   "crest": "https://crests.football-data.org/354.png",
+   "name": "Sunderland AFC",
+   "shortName": "Sunderland",
+   "tla": "SUN",
+   "crest": "https://crests.football-data.org/71.png",
    "p": 16,
-   "w": 4,
-   "d": 2,
-   "l": 10,
-   "gf": 22,
-   "ga": 36,
-   "gd": -14,
+   "w": 3,
+   "d": 5,
+   "l": 8,
+   "gf": 14,
+   "ga": 25,
+   "gd": -11,
    "pts": 14,
-   "yc": 29,
-   "rc": 2
+   "yc": 28,
+   "rc": 4
   },
   {
    "name": "Fulham FC",
@@ -272,24 +272,24 @@
    "ga": 23,
    "gd": -8,
    "pts": 13,
-   "yc": 31,
-   "rc": 1
+   "yc": 32,
+   "rc": 2
   },
   {
-   "name": "Sunderland AFC",
-   "shortName": "Sunderland",
-   "tla": "SUN",
-   "crest": "https://crests.football-data.org/71.png",
+   "name": "Crystal Palace FC",
+   "shortName": "Crystal Palace",
+   "tla": "CRY",
+   "crest": "https://crests.football-data.org/354.png",
    "p": 16,
    "w": 3,
-   "d": 4,
-   "l": 9,
-   "gf": 12,
-   "ga": 25,
-   "gd": -13,
-   "pts": 13,
-   "yc": 28,
-   "rc": 4
+   "d": 3,
+   "l": 10,
+   "gf": 22,
+   "ga": 38,
+   "gd": -16,
+   "pts": 12,
+   "yc": 29,
+   "rc": 2
   },
   {
    "name": "Ipswich Town FC",
@@ -301,8 +301,8 @@
    "d": 3,
    "l": 10,
    "gf": 18,
-   "ga": 32,
-   "gd": -14,
+   "ga": 35,
+   "gd": -17,
    "pts": 12,
    "yc": 30,
    "rc": 1
@@ -312,13 +312,13 @@
    "shortName": "Man United",
    "tla": "MUN",
    "crest": "https://crests.football-data.org/66.png",
-   "p": 15,
+   "p": 16,
    "w": 2,
    "d": 5,
-   "l": 8,
-   "gf": 19,
-   "ga": 32,
-   "gd": -13,
+   "l": 9,
+   "gf": 21,
+   "ga": 35,
+   "gd": -14,
    "pts": 11,
    "yc": 29,
    "rc": 2
