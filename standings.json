@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T18:42:09+00:00",
+ "updatedAt": "2026-12-22T01:12:52+00:00",
  "cardsUpdatedAt": "2026-12-21T18:42:09+00:00",
  "season": "2026",
  "teams": [
@@ -100,6 +100,22 @@
    "rc": 4
   },
   {
+   "name": "Aston Villa FC",
+   "shortName": "Aston Villa",
+   "tla": "AVL",
+   "crest": "https://crests.football-data.org/58.png",
+   "p": 16,
+   "w": 6,
+   "d": 7,
+   "l": 3,
+   "gf": 29,
+   "ga": 23,
+   "gd": 6,
+   "pts": 25,
+   "yc": 33,
+   "rc": 1
+  },
+  {
    "name": "Newcastle United FC",
    "shortName": "Newcastle",
    "tla": "NEW",
@@ -136,13 +152,13 @@
    "shortName": "Chelsea",
    "tla": "CHE",
    "crest": "https://crests.football-data.org/61.png",
-   "p": 15,
+   "p": 16,
    "w": 7,
    "d": 2,
-   "l": 6,
+   "l": 7,
    "gf": 30,
-   "ga": 27,
-   "gd": 3,
+   "ga": 29,
+   "gd": 1,
    "pts": 23,
    "yc": 33,
    "rc": 1
@@ -161,22 +177,6 @@
    "gd": 0,
    "pts": 23,
    "yc": 35,
-   "rc": 1
-  },
-  {
-   "name": "Aston Villa FC",
-   "shortName": "Aston Villa",
-   "tla": "AVL",
-   "crest": "https://crests.football-data.org/58.png",
-   "p": 15,
-   "w": 5,
-   "d": 7,
-   "l": 3,
-   "gf": 27,
-   "ga": 23,
-   "gd": 4,
-   "pts": 22,
-   "yc": 33,
    "rc": 1
   },
   {
