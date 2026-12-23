@@ -1,10 +1,19 @@
 {
- "updatedAt": "2026-12-23T01:35:09+00:00",
+ "updatedAt": "2026-12-23T08:27:43+00:00",
  "items": [
+  {
+   "title": "Quiz! Can you name every player to have scored 20+ Premier League goals for three different clubs?",
+   "summary": "These legendary players shared the goalscoring love",
+   "url": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-player-to-have-scored-20-premier-league-goals-for-three-different-clubs",
+   "image": "https://cdn.mos.cms.futurecdn.net/6Y9jJQzsP5q2NoEQNUWDKb-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-23T08:00:00+00:00",
+   "epl": true
+  },
   {
    "title": "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
    "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
-   "url": "https://www.skysports.com/football/news/11095/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk",
+   "url": "https://www.skysports.com/football/news/11661/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk",
    "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
    "source": "Sky Sports",
    "published": "2026-12-22T22:51:00+00:00",
@@ -29,19 +38,19 @@
    "epl": false
   },
   {
-   "title": "Spurs latest: De Zerbi - I'd rather lose than be dishonest in pursuit of penalties",
+   "title": "Liverpool latest: Bayern target Ngumoha provides update on his future",
    "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-tottenham-club-blog_7326708.jpg?20260820165557",
+   "url": "https://www.skysports.com/football/live-blog/11661/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421",
    "source": "Sky Sports",
    "published": "2026-12-22T17:00:00+00:00",
    "epl": true
   },
   {
-   "title": "Liverpool latest: Bayern target Ngumoha provides update on his future",
+   "title": "Spurs latest: De Zerbi - I'd rather lose than be dishonest in pursuit of penalties",
    "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421",
+   "url": "https://www.skysports.com/football/live-blog/11661/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-tottenham-club-blog_7326708.jpg?20260820165557",
    "source": "Sky Sports",
    "published": "2026-12-22T17:00:00+00:00",
    "epl": true
@@ -63,15 +72,6 @@
    "source": "FourFourTwo",
    "published": "2026-12-22T17:00:00+00:00",
    "epl": false
-  },
-  {
-   "title": "Six of Maradona's medical team convicted over footballer's death",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/12507208/football-latest-news-gossip",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-diego-maradona_7440031.jpg?20261222164050",
-   "source": "Sky Sports",
-   "published": "2026-12-22T16:38:00+00:00",
-   "epl": true
   },
   {
    "title": "Club legend Kerr to rejoin Chelsea Women",
@@ -121,10 +121,19 @@
   {
    "title": "Forest latest: Norwich loan offer for goalkeeper turned down",
    "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "url": "https://www.skysports.com/football/live-blog/11661/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
    "image": "https://e2.365dm.com/26/08/1920x1080/skysports-nottingham-forest_7331923.jpg?20260826154014",
    "source": "Sky Sports",
    "published": "2026-12-22T14:45:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "At the double!! All EIGHT braces from the PL this weekend",
+   "summary": "EIGHT players scored a brace at the weekend, a joint-record in a single Premier League matchweek. Watch all the doubles unfold.",
+   "url": "https://www.skysports.com/watch/video/13626836/watch-all-eight-braces-from-the-premier-league-this-weekend-a-joint-record-tally",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-braces_7439960.jpg?20261222145054",
+   "source": "Sky Sports",
+   "published": "2026-12-22T14:42:00+00:00",
    "epl": true
   },
   {
@@ -184,7 +193,7 @@
   {
    "title": "Man City latest: Atletico interested in Ait-Nouri",
    "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "url": "https://www.skysports.com/football/live-blog/11661/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "image": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453",
    "source": "Sky Sports",
    "published": "2026-12-22T09:30:00+00:00",
@@ -198,6 +207,15 @@
    "source": "FourFourTwo",
    "published": "2026-12-22T09:00:00+00:00",
    "epl": false
+  },
+  {
+   "title": "Brighton latest: David refutes claims over Amex departure",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-brighton-club-blog_7326693.jpg?20260820165121",
+   "source": "Sky Sports",
+   "published": "2026-12-22T08:55:00+00:00",
+   "epl": true
   },
   {
    "title": "Quiz! Can you name every World Cup Golden Boot winner who didn’t reach the semi-finals?",
@@ -236,15 +254,6 @@
    "epl": true
   },
   {
-   "title": "Papers: Man Utd set to revive interest in Premier League defender",
-   "summary": "The top stories and transfer rumours from Tuesday's newspapers...",
-   "url": "https://www.skysports.com/football/news/11661/13626639/man-utd-set-to-revive-interest-in-fulham-defender-antonee-robinson-in-january-transfer-window-paper-talk",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
-   "source": "Sky Sports",
-   "published": "2026-12-21T22:30:00+00:00",
-   "epl": true
-  },
-  {
    "title": "Aston Villa latest: Ref was 'very fast' to send Gomes off, says McGinn",
    "summary": "",
    "url": "https://www.skysports.com/football/live-blog/11661/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
@@ -254,39 +263,12 @@
    "epl": true
   },
   {
-   "title": "Alysson scores twice as 10-man Villa beat Chelsea in chaotic contest",
-   "summary": "Highlights from the Premier League match between Chelsea and Aston Villa.",
-   "url": "https://www.skysports.com/watch/video/13626646/chelsea-0-2-aston-villa-premier-league-highlights",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-chelsea-aston-villa_7439630.jpg?20261221220239",
-   "source": "Sky Sports",
-   "published": "2026-12-21T22:20:00+00:00",
-   "epl": true
-  },
-  {
    "title": "Ten-man Villa earn win at Chelsea as two-goal hero Alysson escapes red",
    "summary": "Alysson scored twice before having his red card controversially overturned as 10-man Aston Villa won 2-0 at Chelsea after Joao Gomes was contentiously sent off.",
    "url": "https://www.skysports.com/football/chelsea-vs-aston-villa/report/559598",
    "image": "https://e1.365dm.com/26/12/1920x1080/skysports-alysson-aston-villa_7439583.jpg?20261221204516",
    "source": "Sky Sports",
    "published": "2026-12-21T22:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Man City charges Q&A: What happens now the appeal hearing is done?",
-   "summary": "Manchester City's appeal hearing into their guilty verdict of over 100 charges related to breaches of Premier League financial rules has come to an end. Sky Sports News explains what happens now...",
-   "url": "https://www.skysports.com/football/news/11661/13626456/man-city-premier-league-charges-what-happens-now-appeal-hearing-has-come-to-an-end",
-   "image": "https://e2.365dm.com/25/07/1920x1080/skysports-premier-league-manchester-city_6978987.jpg?20250731135029",
-   "source": "Sky Sports",
-   "published": "2026-12-21T20:23:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Man City appeal hearing concludes",
-   "summary": "Manchester City's appeal hearing against a ruling that they breached 114 Premier League financial rules has concluded, with a decision expected in January.",
-   "url": "https://www.skysports.com/football/news/11661/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-city_7428075.jpg?20261208164510",
-   "source": "Sky Sports",
-   "published": "2026-12-21T19:57:00+00:00",
    "epl": true
   },
   {
@@ -306,15 +288,6 @@
    "source": "FourFourTwo",
    "published": "2026-12-21T17:18:49+00:00",
    "epl": false
-  },
-  {
-   "title": "'They need to find a formula' - How do Man Utd survive relegation? Carra has his say",
-   "summary": "Sky Sports' Jamie Carragher looks back on Manchester United's 3-2 defeat to Arsenal and what they need to do if they are to avoid relegation this season.",
-   "url": "https://www.skysports.com/watch/video/13626525/jamie-carragher-manchester-united-next-two-games-are-massive",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-mnf-carragher-manchester_7439377.jpg?20261221151515",
-   "source": "Sky Sports",
-   "published": "2026-12-21T17:00:00+00:00",
-   "epl": true
   },
   {
    "title": "“I’d open and close the training ground myself, there was no guidance on what to eat and we had two days off a week - that hadn't happened since I was a teenager” Gaizka Mendieta on the culture shock of swapping Barcelona for Middlesbrough",
@@ -404,15 +377,6 @@
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-pochettino-man-utd_7439223.jpg?20261221115901",
    "source": "Sky Sports",
    "published": "2026-12-21T12:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "#AskKaveh: Your questions answered on Man Utd, Man City, Arsenal and more!",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13615719/premier-league-qa-sky-sports-news-kaveh-solhekol-answers-your-questions-on-man-utd-liverpool-arsenal-and-more",
-   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-kaveh-solhekol-ask-kaveh_7414639.jpg?20261123170845",
-   "source": "Sky Sports",
-   "published": "2026-12-21T11:48:00+00:00",
    "epl": true
   },
   {
@@ -666,15 +630,6 @@
    "source": "FourFourTwo",
    "published": "2026-12-19T09:00:00+00:00",
    "epl": false
-  },
-  {
-   "title": "FourFourTwo's Weekend Crossword 84: Eagles, Seagulls and Vultures",
-   "summary": "Start your quizzing day in style with a new Weekend Crossword from FourFourTwo",
-   "url": "https://www.fourfourtwo.com/quiz/fourfourtwo-weekend-crossword-84",
-   "image": "https://cdn.mos.cms.futurecdn.net/xPQufqKGmhUDobRiRZxGR8-1920-80.png",
-   "source": "FourFourTwo",
-   "published": "2026-12-19T07:00:00+00:00",
-   "epl": true
   }
  ]
 }
