@@ -1,6 +1,24 @@
 {
- "updatedAt": "2026-12-22T21:15:38+00:00",
+ "updatedAt": "2026-12-23T01:35:09+00:00",
  "items": [
+  {
+   "title": "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
+   "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
+   "url": "https://www.skysports.com/football/news/11095/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
+   "source": "Sky Sports",
+   "published": "2026-12-22T22:51:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "PL Predictions: How will your team fare on Boxing Day?",
+   "summary": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League .",
+   "url": "https://www.skysports.com/football/news/11661/13626869/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-nottingham-forest-crystal-palace-vs-arsenal-and-more",
+   "image": "https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg?20261024123906",
+   "source": "Sky Sports",
+   "published": "2026-12-22T19:00:00+00:00",
+   "epl": true
+  },
   {
    "title": "Ipswich latest: England assistant Barry frontrunner to take over",
    "summary": "",
@@ -11,7 +29,7 @@
    "epl": false
   },
   {
-   "title": "Spurs latest: No new striker? De Zerbi sends clear Solanke message",
+   "title": "Spurs latest: De Zerbi - I'd rather lose than be dishonest in pursuit of penalties",
    "summary": "",
    "url": "https://www.skysports.com/football/live-blog/11661/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "image": "https://e2.365dm.com/26/08/1920x1080/skysports-tottenham-club-blog_7326708.jpg?20260820165557",
@@ -92,13 +110,22 @@
    "epl": true
   },
   {
-   "title": "Scot Prem: Rangers hit by largest SPFL ticket sanction over pyro displays",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-rangers-pyro_7439963.jpg?20261222150437",
+   "title": "Arsenal bottom of the class? WSL mid-season grades",
+   "summary": "Players and coaches may be on their winter break but some will have a more comfortable Christmas than others. With the season at the halfway point, we hand out each club's report cards thus far. Who's top of the class…",
+   "url": "https://www.skysports.com/football/news/11095/13626758/chelsea-and-tottenham-excel-with-arsenal-bottom-of-the-pile-in-sky-sports-wsl-mid-season-grades",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-wsl-womens-super-league_7439837.jpg?20261222110353",
    "source": "Sky Sports",
    "published": "2026-12-22T15:00:00+00:00",
-   "epl": false
+   "epl": true
+  },
+  {
+   "title": "Forest latest: Norwich loan offer for goalkeeper turned down",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-nottingham-forest_7331923.jpg?20260826154014",
+   "source": "Sky Sports",
+   "published": "2026-12-22T14:45:00+00:00",
+   "epl": true
   },
   {
    "title": "Why Manzambi is such a fun addition to the Premier League",
@@ -146,15 +173,6 @@
    "epl": true
   },
   {
-   "title": "Transfer Centre LIVE! Send us your January transfer window questions",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-premier-league-transfer_7336559.jpg?20260831131039",
-   "source": "Sky Sports",
-   "published": "2026-12-22T11:30:00+00:00",
-   "epl": false
-  },
-  {
    "title": "\"Novelty is often a motivating factor when it comes to buying the shirt of another team with whom we may not have an allegiance\" Loch Ness FC Home 2020-21 – The Shirt's A Bit Special #4",
    "summary": "A true shirt collector will always be searching for that elusive piece, something they have in common with Nessie hunters in the Scottish Highlands",
    "url": "https://www.fourfourtwo.com/products-kit/novelty-is-often-a-motivating-factor-when-it-comes-to-buying-the-shirt-of-another-team-with-whom-we-may-not-have-an-allegiance-loch-ness-fc-home-2020-21-the-shirts-a-bit-special-4",
@@ -162,6 +180,15 @@
    "source": "FourFourTwo",
    "published": "2026-12-22T11:00:00+00:00",
    "epl": false
+  },
+  {
+   "title": "Man City latest: Atletico interested in Ait-Nouri",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453",
+   "source": "Sky Sports",
+   "published": "2026-12-22T09:30:00+00:00",
+   "epl": true
   },
   {
    "title": "“Why did we believe we could beat them? Were we stupid?\" - Trevor Sinclair on Brazil's brilliant 2002 squad",
@@ -180,15 +207,6 @@
    "source": "FourFourTwo",
    "published": "2026-12-22T08:00:00+00:00",
    "epl": false
-  },
-  {
-   "title": "Arsenal latest: Gunners being six points clear shows level of PL - Carra",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959",
-   "source": "Sky Sports",
-   "published": "2026-12-22T07:13:00+00:00",
-   "epl": true
   },
   {
    "title": "The four Premier League teams that beat the bottom-at-Christmas curse",
@@ -299,15 +317,6 @@
    "epl": true
   },
   {
-   "title": "Watch Chelsea vs Aston Villa: FREE streams and TV channels",
-   "summary": "Here's how to watch Chelsea vs Aston Villa for free online from anywhere, in this week's Monday Night Football clash in the Premier League.",
-   "url": "https://www.fourfourtwo.com/competition/watch-chelsea-vs-aston-villa-premier-league-2026-27-free",
-   "image": "https://cdn.mos.cms.futurecdn.net/ofNriMAFYFcfa5XR47ixU9-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-12-21T17:00:00+00:00",
-   "epl": true
-  },
-  {
    "title": "“I’d open and close the training ground myself, there was no guidance on what to eat and we had two days off a week - that hadn't happened since I was a teenager” Gaizka Mendieta on the culture shock of swapping Barcelona for Middlesbrough",
    "summary": "Gaizka Mendieta played in two Champions League finals with Valencia before spells at Lazio and Barcelona, then signed for Middlesbrough in 2003",
    "url": "https://www.fourfourtwo.com/person/player/id-open-and-close-the-training-ground-myself-there-was-no-guidance-on-what-to-eat-and-we-had-two-days-off-a-week-that-hadnt-happened-since-i-was-a-teenager-gaizka-mendieta-on-the-culture-shock-of-swapping-barcelona-for-middlesbrough",
@@ -315,6 +324,15 @@
    "source": "FourFourTwo",
    "published": "2026-12-21T17:00:00+00:00",
    "epl": false
+  },
+  {
+   "title": "Watch Chelsea vs Aston Villa: FREE streams and TV channels",
+   "summary": "Here's how to watch Chelsea vs Aston Villa for free online from anywhere, in this week's Monday Night Football clash in the Premier League.",
+   "url": "https://www.fourfourtwo.com/competition/watch-chelsea-vs-aston-villa-premier-league-2026-27-free",
+   "image": "https://cdn.mos.cms.futurecdn.net/ofNriMAFYFcfa5XR47ixU9-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-21T17:00:00+00:00",
+   "epl": true
   },
   {
    "title": "‘It’s Fletchmas!’ Bournemouth legend Steve Fletcher targets Christmas No.1",
