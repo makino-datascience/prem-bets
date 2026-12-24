@@ -1,6 +1,42 @@
 {
- "updatedAt": "2026-12-24T01:42:48+00:00",
+ "updatedAt": "2026-12-24T08:26:38+00:00",
  "items": [
+  {
+   "title": "Quiz! Can you name every team in Japan's J1 League?",
+   "summary": "The J.League is in its first season since reverting to a winter calendar. But who are the teams taking part?",
+   "url": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-team-in-japans-j1-league",
+   "image": "https://cdn.mos.cms.futurecdn.net/SEj9zKkbFAYf2zfhLAFsve-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-24T08:00:00+00:00",
+   "epl": false
+  },
+  {
+   "title": "Take the Sky Sports football Christmas quiz!",
+   "summary": "The festive season is upon us - but how much can you remember from football over the last 12 months?",
+   "url": "https://www.skysports.com/football/news/11661/13624988/sky-sports-football-christmas-quiz-test-your-knowledge-on-premier-league-transfers-world-cup-and-more-from-2026",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-eoy-eoy-2026-end-of-year_7435780.jpg?20261217161419",
+   "source": "Sky Sports",
+   "published": "2026-12-24T07:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Five things you didn’t know about the Boxing Day 1963 scores",
+   "summary": "It’s that time of year when the Boxing Day 1963 results pop up on your social media feeds - here are some of the stories behind the scorelines",
+   "url": "https://www.fourfourtwo.com/competition/five-things-you-didnt-know-about-the-famous-boxing-day-1963-results",
+   "image": "https://cdn.mos.cms.futurecdn.net/sZ7JHoKYh2FAjAvgz5yvjk-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-24T07:00:00+00:00",
+   "epl": false
+  },
+  {
+   "title": "Quickfire Quiz 274: Can you answer 10 questions in 90 seconds?",
+   "summary": "Tackle these 10 football trivia questions about emperors, titles, managers and more!",
+   "url": "https://www.fourfourtwo.com/quiz/quickfire-quiz-274",
+   "image": "https://cdn.mos.cms.futurecdn.net/EjFAqNxcBQ2vac6Ney6Ft7-1920-80.png",
+   "source": "FourFourTwo",
+   "published": "2026-12-24T06:00:00+00:00",
+   "epl": false
+  },
   {
    "title": "Papers: Man Utd linked with 'Mick Jagger lookalike'",
    "summary": "The top stories and transfer rumours from Thursday's newspapers...",
@@ -191,15 +227,6 @@
    "epl": false
   },
   {
-   "title": "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
-   "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
-   "url": "https://www.skysports.com/football/news/11661/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
-   "source": "Sky Sports",
-   "published": "2026-12-22T22:51:00+00:00",
-   "epl": true
-  },
-  {
    "title": "PL Predictions: How will your team fare on Boxing Day?",
    "summary": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League .",
    "url": "https://www.skysports.com/football/news/11661/13626869/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-nottingham-forest-crystal-palace-vs-arsenal-and-more",
@@ -362,15 +389,6 @@
    "epl": false
   },
   {
-   "title": "Watch Chelsea vs Aston Villa: FREE streams and TV channels",
-   "summary": "Here's how to watch Chelsea vs Aston Villa for free online from anywhere, in this week's Monday Night Football clash in the Premier League.",
-   "url": "https://www.fourfourtwo.com/competition/watch-chelsea-vs-aston-villa-premier-league-2026-27-free",
-   "image": "https://cdn.mos.cms.futurecdn.net/ofNriMAFYFcfa5XR47ixU9-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-12-21T17:00:00+00:00",
-   "epl": true
-  },
-  {
    "title": "“I’d open and close the training ground myself, there was no guidance on what to eat and we had two days off a week - that hadn't happened since I was a teenager” Gaizka Mendieta on the culture shock of swapping Barcelona for Middlesbrough",
    "summary": "Gaizka Mendieta played in two Champions League finals with Valencia before spells at Lazio and Barcelona, then signed for Middlesbrough in 2003",
    "url": "https://www.fourfourtwo.com/person/player/id-open-and-close-the-training-ground-myself-there-was-no-guidance-on-what-to-eat-and-we-had-two-days-off-a-week-that-hadnt-happened-since-i-was-a-teenager-gaizka-mendieta-on-the-culture-shock-of-swapping-barcelona-for-middlesbrough",
@@ -378,6 +396,15 @@
    "source": "FourFourTwo",
    "published": "2026-12-21T17:00:00+00:00",
    "epl": false
+  },
+  {
+   "title": "Watch Chelsea vs Aston Villa: FREE streams and TV channels",
+   "summary": "Here's how to watch Chelsea vs Aston Villa for free online from anywhere, in this week's Monday Night Football clash in the Premier League.",
+   "url": "https://www.fourfourtwo.com/competition/watch-chelsea-vs-aston-villa-premier-league-2026-27-free",
+   "image": "https://cdn.mos.cms.futurecdn.net/ofNriMAFYFcfa5XR47ixU9-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-21T17:00:00+00:00",
+   "epl": true
   },
   {
    "title": "‘It’s Fletchmas!’ Bournemouth legend Steve Fletcher targets Christmas No.1",
@@ -603,15 +630,6 @@
    "source": "FourFourTwo",
    "published": "2026-12-20T09:00:00+00:00",
    "epl": true
-  },
-  {
-   "title": "Pre-Match Poser no.58: Can you answer this elite-level football quiz question?",
-   "summary": "Let's fall out over another Pre-Match Poser from FourFourTwo",
-   "url": "https://www.fourfourtwo.com/quiz/pre-match-poser-no-58",
-   "image": "https://cdn.mos.cms.futurecdn.net/7Yxt8HDqUZDftfDyNGDL6F-1920-80.png",
-   "source": "FourFourTwo",
-   "published": "2026-12-20T07:00:00+00:00",
-   "epl": false
   }
  ]
 }
