@@ -1,6 +1,24 @@
 {
- "updatedAt": "2026-12-25T01:35:21+00:00",
+ "updatedAt": "2026-12-25T08:42:41+00:00",
  "items": [
+  {
+   "title": "The stories that defined sport in 2026",
+   "summary": "England's World Cup shortcomings, Rory McIlroy's back-to-back Masters titles and Luke Littler's history-making season were among the defining moments of a remarkable sporting year. Here, Sky Sports looks back at some of…",
+   "url": "https://www.skysports.com/football/news/11095/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-eoy-eoy-2026-end-of-year_7428551.jpg?20261209093138",
+   "source": "Sky Sports",
+   "published": "2026-12-25T08:00:00+00:00",
+   "epl": false
+  },
+  {
+   "title": "Quickfire Quiz 275: Can you answer 10 questions in 90 seconds?",
+   "summary": "Tackle these 10 football trivia questions about strikers, champions, music and more!",
+   "url": "https://www.fourfourtwo.com/quiz/quickfire-quiz-275",
+   "image": "https://cdn.mos.cms.futurecdn.net/u6FAsbwetbdqr3oznBESvf-1920-80.png",
+   "source": "FourFourTwo",
+   "published": "2026-12-25T06:00:00+00:00",
+   "epl": false
+  },
   {
    "title": "“Of course there’s a rivalry, and we weren’t friends but winning doesn’t make you better than everyone else” Marcelo offers refreshing view of Real Madrid-Barcelona animosity and famous Bernabeu guard of honour",
    "summary": "Marcelo reflects on big European nights at the Santiago Bernabeu, iconic comebacks at Real Madrid and the professional respect behind Barcelona’s famous 'pasillo'",
@@ -425,15 +443,6 @@
    "epl": false
   },
   {
-   "title": "Watch Chelsea vs Aston Villa: FREE streams and TV channels",
-   "summary": "Here's how to watch Chelsea vs Aston Villa for free online from anywhere, in this week's Monday Night Football clash in the Premier League.",
-   "url": "https://www.fourfourtwo.com/competition/watch-chelsea-vs-aston-villa-premier-league-2026-27-free",
-   "image": "https://cdn.mos.cms.futurecdn.net/ofNriMAFYFcfa5XR47ixU9-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-12-21T17:00:00+00:00",
-   "epl": true
-  },
-  {
    "title": "“I’d open and close the training ground myself, there was no guidance on what to eat and we had two days off a week - that hadn't happened since I was a teenager” Gaizka Mendieta on the culture shock of swapping Barcelona for Middlesbrough",
    "summary": "Gaizka Mendieta played in two Champions League finals with Valencia before spells at Lazio and Barcelona, then signed for Middlesbrough in 2003",
    "url": "https://www.fourfourtwo.com/person/player/id-open-and-close-the-training-ground-myself-there-was-no-guidance-on-what-to-eat-and-we-had-two-days-off-a-week-that-hadnt-happened-since-i-was-a-teenager-gaizka-mendieta-on-the-culture-shock-of-swapping-barcelona-for-middlesbrough",
@@ -441,6 +450,15 @@
    "source": "FourFourTwo",
    "published": "2026-12-21T17:00:00+00:00",
    "epl": false
+  },
+  {
+   "title": "Watch Chelsea vs Aston Villa: FREE streams and TV channels",
+   "summary": "Here's how to watch Chelsea vs Aston Villa for free online from anywhere, in this week's Monday Night Football clash in the Premier League.",
+   "url": "https://www.fourfourtwo.com/competition/watch-chelsea-vs-aston-villa-premier-league-2026-27-free",
+   "image": "https://cdn.mos.cms.futurecdn.net/ofNriMAFYFcfa5XR47ixU9-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-21T17:00:00+00:00",
+   "epl": true
   },
   {
    "title": "‘It’s Fletchmas!’ Bournemouth legend Steve Fletcher targets Christmas No.1",
@@ -539,24 +557,6 @@
    "image": "https://cdn.mos.cms.futurecdn.net/HAtiD5aqTtYFsvmYuiNqcc-1920-80.jpg",
    "source": "FourFourTwo",
    "published": "2026-12-21T09:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Quiz! Can you name Every Premier League manager sacked before Christmas since 2020?",
-   "summary": "Some Premier League clubs go through several gaffers every season",
-   "url": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-premier-league-manager-sacked-before-christmas-since-2020",
-   "image": "https://cdn.mos.cms.futurecdn.net/YbJkNxR4NBNg5PPHWMuKyB-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-12-21T08:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Quickfire Quiz 271: Can you answer 10 questions in 90 seconds?",
-   "summary": "Tackle these 10 football trivia questions about Harvey Barnes, mystery men, Premier League grounds and more!",
-   "url": "https://www.fourfourtwo.com/quiz/quickfire-quiz-271",
-   "image": "https://cdn.mos.cms.futurecdn.net/vma3m26RtMtWEpDazo8WsQ-1920-80.png",
-   "source": "FourFourTwo",
-   "published": "2026-12-21T06:00:00+00:00",
    "epl": true
   }
  ]
