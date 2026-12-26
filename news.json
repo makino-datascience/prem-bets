@@ -1,13 +1,193 @@
 {
- "updatedAt": "2026-12-26T08:18:22+00:00",
+ "updatedAt": "2026-12-26T15:06:21+00:00",
  "items": [
   {
-   "title": "Lampard offers Alonso backing ahead of Chelsea reunion",
-   "summary": "Frank Lampard has given his backing to Chelsea manager Xabi Alonso as the Coventry boss prepares to face his former club.",
-   "url": "https://www.skysports.com/football/news/11661/13627141/frank-lampard-lends-support-to-xabi-alonso-and-says-chelsea-will-return-to-top-in-future",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-xabi-alonso-frank-lampard_7440774.jpg?20261223221138",
+   "title": "Man Utd latest: Martinez could be back to face Sunderland, says Pochettino",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
    "source": "Sky Sports",
-   "published": "2026-12-26T08:00:00+00:00",
+   "published": "2026-12-26T14:55:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Late Burnley error gifts Bolton victory on Boxing Day",
+   "summary": "Ryan Hardie scored a 79th-minute winner as Steven Schumacher celebrated his 100th game in charge of Bolton with three points from a 2-1 Sky Bet Championship derby success over Burnley.",
+   "url": "https://www.skysports.com/football/bolton-wanderers-vs-burnley/report/560763",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-bolton-burnley_7441710.jpg?20261226135053",
+   "source": "Sky Sports",
+   "published": "2026-12-26T14:30:00+00:00",
+   "epl": false
+  },
+  {
+   "title": "Brereton Diaz heads Sheff Utd past Boro",
+   "summary": "Middlesbrough saw their four-match unbeaten run come to an end as they were beaten 1-0 by Sheffield United.",
+   "url": "https://www.skysports.com/football/sheffield-united-vs-middlesbrough/report/560770",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-sheffield-united_7441670.jpg?20261226125831",
+   "source": "Sky Sports",
+   "published": "2026-12-26T14:30:00+00:00",
+   "epl": false
+  },
+  {
+   "title": "How to watch Hull City vs Liverpool for FREE: Live streams",
+   "summary": "Here's how to watch Hull City vs Liverpool for free online from anywhere, as the Tigers host the Reds in this Boxing Day Premier League fixture.",
+   "url": "https://www.fourfourtwo.com/competition/watch-hull-city-vs-liverpool-premier-league-2026-27-free",
+   "image": "https://cdn.mos.cms.futurecdn.net/ui7uvT9F4HM2Gq8EB9etuC-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-26T14:30:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "'We are working on it' - Pochettino gives Man Utd January transfer plans update",
+   "summary": "Ahead of Manchester United's Premier League clash against Nottingham Forest, Mauricio Pochettino gives an update on the club's plans for the January transfer window.",
+   "url": "https://www.skysports.com/watch/video/13627503/mauricio-pochettino-gives-manchester-united-january-transfer-plans-update-we-are-working-on-it",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-man-utd-mauricio-pochettino_7441765.jpg?20261226143953",
+   "source": "Sky Sports",
+   "published": "2026-12-26T14:18:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Celtic vs Motherwell LIVE!",
+   "summary": "",
+   "url": "https://www.skysports.com/football/celtic-vs-motherwell/live/558447",
+   "image": "https://e2.365dm.com/26/10/1920x1080/skysports-camilo-duran-celtic_7373959.jpg?20261011121926",
+   "source": "Sky Sports",
+   "published": "2026-12-26T13:45:00+00:00",
+   "epl": false
+  },
+  {
+   "title": "Everton vs Sunderland LIVE!",
+   "summary": "",
+   "url": "https://www.skysports.com/football/everton-vs-sunderland/live/559607",
+   "image": "https://e0.365dm.com/26/10/1920x1080/skysports-jack-grealish-everton_7391253.jpg?20261029185811",
+   "source": "Sky Sports",
+   "published": "2026-12-26T13:29:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Spurs vs Bournemouth LIVE!",
+   "summary": "",
+   "url": "https://www.skysports.com/football/tottenham-hotspur-vs-bournemouth/live/559613",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-solanke-tottenham_7441723.jpg?20261226135814",
+   "source": "Sky Sports",
+   "published": "2026-12-26T13:28:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Cenk Tosun on how he almost made his Crystal Palace move sooner",
+   "summary": "The Turk headed to Selhurst Park on loan in January 2020",
+   "url": "https://www.fourfourtwo.com/person/player/in-the-summer-i-could-have-moved-to-crystal-palace-they-offered-around-eur15-million-but-the-president-said-it-wasnt-enough-for-a-player-of-my-quality-cenk-tosun-on-nearly-joining-the-eagles-sooner",
+   "image": "https://cdn.mos.cms.futurecdn.net/PHnSGUb6BGfvYr9Xas6VxL-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-26T13:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Fulham vs Brighton LIVE!",
+   "summary": "",
+   "url": "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/live/559608",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-macauley-zepa-fulham_7441711.jpg?20261226135058",
+   "source": "Sky Sports",
+   "published": "2026-12-26T12:51:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Ipswich start life without O'Neil vs Brentford LIVE!",
+   "summary": "",
+   "url": "https://www.skysports.com/football/ipswich-town-vs-brentford/live/559610",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-balcombe-brentford_7441732.jpg?20261226140549",
+   "source": "Sky Sports",
+   "published": "2026-12-26T12:50:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Watch Tottenham Hotspur vs Bournemouth: Free Streams",
+   "summary": "Here's how to watch Tottenham Hotspur vs Bournemouth for free online from anywhere, as Spurs host the Cherries in this Boxing Day Premier League clash.",
+   "url": "https://www.fourfourtwo.com/competition/watch-tottenham-hotspur-vs-bournemouth-premier-league-2026-27-free",
+   "image": "https://cdn.mos.cms.futurecdn.net/7LHaPgxmGfBQuYH8XDvUsQ-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-26T12:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Watch Everton vs Sunderland: Free Streams and TV Channels",
+   "summary": "Here's how to watch Everton vs Sunderland for free online from anywhere, as David Moyes reaches a milestone in this Boxing Day Premier League fixture.",
+   "url": "https://www.fourfourtwo.com/competition/watch-everton-vs-sunderland-premier-league-2026-27-free",
+   "image": "https://cdn.mos.cms.futurecdn.net/gWtYUzt6gjvNtjAWmVg8bj-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-26T12:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Watch Ipswich Town vs Brentford: Live Streams and TV Details",
+   "summary": "Here's how to watch Ipswich Town vs Brentford online from anywhere, as the managerless Tractor Boys host the Bees in this Premier League Boxing Day clash.",
+   "url": "https://www.fourfourtwo.com/competition/watch-ipswich-town-vs-brentford-premier-league-2026-27-free",
+   "image": "https://cdn.mos.cms.futurecdn.net/Ar2TBAH5Gn6ipPhiFfFvU8-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-26T12:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Watch Fulham vs Brighton: Live Streams and TV Channels",
+   "summary": "Here's how to watch Fulham vs Brighton online from anywhere in the world, in this Boxing Day Premier League clash at Craven Cottage.",
+   "url": "https://www.fourfourtwo.com/competition/watch-fulham-vs-brighton-premier-league-2026-27-free",
+   "image": "https://cdn.mos.cms.futurecdn.net/cjmz4HnuRr6u39RjdsPh4k-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-26T12:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "West Ham vs Norwich LIVE!",
+   "summary": "",
+   "url": "https://www.skysports.com/football/west-ham-united-vs-norwich-city/live/560772",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-efl-championship_7439192.jpg?20261221105342",
+   "source": "Sky Sports",
+   "published": "2026-12-26T11:10:00+00:00",
+   "epl": false
+  },
+  {
+   "title": "\"William Morris' legacy has rarely looked as beautiful or had more of a wider impact than on the sublimated polyester of the non-league football team hailing from his birthplace\" Walthamstow Away 2023-25 – The Shirt's A Bit Special #8",
+   "summary": "A shirt that turned William Morris into a Walthamstow club legend, despite him being born decades before football was invented",
+   "url": "https://www.fourfourtwo.com/products-kit/william-morris-legacy-has-rarely-looked-as-beautiful-or-had-more-of-a-wider-impact-than-on-the-sublimated-polyester-of-the-non-league-football-team-hailing-from-his-birthplace-walthamstow-away-2023-25-the-shirts-a-bit-special-8",
+   "image": "https://cdn.mos.cms.futurecdn.net/ZSw3apww8wqprwW72J9Cdg-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-26T11:00:00+00:00",
+   "epl": false
+  },
+  {
+   "title": "Bubista on achieving his World Cup dream with Cape Verde",
+   "summary": "The former Blue Sharks centre-back led his side to the knockout stages as boss in North America this summer",
+   "url": "https://www.fourfourtwo.com/person/player/i-captained-cape-verde-for-11-years-before-leading-us-into-our-first-ever-world-cup-everything-i-told-my-childhood-friends-came-true-bubista-on-achieving-his-world-cup-dream",
+   "image": "https://cdn.mos.cms.futurecdn.net/QR4X3vxh5qCgrM4yJrdeTJ-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-26T10:00:00+00:00",
+   "epl": false
+  },
+  {
+   "title": "Watch Aston Villa vs Leeds United for FREE: Live streams",
+   "summary": "Here's how to watch Aston Villa vs Leeds United for free online from anywhere in the world as two in-form sides meet in this Boxing Day Premier League clash.",
+   "url": "https://www.fourfourtwo.com/competition/watch-aston-villa-vs-leeds-united-premier-league-2026-27-free",
+   "image": "https://cdn.mos.cms.futurecdn.net/LFjx9Rq5M7E8fAuYN5Kygh-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-26T09:30:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Gianluigi Lentini on his extraordinary Milan story following his world record transfer",
+   "summary": "Gianluigi Lentini became the world’s most expensive player when he arrived at San Siro for £13m in 1992 – in his own words, the ex-winger reflects on a reluctant transfer and the car accident that nearly claimed his life",
+   "url": "https://www.fourfourtwo.com/team/it-was-a-world-record-transfer-but-i-never-wanted-to-sign-for-milan-then-came-my-crash-i-could-have-died-gianluigi-lentini-on-his-extraordinary-milan-story",
+   "image": "https://cdn.mos.cms.futurecdn.net/H3BfUAwzfwffPS7nuEmoPZ-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2026-12-26T09:00:00+00:00",
+   "epl": false
+  },
+  {
+   "title": "Spurs latest: Marmoush left out to improve 'physical condition', says De Zerbi",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-tottenham-club-blog_7326708.jpg?20260820165557",
+   "source": "Sky Sports",
+   "published": "2026-12-26T08:28:00+00:00",
    "epl": true
   },
   {
@@ -101,24 +281,6 @@
    "epl": true
   },
   {
-   "title": "Newcastle latest: Jaissle says Toon must stop Haaland on Boxing Day",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "image": "https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg?20261001114104",
-   "source": "Sky Sports",
-   "published": "2026-12-25T09:45:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Sunderland latest: Le Bris talks up Hume's influence",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-sunderland-club-blog_7326707.jpg?20260820165538",
-   "source": "Sky Sports",
-   "published": "2026-12-25T09:28:00+00:00",
-   "epl": true
-  },
-  {
    "title": "Quickfire Quiz 275: Can you answer 10 questions in 90 seconds?",
    "summary": "Tackle these 10 football trivia questions about strikers, champions, music and more!",
    "url": "https://www.fourfourtwo.com/quiz/quickfire-quiz-275",
@@ -137,48 +299,12 @@
    "epl": false
   },
   {
-   "title": "Man Utd latest: Pochettino outlines need for 'warriors' in January",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
-   "source": "Sky Sports",
-   "published": "2026-12-24T15:30:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Ipswich latest: Why did Tractor Boys' Barry pursuit fall down?",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "image": "https://e0.365dm.com/26/06/1920x1080/skysports-ipswich-news-club_7270599.jpg?20260611095123",
-   "source": "Sky Sports",
-   "published": "2026-12-24T14:20:00+00:00",
-   "epl": false
-  },
-  {
    "title": "Bottom at Christmas: How Man Utd are pulling off the reverse Leicester",
    "summary": "Rock bottom. It has been said so often. New low. Old cliché. But now it is literally true. Fifty-two years since relegation. Ninety since being bottom at Christmas. Pound for pound, has there ever been a worse football…",
    "url": "https://www.skysports.com/football/news/11661/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible",
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-bruno-fernandes-manchester-united_7440980.jpg?20261224122327",
    "source": "Sky Sports",
    "published": "2026-12-24T13:30:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Spurs latest: Richarlison exit makes it four years in a row top scorer leaves",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-tottenham-club-blog_7326708.jpg?20260820165557",
-   "source": "Sky Sports",
-   "published": "2026-12-24T13:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Fulham latest: 'Arbeloa urgently needs Smith Rowe to deliver'",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-fulham-news-rumours_7331920.jpg?20260826153855",
-   "source": "Sky Sports",
-   "published": "2026-12-24T13:00:00+00:00",
    "epl": true
   },
   {
@@ -191,19 +317,10 @@
    "epl": false
   },
   {
-   "title": "Arsenal latest: Vini Jr or Nusa? Who would be the better signing?",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959",
-   "source": "Sky Sports",
-   "published": "2026-12-24T12:20:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Transfer Centre LIVE! Richarlison leaves Spurs to join Trabzonspor",
+   "title": "Transfer Centre LIVE! New signings need to come and perform, says Poch",
    "summary": "",
    "url": "https://www.skysports.com/football/live-blog/11661/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-richarlison-spurs_7311774.jpg?20260801123906",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-pochettino-manchester-united_7430532.jpg?20261211142819",
    "source": "Sky Sports",
    "published": "2026-12-24T12:00:00+00:00",
    "epl": true
@@ -242,24 +359,6 @@
    "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league_7440452.jpg?20261223105529",
    "source": "Sky Sports",
    "published": "2026-12-24T10:30:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "How will promotion race unfold over Christmas? - Championship Catch-up",
-   "summary": "",
-   "url": "https://www.skysports.com/football/news/11095/13627031/how-will-promotion-race-unfold-over-christmas-championship-catch-up",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-efl-championship_7440423.jpg?20261223101116",
-   "source": "Sky Sports",
-   "published": "2026-12-24T10:00:00+00:00",
-   "epl": false
-  },
-  {
-   "title": "Arsenal may reignite Vinicius Jr interest in January",
-   "summary": "Arsenal could revive their interest in Real Madrid forward Vinicius Jr in January, Sky Sports News understands.",
-   "url": "https://www.skysports.com/football/news/11661/13627209/arsenal-transfer-news-real-madrid-forward-vinicius-jr-could-be-targeted-again-in-january",
-   "image": "https://e2.365dm.com/26/10/1920x1080/skysports-vinicius-jr-real-madrid_7379399.jpg?20261017202815",
-   "source": "Sky Sports",
-   "published": "2026-12-24T09:31:00+00:00",
    "epl": true
   },
   {
@@ -326,21 +425,21 @@
    "epl": false
   },
   {
+   "title": "Unlicensed gambling firms to be banned from football sponsorships",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/12507208/football-latest-news-gossip",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-oscar-mingueza-crystal-palace_7441574.jpg?20261226100500",
+   "source": "Sky Sports",
+   "published": "2026-12-23T19:00:00+00:00",
+   "epl": true
+  },
+  {
    "title": "'It was plain to see Manchester City were going to take over from Manchester United. We gave them a proper game in the FA Cup final' Tony Pulis recalls his biggest 'what if' moment in management",
    "summary": "The former Stoke City boss looks back on leading 50,000 supporters to Wembley and why a pivotal moment against Roberto Mancini’s Manchester City still lingers in the memory",
    "url": "https://www.fourfourtwo.com/person/player/it-was-plain-to-see-manchester-city-were-going-to-take-over-from-manchester-united-we-gave-them-a-proper-game-in-the-fa-cup-final-tony-pulis-recalls-his-biggest-what-if-moment-in-management",
    "image": "https://cdn.mos.cms.futurecdn.net/YTh4M23oFzDzmGpxhNCwRB-1920-80.jpg",
    "source": "FourFourTwo",
    "published": "2026-12-23T17:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Liverpool latest: Reds identify new technical director target",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421",
-   "source": "Sky Sports",
-   "published": "2026-12-23T14:55:00+00:00",
    "epl": true
   },
   {
@@ -422,60 +521,6 @@
    "image": "https://cdn.mos.cms.futurecdn.net/qazzNmWh8HWJy9Map5bLuB-1920-80.jpg",
    "source": "FourFourTwo",
    "published": "2026-12-22T17:00:00+00:00",
-   "epl": false
-  },
-  {
-   "title": "Why Manzambi is such a fun addition to the Premier League",
-   "summary": "If the opening assist was merely a case of lofting the ball into a dangerous area, the second was already trademark Johan Manzambi. He swatted Estevao away and skipped into the box before setting up Alysson to double…",
-   "url": "https://www.skysports.com/football/news/11661/13616075/johan-manzambi-brings-more-than-assists-to-aston-villa-8211-he-is-one-of-the-most-fun-players-to-watch-in-the-premier-league",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-johan-manzambi-aston-villa_7439887.jpg?20261222122247",
-   "source": "Sky Sports",
-   "published": "2026-12-22T14:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Every Premier League club's January transfer plans revealed",
-   "summary": "",
-   "url": "https://www.skysports.com/football/news/11661/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-premier-league-transfer_7336559.jpg?20260831131039",
-   "source": "Sky Sports",
-   "published": "2026-12-22T13:51:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "“I invited my family and friends to watch me on Boxing Day, then Dick Advocaat subbed me in the first half. I felt humiliated” Former Rangers star reveals his big Ibrox regret",
-   "summary": "After joining Rangers from Utrecht in the summer of 1999, Dutch striker Michael Mols hit the ground running at Ibrox, but his time in Glasgow wasn't all plain sailing",
-   "url": "https://www.fourfourtwo.com/person/player/i-invited-my-family-and-friends-to-watch-me-on-boxing-day-then-dick-advocaat-subbed-me-in-the-first-half-i-felt-humiliated-former-rangers-star-reveals-his-big-ibrox-regret",
-   "image": "https://cdn.mos.cms.futurecdn.net/kxHSxLxjcVzbWWPJ5CMBMo-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-12-22T13:00:00+00:00",
-   "epl": false
-  },
-  {
-   "title": "The tactical tweak that could save Man Utd from relegation",
-   "summary": "There were marked differences in Manchester United's performance at Arsenal at the weekend. The first half was horribly erratic and open - and essentially cost them the game. But the second period at least hinted at a…",
-   "url": "https://www.skysports.com/football/news/11095/13626509/mauricio-pochettinos-switch-to-a-back-three-could-tactical-tweak-keep-man-utd-in-premier-league",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-bruno-fernandes-man-utd_7438661.jpg?20261220174841",
-   "source": "Sky Sports",
-   "published": "2026-12-22T11:34:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "\"Novelty is often a motivating factor when it comes to buying the shirt of another team with whom we may not have an allegiance\" Loch Ness FC Home 2020-21 – The Shirt's A Bit Special #4",
-   "summary": "A true shirt collector will always be searching for that elusive piece, something they have in common with Nessie hunters in the Scottish Highlands",
-   "url": "https://www.fourfourtwo.com/products-kit/novelty-is-often-a-motivating-factor-when-it-comes-to-buying-the-shirt-of-another-team-with-whom-we-may-not-have-an-allegiance-loch-ness-fc-home-2020-21-the-shirts-a-bit-special-4",
-   "image": "https://cdn.mos.cms.futurecdn.net/8mnQWx7YNNXuMrmfs2Ab6N-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-12-22T11:00:00+00:00",
-   "epl": false
-  },
-  {
-   "title": "“Why did we believe we could beat them? Were we stupid?\" - Trevor Sinclair on Brazil's brilliant 2002 squad",
-   "summary": "The former England winger has little regret about the quarter-final defeat – and admits Cafu has always had his number",
-   "url": "https://www.fourfourtwo.com/person/why-did-we-believe-we-could-beat-them-anyway-were-we-stupid-trevor-sinclair-explains-why-england-could-not-live-with-brazils-2002-world-cup-stars",
-   "image": "https://cdn.mos.cms.futurecdn.net/2oAoSzDgkPcMBWtemWnhs3-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-12-22T09:00:00+00:00",
    "epl": false
   }
  ]
