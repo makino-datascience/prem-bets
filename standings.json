@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T19:35:03+00:00",
+ "updatedAt": "2026-12-26T23:26:30+00:00",
  "cardsUpdatedAt": "2026-12-26T15:06:20+00:00",
  "season": "2026",
  "teams": [
@@ -20,6 +20,22 @@
    "rc": 0
   },
   {
+   "name": "Manchester City FC",
+   "shortName": "Man City",
+   "tla": "MCI",
+   "crest": "https://crests.football-data.org/65.png",
+   "p": 17,
+   "w": 10,
+   "d": 4,
+   "l": 3,
+   "gf": 34,
+   "ga": 22,
+   "gd": 12,
+   "pts": 34,
+   "yc": 22,
+   "rc": 1
+  },
+  {
    "name": "Brighton & Hove Albion FC",
    "shortName": "Brighton Hove",
    "tla": "BHA",
@@ -34,22 +50,6 @@
    "pts": 33,
    "yc": 36,
    "rc": 2
-  },
-  {
-   "name": "Manchester City FC",
-   "shortName": "Man City",
-   "tla": "MCI",
-   "crest": "https://crests.football-data.org/65.png",
-   "p": 16,
-   "w": 9,
-   "d": 4,
-   "l": 3,
-   "gf": 32,
-   "ga": 21,
-   "gd": 11,
-   "pts": 31,
-   "yc": 22,
-   "rc": 1
   },
   {
    "name": "Liverpool FC",
@@ -136,13 +136,13 @@
    "shortName": "Newcastle",
    "tla": "NEW",
    "crest": "https://crests.football-data.org/67.png",
-   "p": 16,
+   "p": 17,
    "w": 7,
    "d": 4,
-   "l": 5,
-   "gf": 25,
-   "ga": 21,
-   "gd": 4,
+   "l": 6,
+   "gf": 26,
+   "ga": 23,
+   "gd": 3,
    "pts": 25,
    "yc": 43,
    "rc": 2
