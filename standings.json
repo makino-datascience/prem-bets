@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T16:50:16+00:00",
+ "updatedAt": "2026-12-27T21:16:52+00:00",
  "cardsUpdatedAt": "2026-12-27T16:50:16+00:00",
  "season": "2026",
  "teams": [
@@ -8,14 +8,14 @@
    "shortName": "Arsenal",
    "tla": "ARS",
    "crest": "https://crests.football-data.org/57.png",
-   "p": 16,
+   "p": 17,
    "w": 11,
-   "d": 4,
+   "d": 5,
    "l": 1,
-   "gf": 28,
-   "ga": 14,
+   "gf": 29,
+   "ga": 15,
    "gd": 14,
-   "pts": 37,
+   "pts": 38,
    "yc": 26,
    "rc": 0
   },
@@ -202,12 +202,12 @@
    "crest": "https://crests.football-data.org/351.png",
    "p": 17,
    "w": 4,
-   "d": 7,
-   "l": 6,
+   "d": 6,
+   "l": 7,
    "gf": 17,
-   "ga": 21,
-   "gd": -4,
-   "pts": 19,
+   "ga": 23,
+   "gd": -6,
+   "pts": 18,
    "yc": 36,
    "rc": 0
   },
@@ -260,6 +260,22 @@
    "rc": 1
   },
   {
+   "name": "Manchester United FC",
+   "shortName": "Man United",
+   "tla": "MUN",
+   "crest": "https://crests.football-data.org/66.png",
+   "p": 17,
+   "w": 3,
+   "d": 5,
+   "l": 9,
+   "gf": 23,
+   "ga": 35,
+   "gd": -12,
+   "pts": 14,
+   "yc": 33,
+   "rc": 2
+  },
+  {
    "name": "Fulham FC",
    "shortName": "Fulham",
    "tla": "FUL",
@@ -273,6 +289,22 @@
    "gd": -12,
    "pts": 13,
    "yc": 35,
+   "rc": 2
+  },
+  {
+   "name": "Crystal Palace FC",
+   "shortName": "Crystal Palace",
+   "tla": "CRY",
+   "crest": "https://crests.football-data.org/354.png",
+   "p": 17,
+   "w": 3,
+   "d": 4,
+   "l": 10,
+   "gf": 23,
+   "ga": 39,
+   "gd": -16,
+   "pts": 13,
+   "yc": 31,
    "rc": 2
   },
   {
@@ -290,38 +322,6 @@
    "pts": 13,
    "yc": 33,
    "rc": 1
-  },
-  {
-   "name": "Manchester United FC",
-   "shortName": "Man United",
-   "tla": "MUN",
-   "crest": "https://crests.football-data.org/66.png",
-   "p": 17,
-   "w": 2,
-   "d": 6,
-   "l": 9,
-   "gf": 21,
-   "ga": 35,
-   "gd": -14,
-   "pts": 12,
-   "yc": 33,
-   "rc": 2
-  },
-  {
-   "name": "Crystal Palace FC",
-   "shortName": "Crystal Palace",
-   "tla": "CRY",
-   "crest": "https://crests.football-data.org/354.png",
-   "p": 16,
-   "w": 3,
-   "d": 3,
-   "l": 10,
-   "gf": 22,
-   "ga": 38,
-   "gd": -16,
-   "pts": 12,
-   "yc": 31,
-   "rc": 2
   }
  ]
 }
