@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-26T23:26:30+00:00",
- "cardsUpdatedAt": "2026-12-26T15:06:20+00:00",
+ "updatedAt": "2026-12-27T16:50:16+00:00",
+ "cardsUpdatedAt": "2026-12-27T16:50:16+00:00",
  "season": "2026",
  "teams": [
   {
@@ -32,7 +32,7 @@
    "ga": 22,
    "gd": 12,
    "pts": 34,
-   "yc": 22,
+   "yc": 23,
    "rc": 1
   },
   {
@@ -48,7 +48,7 @@
    "ga": 11,
    "gd": 25,
    "pts": 33,
-   "yc": 36,
+   "yc": 39,
    "rc": 2
   },
   {
@@ -64,7 +64,7 @@
    "ga": 17,
    "gd": 7,
    "pts": 30,
-   "yc": 37,
+   "yc": 38,
    "rc": 2
   },
   {
@@ -80,7 +80,7 @@
    "ga": 23,
    "gd": 8,
    "pts": 28,
-   "yc": 36,
+   "yc": 39,
    "rc": 2
   },
   {
@@ -96,7 +96,7 @@
    "ga": 14,
    "gd": 8,
    "pts": 27,
-   "yc": 29,
+   "yc": 31,
    "rc": 0
   },
   {
@@ -116,6 +116,22 @@
    "rc": 4
   },
   {
+   "name": "Chelsea FC",
+   "shortName": "Chelsea",
+   "tla": "CHE",
+   "crest": "https://crests.football-data.org/61.png",
+   "p": 17,
+   "w": 8,
+   "d": 2,
+   "l": 7,
+   "gf": 33,
+   "ga": 30,
+   "gd": 3,
+   "pts": 26,
+   "yc": 35,
+   "rc": 1
+  },
+  {
    "name": "Hull City AFC",
    "shortName": "Hull City",
    "tla": "HUL",
@@ -128,7 +144,7 @@
    "ga": 17,
    "gd": 6,
    "pts": 25,
-   "yc": 48,
+   "yc": 51,
    "rc": 0
   },
   {
@@ -148,22 +164,6 @@
    "rc": 2
   },
   {
-   "name": "Chelsea FC",
-   "shortName": "Chelsea",
-   "tla": "CHE",
-   "crest": "https://crests.football-data.org/61.png",
-   "p": 16,
-   "w": 7,
-   "d": 2,
-   "l": 7,
-   "gf": 30,
-   "ga": 29,
-   "gd": 1,
-   "pts": 23,
-   "yc": 35,
-   "rc": 1
-  },
-  {
    "name": "Tottenham Hotspur FC",
    "shortName": "Tottenham",
    "tla": "TOT",
@@ -176,7 +176,7 @@
    "ga": 17,
    "gd": 1,
    "pts": 23,
-   "yc": 31,
+   "yc": 33,
    "rc": 1
   },
   {
@@ -192,7 +192,7 @@
    "ga": 23,
    "gd": -1,
    "pts": 23,
-   "yc": 35,
+   "yc": 37,
    "rc": 1
   },
   {
@@ -200,14 +200,14 @@
    "shortName": "Nottingham",
    "tla": "NOT",
    "crest": "https://crests.football-data.org/351.png",
-   "p": 16,
+   "p": 17,
    "w": 4,
-   "d": 6,
+   "d": 7,
    "l": 6,
    "gf": 17,
    "ga": 21,
    "gd": -4,
-   "pts": 18,
+   "pts": 19,
    "yc": 36,
    "rc": 0
   },
@@ -224,7 +224,7 @@
    "ga": 25,
    "gd": -7,
    "pts": 18,
-   "yc": 31,
+   "yc": 34,
    "rc": 1
   },
   {
@@ -240,7 +240,7 @@
    "ga": 25,
    "gd": -9,
    "pts": 17,
-   "yc": 30,
+   "yc": 32,
    "rc": 4
   },
   {
@@ -248,13 +248,13 @@
    "shortName": "Coventry City",
    "tla": "COV",
    "crest": "https://crests.football-data.org/1076.png",
-   "p": 16,
+   "p": 17,
    "w": 5,
    "d": 1,
-   "l": 10,
-   "gf": 17,
-   "ga": 34,
-   "gd": -17,
+   "l": 11,
+   "gf": 18,
+   "ga": 37,
+   "gd": -19,
    "pts": 16,
    "yc": 18,
    "rc": 1
@@ -272,7 +272,7 @@
    "ga": 27,
    "gd": -12,
    "pts": 13,
-   "yc": 32,
+   "yc": 35,
    "rc": 2
   },
   {
@@ -288,8 +288,24 @@
    "ga": 35,
    "gd": -17,
    "pts": 13,
-   "yc": 32,
+   "yc": 33,
    "rc": 1
+  },
+  {
+   "name": "Manchester United FC",
+   "shortName": "Man United",
+   "tla": "MUN",
+   "crest": "https://crests.football-data.org/66.png",
+   "p": 17,
+   "w": 2,
+   "d": 6,
+   "l": 9,
+   "gf": 21,
+   "ga": 35,
+   "gd": -14,
+   "pts": 12,
+   "yc": 33,
+   "rc": 2
   },
   {
    "name": "Crystal Palace FC",
@@ -305,22 +321,6 @@
    "gd": -16,
    "pts": 12,
    "yc": 31,
-   "rc": 2
-  },
-  {
-   "name": "Manchester United FC",
-   "shortName": "Man United",
-   "tla": "MUN",
-   "crest": "https://crests.football-data.org/66.png",
-   "p": 16,
-   "w": 2,
-   "d": 5,
-   "l": 9,
-   "gf": 21,
-   "ga": 35,
-   "gd": -14,
-   "pts": 11,
-   "yc": 33,
    "rc": 2
   }
  ]
