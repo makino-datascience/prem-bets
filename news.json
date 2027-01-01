@@ -1,31 +1,220 @@
 {
- "updatedAt": "2027-01-01T12:22:21+00:00",
+ "updatedAt": "2027-01-01T20:16:45+00:00",
  "items": [
   {
-   "title": "Millwall vs Wolves LIVE!",
+   "title": "Man Utd latest: Would you sell Amad to AC Milan? Have your say!",
    "summary": "",
-   "url": "https://www.skysports.com/football/millwall-vs-wolverhampton-wanderers/live/560791",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-efl-championship_7439186.jpg?20261221105155",
+   "url": "https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
    "source": "Sky Sports",
-   "published": "2027-01-01T12:00:00+00:00",
+   "published": "2027-01-01T20:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Chelsea latest: 'Roma in talks to sign Garnacho'",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829",
+   "source": "Sky Sports",
+   "published": "2027-01-01T19:28:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "What a turnaround! Burnley come from two down to beat Sheff Utd",
+   "summary": "Highlights of the Sky Bet Championship match between Burnley and Sheffield United.",
+   "url": "https://www.skysports.com/watch/video/13629207/burnley-4-2-sheffield-united-championship-highlights",
+   "image": "https://e1.365dm.com/27/01/1920x1080/skysports-football-burnley_7445887.jpg?20270101193559",
+   "source": "Sky Sports",
+   "published": "2027-01-01T19:27:00+00:00",
    "epl": false
   },
   {
-   "title": "EFL latest: Former Brighton winger March joins Charlton",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-   "image": "https://e2.365dm.com/25/05/1920x1080/skysports-solly-march-brighton_6911294.jpg?20250509172620",
+   "title": "Burnley match 2026 home win total with New Year's Day fightback",
+   "summary": "Burnley began the new year with a dramatic comeback from two goals down to beat Sheffield United 4-2.",
+   "url": "https://www.skysports.com/football/burnley-vs-sheffield-united/report/560788",
+   "image": "https://e2.365dm.com/27/01/1920x1080/skysports-burnley-sheffield-united_7445896.jpg?20270101194651",
    "source": "Sky Sports",
-   "published": "2027-01-01T11:36:00+00:00",
+   "published": "2027-01-01T19:20:00+00:00",
    "epl": false
   },
   {
-   "title": "Man City latest: 'No one has asked to leave club,' says Maresca",
+   "title": "Forest latest: 'Offer rejected for Premier League defender'",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-nottingham-forest_7331923.jpg?20260826154014",
+   "source": "Sky Sports",
+   "published": "2027-01-01T18:42:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "West Ham latest: 'Cardiff reject approach from Hammers for Moylan'",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11095/13210475/west-ham-latest-news",
+   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-efl-championship_7395604.jpg?20261103095817",
+   "source": "Sky Sports",
+   "published": "2027-01-01T18:40:00+00:00",
+   "epl": false
+  },
+  {
+   "title": "Transfer Centre LIVE! AC Milan approach Man Utd for Amad",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+   "image": "https://e1.365dm.com/27/01/1920x1080/skysports-amad-diallo-man-utd_7445858.jpg?20270101183127",
+   "source": "Sky Sports",
+   "published": "2027-01-01T18:30:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Leeds go in front early on vs Everton LIVE!",
+   "summary": "",
+   "url": "https://www.skysports.com/football/leeds-united-vs-everton/live/559629",
+   "image": "https://e2.365dm.com/27/01/1920x1080/skysports-leeds-everton_7445904.jpg?20270101200735",
+   "source": "Sky Sports",
+   "published": "2027-01-01T18:28:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Hull latest: Tigers interested in Liverpool's Elliott",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-hull-city-club-blog_7326699.jpg?20260820165339",
+   "source": "Sky Sports",
+   "published": "2027-01-01T17:35:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Liverpool latest: Van Dijk injury update ahead of Coventry game",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421",
+   "source": "Sky Sports",
+   "published": "2027-01-01T17:17:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Ramsey's Bristol City bow ruined by late West Ham winner",
+   "summary": "Aaron Ramsey made a losing start as Bristol City boss as Mohamadou Kante's late strike gave West Ham a hard-fought 2-1 Sky Bet Championship win at Ashton Gate.",
+   "url": "https://www.skysports.com/football/bristol-city-vs-west-ham-united/report/560787",
+   "image": "https://e1.365dm.com/27/01/1920x1080/skysports-taty-castellanos_7445670.jpg?20270101152139",
+   "source": "Sky Sports",
+   "published": "2027-01-01T17:00:00+00:00",
+   "epl": false
+  },
+  {
+   "title": "West Brom edge Stoke to climb into second",
+   "summary": "Callum Styles' 57th-minute tap-in gave West Bromwich Albion a 1-0 win against Stoke at The Hawthorns.",
+   "url": "https://www.skysports.com/football/west-bromwich-albion-vs-stoke-city/report/560796",
+   "image": "https://e1.365dm.com/27/01/1920x1080/skysports-stoke-west-brom_7445693.jpg?20270101160233",
+   "source": "Sky Sports",
+   "published": "2027-01-01T17:00:00+00:00",
+   "epl": false
+  },
+  {
+   "title": "Watch Leeds United vs Everton: FREE streams and TV channels",
+   "summary": "Here's how to watch Leeds United vs Everton for free online from anywhere, as the new year begins in the Premier League.",
+   "url": "https://www.fourfourtwo.com/competition/watch-leeds-united-vs-everton-premier-league-2026-27",
+   "image": "https://cdn.mos.cms.futurecdn.net/WtpTnutvBuXndaLAYja2TV-1920-80.png",
+   "source": "FourFourTwo",
+   "published": "2027-01-01T17:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "“I arrived in Newcastle at 17 and walked through the turnstiles with the fans. Seeing them win the League Cup was special” Tim Krul on his Geordie connection and proving the doubters wrong at Norwich",
+   "summary": "Tim Krul reflects on watching the Magpies end their trophy drought at Wembley, and the faith Daniel Farke showed in him that revived his career",
+   "url": "https://www.fourfourtwo.com/person/player/i-arrived-in-newcastle-at-17-and-walked-through-the-turnstiles-with-the-fans-seeing-them-win-the-league-cup-was-special-tim-krul-on-his-geordie-connection-and-proving-the-doubters-wrong-at-norwich",
+   "image": "https://cdn.mos.cms.futurecdn.net/zv8Aoz3wCVkQyMwjV5u85M-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2027-01-01T17:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Man City latest: Donnarumma aware we are 'not happy' with errors, says Maresca",
    "summary": "",
    "url": "https://www.skysports.com/football/live-blog/11661/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "image": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453",
    "source": "Sky Sports",
-   "published": "2027-01-01T11:34:00+00:00",
+   "published": "2027-01-01T16:44:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Buy, Hold, Sell - or AVOID: FPL expert reveals New Year transfers cheat sheet",
+   "summary": "FourFourTwo's dedicated FPL columnist, and one of the top players in the world, BigManBakar gives his buy, hold or sell verdict for GW19",
+   "url": "https://www.fourfourtwo.com/competition/buy-hold-sell-or-avoid-fpl-expert-reveals-new-year-transfers-cheat-sheet",
+   "image": "https://cdn.mos.cms.futurecdn.net/VPtBCc9XZqqHNbpv7SNAHd-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2027-01-01T15:17:18+00:00",
+   "epl": false
+  },
+  {
+   "title": "Spurs latest: Richarlison arrives in Turkey ahead of move to Trabzonspor",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-tottenham-club-blog_7326708.jpg?20260820165557",
+   "source": "Sky Sports",
+   "published": "2027-01-01T15:04:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "FNF Prediction: A slow burner but Leeds to go marching on?",
+   "summary": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League .",
+   "url": "https://www.skysports.com/football/news/11661/13629103/premier-league-predictions-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-leeds_7439152.jpg?20261221100508",
+   "source": "Sky Sports",
+   "published": "2027-01-01T15:00:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "NEW ISSUE: Eric Cantona Exclusive: I regret nothing from my career PLUS Alan Shearer looks back on his goals, Michael Owen and Harry Redknapp on crossing divides, on the road with non league's biggest character. ALSO Brad Friedel answers your questions",
+   "summary": "Get your hands on the latest issue of FourFourTwo magazine – available in print or on your device now",
+   "url": "https://www.fourfourtwo.com/team/new-issue-eric-cantona-exclusive-i-regret-nothing-from-my-career-plus-alan-shearer-looks-back-on-his-goals-michael-owen-and-harry-redknapp-on-crossing-divides-on-the-road-with-non-leagues-biggest-character-also-brad-friedel-answers-your-questions",
+   "image": "https://cdn.mos.cms.futurecdn.net/zGdicV3ffUjiSoysfcq7eg-1920-80.png",
+   "source": "FourFourTwo",
+   "published": "2027-01-01T15:00:00+00:00",
+   "epl": false
+  },
+  {
+   "title": "Ipswich latest: Caretaker Aluko has not lost belief in survival bid",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "image": "https://e0.365dm.com/26/06/1920x1080/skysports-ipswich-news-club_7270599.jpg?20260611095123",
+   "source": "Sky Sports",
+   "published": "2027-01-01T14:27:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Servais double steers Millwall past Wolves",
+   "summary": "Mathis Servais scored both goals as Millwall made it three wins in a row in the Sky Bet Championship by beating a spluttering Wolves 2-0 at The Den.",
+   "url": "https://www.skysports.com/football/millwall-vs-wolverhampton-wanderers/report/560791",
+   "image": "https://e0.365dm.com/27/01/1920x1080/skysports-servais-millwall_7445613.jpg?20270101131605",
+   "source": "Sky Sports",
+   "published": "2027-01-01T14:20:00+00:00",
+   "epl": false
+  },
+  {
+   "title": "Sunderland latest: Le Bris boosted by five fit-again players",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-sunderland-club-blog_7326707.jpg?20260820165538",
+   "source": "Sky Sports",
+   "published": "2027-01-01T13:36:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "Villa latest: Emery hopeful club can continue progression in 2027",
+   "summary": "",
+   "url": "https://www.skysports.com/football/live-blog/11661/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826",
+   "source": "Sky Sports",
+   "published": "2027-01-01T13:31:00+00:00",
+   "epl": true
+  },
+  {
+   "title": "'I was only relegated once - in my final year at Burnley, when I didn’t make a league appearance' Phil Bardsley looks back on over 10 years in the top flight and the Wembley final he wishes he could have played in",
+   "summary": "The former Manchester United, Sunderland and Stoke City defender looks back on sharing a dressing room with Xherdan Shaqiri and Marko Arnautovic at Stoke City and names the most underrated team-mates of his career",
+   "url": "https://www.fourfourtwo.com/person/coaches-managers/i-was-only-relegated-once-in-my-final-year-at-burnley-when-i-didnt-make-a-league-appearance-phil-bardsley-looks-back-on-over-10-years-in-the-top-flight-and-the-wembley-final-he-wishes-he-could-have-played-in",
+   "image": "https://cdn.mos.cms.futurecdn.net/AFy4k2eEUqcGAsfQ4berp7-1920-80.jpg",
+   "source": "FourFourTwo",
+   "published": "2027-01-01T13:00:00+00:00",
    "epl": true
   },
   {
@@ -36,6 +225,15 @@
    "source": "Sky Sports",
    "published": "2027-01-01T09:30:00+00:00",
    "epl": true
+  },
+  {
+   "title": "January transfer window 2027 - all you need to know",
+   "summary": "The 2027 January transfer window is open and these are the key dates you need to know.",
+   "url": "https://www.skysports.com/football/news/11095/13622048/january-transfer-window-2027-when-does-the-window-open-and-when-is-deadline-day-for-premier-league-efl-and-more",
+   "image": "https://e2.365dm.com/25/09/1920x1080/skysports-graphic-transfers_7009869.jpg?20250903091502",
+   "source": "Sky Sports",
+   "published": "2027-01-01T09:00:00+00:00",
+   "epl": false
   },
   {
    "title": "David Luiz reveals the extraordinary mix-up in his Chelsea transfer",
@@ -74,39 +272,12 @@
    "epl": false
   },
   {
-   "title": "Euro latest: 'Real's Endrick suffers injury ending hopes of a January move'",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-endrick-real-madrid_7445262.jpg?20261231174634",
-   "source": "Sky Sports",
-   "published": "2026-12-31T17:44:00+00:00",
-   "epl": false
-  },
-  {
-   "title": "Man Utd latest: 'Excellent relations' helped conclude JJ Gabriel's Real move",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
-   "source": "Sky Sports",
-   "published": "2026-12-31T17:18:00+00:00",
-   "epl": true
-  },
-  {
    "title": "Gary Neville Podcast: Man Utd have turned a corner",
    "summary": "",
    "url": "https://www.skysports.com/football/live-blog/11661/12507208/football-latest-news-gossip",
    "image": "https://e2.365dm.com/25/08/1920x1080/skysports-football-gary-neville_6979640.png?20250801101141",
    "source": "Sky Sports",
    "published": "2026-12-31T17:10:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Transfer Centre LIVE! English window open as JJ Gabriel speaks on Real move",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-   "image": "https://e2.365dm.com/27/01/1920x1080/skysports-transfer-centre-tc_7445539.jpg?20270101091024",
-   "source": "Sky Sports",
-   "published": "2026-12-31T17:00:00+00:00",
    "epl": true
   },
   {
@@ -119,15 +290,6 @@
    "epl": true
   },
   {
-   "title": "Parkinson on setting standards that help Wrexham's Premier League bid",
-   "summary": "\"We're in a good groove at the moment,\" replied Phil Parkinson when questioned about Wrexham's recent upturn. \"It's like any manager in this division, you're looking for consistency.\"",
-   "url": "https://www.skysports.com/football/news/11095/13628381/phil-parkinson-discusses-wrexhams-progression-as-welsh-club-try-again-to-pull-off-the-premier-league-dream",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-wrexham-championship_7428319.jpg?20261208223302",
-   "source": "Sky Sports",
-   "published": "2026-12-31T17:00:00+00:00",
-   "epl": true
-  },
-  {
    "title": "“I grabbed that youth coach by the collar and said: ‘We don’t do things like that as long as I’m here’” Guus Hiddink recalls the shocking moment he had to intervene on the training pitch",
    "summary": "Dutch manager Guus Hiddink opens up on a cultural clash during his globetrotting coaching career",
    "url": "https://www.fourfourtwo.com/team/i-grabbed-that-youth-coach-by-the-collar-and-said-we-dont-do-things-like-that-as-long-as-im-here-guus-hiddink-recalls-the-shocking-moment-he-had-to-intervene-on-the-training-pitch",
@@ -135,15 +297,6 @@
    "source": "FourFourTwo",
    "published": "2026-12-31T17:00:00+00:00",
    "epl": false
-  },
-  {
-   "title": "Villa latest: 'Club appeal against Mings' red card in Liverpool loss'",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826",
-   "source": "Sky Sports",
-   "published": "2026-12-31T16:57:00+00:00",
-   "epl": true
   },
   {
    "title": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel",
@@ -173,15 +326,6 @@
    "epl": true
   },
   {
-   "title": "Farke signs new Leeds contract",
-   "summary": "Leeds manager Daniel Farke has signed a new deal with the club until the summer of 2029.",
-   "url": "https://www.skysports.com/football/news/11661/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-daniel-farke-leeds_7445090.jpg?20261231133336",
-   "source": "Sky Sports",
-   "published": "2026-12-31T14:00:00+00:00",
-   "epl": true
-  },
-  {
    "title": "‘I’m fit and training for the next step, whether that means playing for France, winning the Champions League or just enjoying the game’ Former Manchester United star Paul Pogba outlines future plans at summit",
    "summary": "The French midfielder told a Dubai event that he isn't ruling out a comeback, despite several months as a free agent since leaving Monaco",
    "url": "https://www.fourfourtwo.com/person/player/im-fit-and-training-for-the-next-step-whether-that-means-playing-for-france-winning-the-champions-league-or-just-enjoying-the-game-former-manchester-united-star-paul-pogba-outlines-future-plans-at-summit",
@@ -191,7 +335,7 @@
    "epl": true
   },
   {
-   "title": "Newcastle latest: Jaissle sees ‘no difference between home and away form",
+   "title": "Newcastle latest: Jaissle admits Burn suspension a 'big loss'",
    "summary": "",
    "url": "https://www.skysports.com/football/live-blog/11661/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "image": "https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg?20261001114104",
@@ -209,21 +353,12 @@
    "epl": false
   },
   {
-   "title": "Chelsea latest: Colwill's contract talks on hold after agreement not reached",
+   "title": "Fulham latest: 'We have enough to beat drop', says Arbeloa",
    "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "image": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829",
+   "url": "https://www.skysports.com/football/live-blog/11661/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-fulham-news-rumours_7331920.jpg?20260826153855",
    "source": "Sky Sports",
-   "published": "2026-12-31T12:58:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Arsenal latest: Should Dowman start more for Gunners?",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959",
-   "source": "Sky Sports",
-   "published": "2026-12-31T12:38:00+00:00",
+   "published": "2026-12-31T12:00:00+00:00",
    "epl": true
   },
   {
@@ -233,42 +368,6 @@
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-marcus-rashford-man-utd_7445003.jpg?20261231110451",
    "source": "Sky Sports",
    "published": "2026-12-31T12:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Dowman signs first professional Arsenal contract after turning 17",
-   "summary": "Max Dowman has signed a long-term professional contract with Arsenal after turning 17.",
-   "url": "https://www.skysports.com/football/news/11661/13628835/max-dowman-arsenal-midfielder-signs-first-professional-contract-with-gunners-after-turning-17",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-max-dowman-arsenal_7445036.jpg?20261231121424",
-   "source": "Sky Sports",
-   "published": "2026-12-31T12:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Fulham latest: Arbeloa expected to be in charge for Forest clash",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-fulham-news-rumours_7331920.jpg?20260826153855",
-   "source": "Sky Sports",
-   "published": "2026-12-31T12:00:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Forest latest: Glasner reveals Ndoye set to miss a 'couple of games'",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-nottingham-forest_7331923.jpg?20260826154014",
-   "source": "Sky Sports",
-   "published": "2026-12-31T11:37:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "Liverpool latest: 'Iraola needs more midfield control' - Camara can provide it",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421",
-   "source": "Sky Sports",
-   "published": "2026-12-31T11:00:00+00:00",
    "epl": true
   },
   {
@@ -290,22 +389,13 @@
    "epl": false
   },
   {
-   "title": "Ref Watch: 'Maguire incident a penalty - he's pulled him around the neck'",
-   "summary": "",
-   "url": "https://www.skysports.com/football/live-blog/11661/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-harry-maguire-manchester-united_7445033.jpg?20261231115826",
+   "title": "Brilliant Boro thump seven past Preston",
+   "summary": "Middlesbrough strengthened their position at the top of the Sky Bet Championship table as they thrashed Preston 7-1 to claim their biggest victory under Kim Hellberg.",
+   "url": "https://www.skysports.com/football/middlesbrough-vs-preston-north-end/report/560790",
+   "image": "https://e1.365dm.com/27/01/1920x1080/skysports-middlesbrough-fc_7445696.jpg?20270101160330",
    "source": "Sky Sports",
-   "published": "2026-12-31T10:45:00+00:00",
-   "epl": true
-  },
-  {
-   "title": "'Not acceptable' - Carra critical of Liverpool despite comeback at Villa",
-   "summary": "Jamie Carragher says he is still worried about Liverpool despite their 5-2 comeback win at Aston Villa .",
-   "url": "https://www.skysports.com/football/news/11661/13628842/liverpool-come-from-behind-to-win-at-aston-villa-but-jamie-carragher-still-concerned-about-andoni-iraolas-side",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-liverpool-carragher_7444944.jpg?20261231084156",
-   "source": "Sky Sports",
-   "published": "2026-12-31T09:10:00+00:00",
-   "epl": true
+   "published": "2026-12-31T10:10:00+00:00",
+   "epl": false
   },
   {
    "title": "Bubista reveals how Cape Verde handled Vozinha's sudden fame",
@@ -558,42 +648,6 @@
    "source": "FourFourTwo",
    "published": "2026-12-29T06:00:00+00:00",
    "epl": false
-  },
-  {
-   "title": "'Juventus signed me and immediately said I had to go to Lazio or Catania' Michael Laudrup on his culture-shock move to Italy, learning the language from Sylvester Stallone and why he was forced to spend two years at Lazio",
-   "summary": "Michael Laudrup entered the crazy world of Italian football whilst still a teenager in 1983",
-   "url": "https://www.fourfourtwo.com/person/player/juventus-signed-me-and-immediately-said-i-had-to-go-to-lazio-or-catania-michael-laudrup-on-his-culture-shock-move-to-italy-learning-the-language-from-sylvester-stallone-and-why-he-was-forced-to-spend-two-years-at-lazio",
-   "image": "https://cdn.mos.cms.futurecdn.net/k7XJbSXQLrzxnJZ5rxkbba-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-12-28T17:00:00+00:00",
-   "epl": false
-  },
-  {
-   "title": "FPL Gameweek 18 tips: The five Premier League clubs to target right now",
-   "summary": "FourFourTwo's dedicated FPL columnist, and one of the top players in the world, BigManBakar gives his verdict on the best teams to target for GW18 and beyond",
-   "url": "https://www.fourfourtwo.com/competition/fpl-gameweek-18-tips-the-five-premier-league-clubs-to-target-right-now",
-   "image": "https://cdn.mos.cms.futurecdn.net/xKChnDJKjEPTs3fSfCSbRP-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-12-28T15:35:38+00:00",
-   "epl": true
-  },
-  {
-   "title": "Why Arsenal need to be more like Hull City to save their Premier League title defence",
-   "summary": "Arsenal rightly returned to first principles in defence. Now do the same in attack, and ask: what would Hull do?",
-   "url": "https://www.fourfourtwo.com/tactic/why-arsenal-need-to-be-more-like-hull-city-to-save-their-premier-league-title-defence",
-   "image": "https://cdn.mos.cms.futurecdn.net/uXrBBgSQSzADHDHxmfZkAE-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-12-28T15:12:41+00:00",
-   "epl": true
-  },
-  {
-   "title": "'I want to help Fulham produce more England internationals' Tom Cairney on mentoring Josh King, eyeing a testimonial and one last Wembley dream",
-   "summary": "Tom Cairney opened up to FourFourTwo on his Craven Cottage future, a potential testimonial – and nurturing the next Josh King",
-   "url": "https://www.fourfourtwo.com/person/player/i-want-to-help-fulham-produce-more-england-internationals-tom-cairney-on-mentoring-josh-king-eyeing-a-testimonial-and-one-last-wembley-dream",
-   "image": "https://cdn.mos.cms.futurecdn.net/NPwSR6o3GdZw9ZmGKxXxGi-1920-80.jpg",
-   "source": "FourFourTwo",
-   "published": "2026-12-28T13:00:00+00:00",
-   "epl": true
   }
  ]
 }

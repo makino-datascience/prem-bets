@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-31T17:44:13+00:00",
- "cardsUpdatedAt": "2026-12-31T17:44:13+00:00",
+ "updatedAt": "2027-01-01T20:16:45+00:00",
+ "cardsUpdatedAt": "2027-01-01T20:16:45+00:00",
  "season": "2026",
  "teams": [
   {
@@ -72,14 +72,14 @@
    "shortName": "Leeds United",
    "tla": "LEE",
    "crest": "https://crests.football-data.org/341.png",
-   "p": 18,
+   "p": 19,
    "w": 8,
-   "d": 6,
+   "d": 7,
    "l": 4,
    "gf": 27,
    "ga": 14,
    "gd": 13,
-   "pts": 30,
+   "pts": 31,
    "yc": 31,
    "rc": 0
   },
@@ -196,6 +196,22 @@
    "rc": 1
   },
   {
+   "name": "Everton FC",
+   "shortName": "Everton",
+   "tla": "EVE",
+   "crest": "https://crests.football-data.org/62.png",
+   "p": 19,
+   "w": 4,
+   "d": 8,
+   "l": 7,
+   "gf": 18,
+   "ga": 25,
+   "gd": -7,
+   "pts": 20,
+   "yc": 34,
+   "rc": 1
+  },
+  {
    "name": "Nottingham Forest FC",
    "shortName": "Nottingham",
    "tla": "NOT",
@@ -210,22 +226,6 @@
    "pts": 19,
    "yc": 40,
    "rc": 0
-  },
-  {
-   "name": "Everton FC",
-   "shortName": "Everton",
-   "tla": "EVE",
-   "crest": "https://crests.football-data.org/62.png",
-   "p": 18,
-   "w": 4,
-   "d": 7,
-   "l": 7,
-   "gf": 18,
-   "ga": 25,
-   "gd": -7,
-   "pts": 19,
-   "yc": 34,
-   "rc": 1
   },
   {
    "name": "Manchester United FC",
